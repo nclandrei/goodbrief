@@ -132,6 +132,24 @@ test('editorial rules block trauma-led recovery stories with varied rescue langu
   }
 });
 
+test('editorial rules distinguish captured images from captured suspects', () => {
+  assert.equal(
+    getEditorialBlockReason({
+      originalTitle: 'Misiunea Hera a surprins craterul de pe asteroidul Dimorphos',
+      summary: 'Instrumentul HyperScout-H contribuie la studierea efectelor impactului DART.',
+    }),
+    null
+  );
+
+  for (const originalTitle of [
+    'Un suspect prins după un jaf',
+    'Doi suspecți prinși în flagrant',
+    'Polițiștii au recuperat bicicletele furate',
+  ]) {
+    assert.equal(getEditorialBlockReason({ originalTitle, summary: '' }), 'crime-resolution');
+  }
+});
+
 test('editorial rules block support stories whose core premise is a disaster aftermath', () => {
   assert.equal(
     getEditorialBlockReason({

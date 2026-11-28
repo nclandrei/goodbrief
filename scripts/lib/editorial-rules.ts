@@ -53,7 +53,7 @@ const DISASTER_AFTERMATH_SUPPORT_PATTERN =
   /\b(?:afectat[ăa]?|locatar(?:i|ii)?|famili(?:e|i|ile)|chiri(?:e|a|i|ile|ilor)|decont(?:are|area|eaz[ăa])|sprijin\s+financiar|ajutor|desp[ăa]gubir(?:e|i)|repara[țt]i(?:e|i|ile)|reconstruc[țt]ie)\b/iu;
 
 const CRIME_RESOLUTION_PATTERN =
-  /(?:ho[țt]i|ho[țt]ul|furt|t[âa]lh[ăa]rie|jaf|flagrant|poli[țt]i[șs]ti|prins|prin[șs]i|arestat)/iu;
+  /(?<!\p{L})(?:ho[țt]i|ho[țt]ul|furt|t[âa]lh[ăa]rie|jaf|flagrant|poli[țt]i[șs]ti|prins|prin[șs]i|arestat)/iu;
 
 const SOFT_FIRST_PERSON_ESSAY_PATTERN =
   /\b(autocar|tren)\b[\s\S]*\b(m-am|lec[țt]ie pe care nu o voi uita|rom[âa]nia real[ăa])\b/iu;
