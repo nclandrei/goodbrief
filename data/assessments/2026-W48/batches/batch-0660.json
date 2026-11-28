@@ -1,0 +1,754 @@
+{
+  "assessments": [
+    {
+      "index": 660,
+      "positivity": 64,
+      "impact": 61,
+      "audienceRelevance": 67,
+      "decision": "reject",
+      "judgment": "Participația eMAG de 90% în Flip schimbă proprietatea, fără dovadă de mai multe telefoane reparate sau prețuri mai bune.",
+      "fingerprint": "bafd3855091202f0fbf238fe47a3e254aecfb6100c231823da0eeaac0cacf5be",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 661,
+      "positivity": 67,
+      "impact": 86,
+      "audienceRelevance": 85,
+      "decision": "reject",
+      "judgment": "Taxa Robin Hood energetică este intenție ministerială, nu sprijin adoptat ori încasat de consumatori.",
+      "fingerprint": "bb9c512899944197c1dff7ae9ced8f9992062341e118ac8f3a2a8687fc465254",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 662,
+      "positivity": 15,
+      "impact": 93,
+      "audienceRelevance": 87,
+      "decision": "reject",
+      "judgment": "Riscul înăspririi procedurii de deficit în 2027 este avertisment fiscal, nu consolidare realizată.",
+      "fingerprint": "9ef1499bfc1e545fe51c239081ad379236c0c87211dcace962aa71e93b8728a2",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 663,
+      "positivity": 74,
+      "impact": 73,
+      "audienceRelevance": 69,
+      "decision": "reject",
+      "judgment": "Dimensionarea podurilor pentru viituri este necesitate tehnică de proiectare; extrasul nu dovedește o soluție nouă sau ecosisteme protejate.",
+      "fingerprint": "f310e4524a7eea949f8f5b93a366f5db4e503e44e6dfe45aa4fddaadf8653d12",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 664,
+      "positivity": 82,
+      "impact": 78,
+      "audienceRelevance": 68,
+      "decision": "candidate",
+      "judgment": "Transferul de 275 milioane lei pentru 16.400 de legumicultori este sprijin concret anunțat; verific plata și relevanța dincolo de subvenția obișnuită.",
+      "fingerprint": "b2ae7bc86ea28c076c5e31ebf116603db592e505ceb06d7336c68e5a21765187",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 665,
+      "positivity": 61,
+      "impact": 74,
+      "audienceRelevance": 71,
+      "decision": "reject",
+      "judgment": "Cei aproape 50.000 lei compensează concedierea a 106 oameni la CEVJ; nu reprezintă locuri de muncă create.",
+      "fingerprint": "6d66075e0388235e9097d6dd6d5f8e894709c09d087b401e346c4e12cb8d700e",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 666,
+      "positivity": 82,
+      "impact": 89,
+      "audienceRelevance": 86,
+      "decision": "candidate",
+      "judgment": "Adoptarea ordonanței eBuget_NG depășește stadiul de proiect din relatarea anterioară; verific ce monitorizare a rezultatelor instituie efectiv.",
+      "fingerprint": "585197f77d9a88cb1372591b753dce89b0d8db12449f8d9bad23ccfcca64159c",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 667,
+      "positivity": 66,
+      "impact": 89,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Sursele noi de venit pentru UE sunt pe masa negocierilor, iar victoriile declarate nu garantează fonduri păstrate.",
+      "fingerprint": "ecb1e4518bbe813311bba46b8b2b1f7e74a423baa23a890ffad9e89bd73dcb67",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 668,
+      "positivity": 87,
+      "impact": 83,
+      "audienceRelevance": 88,
+      "decision": "candidate",
+      "judgment": "CEI la consulate este propusă pentru 2 decembrie, inițial limitat; trebuie verificată hotărârea și evitat titlul care promite acces tuturor.",
+      "fingerprint": "845a0b22ce49508c08ac311d848071e059fb60e245b1f42bba95e5d000266575",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 669,
+      "positivity": 27,
+      "impact": 93,
+      "audienceRelevance": 86,
+      "decision": "reject",
+      "judgment": "Amânarea rectificării din lipsa cifrelor PNRR și datoria peste 60% indică dificultate bugetară.",
+      "fingerprint": "8e273aa16d65f1d0c46bcd2517e2c6015191f367d57ea66f108adf265ee7ea56",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 670,
+      "positivity": 14,
+      "impact": 88,
+      "audienceRelevance": 82,
+      "decision": "reject",
+      "judgment": "Decalajele mari de colectare fiscală descriu o problemă persistentă; metodologia comună nu este remediu.",
+      "fingerprint": "63b0afea623f751c1ff466554bcff7a71d03516b7be520d9fd9b4f44f371fa50",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 671,
+      "positivity": 32,
+      "impact": 87,
+      "audienceRelevance": 77,
+      "decision": "reject",
+      "judgment": "Raportul taxelor necolectate și cererea folosirii AI nu demonstrează recuperarea veniturilor pierdute.",
+      "fingerprint": "0a28aa09bb521bd1fec6b669c08c6d0578bb629236734f224d5d715e32c1ac82",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 672,
+      "positivity": 84,
+      "impact": 87,
+      "audienceRelevance": 81,
+      "decision": "candidate",
+      "judgment": "Finanțarea de 120 milioane euro pentru Oțelu Roșu este o etapă industrială verificabilă; evit superlativul european până la confirmarea tehnologiei.",
+      "fingerprint": "e581bf56f578e17ae7ce5c4cbe575d9a70b83d5d77ef1f35066e9b6e12d301f3",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 673,
+      "positivity": 70,
+      "impact": 70,
+      "audienceRelevance": 57,
+      "decision": "reject",
+      "judgment": "Oportunitățile portuare România–Armenia sunt posibilități diplomatice, fără flux comercial nou demonstrat.",
+      "fingerprint": "6c06b2e5d79f6cfad221f1625a5ae5caaeac3dd012f3ba94b09b8764db60bbf2",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 674,
+      "positivity": 62,
+      "impact": 41,
+      "audienceRelevance": 42,
+      "decision": "reject",
+      "judgment": "Bucharest Forum este relatare de conferință în parteneriat, fără acord ori proiect concret rezultat.",
+      "fingerprint": "929d44c7a452f8bf4df33c032f8c332db25d020d9855b693eada5404c1d870b3",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 675,
+      "positivity": 85,
+      "impact": 80,
+      "audienceRelevance": 87,
+      "decision": "candidate",
+      "judgment": "Convenția Garantis IMM semnată ar putea deschide credite pentru firme mici; verific băncile, plafonul garanției și costurile, nu o confund cu grant.",
+      "fingerprint": "ad0b1399f2b55de6970d111171692ac859de519c810cc8435a9c2b219c2ea96f",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 676,
+      "positivity": 76,
+      "impact": 78,
+      "audienceRelevance": 64,
+      "decision": "reject",
+      "judgment": "Parteneriatul strategic cu Armenia este act diplomatic real, dar beneficiile economice descrise rămân generale.",
+      "fingerprint": "be35c8429f5871df69a4c4a172d1c45342209b9ae46b4343bc730a697c8eae04",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 677,
+      "positivity": 79,
+      "impact": 90,
+      "audienceRelevance": 82,
+      "decision": "candidate",
+      "judgment": "Cele 35 miliarde lei credite de angajament SAFE permit proceduri pentru A7; ordinul de proiectare este încă așteptat, nu a început construcția.",
+      "fingerprint": "b8ba27f64dd7d19ed26c693b355c3e2b517f59b451b9099ca78f9ac43f904162",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 678,
+      "positivity": 72,
+      "impact": 73,
+      "audienceRelevance": 54,
+      "decision": "reject",
+      "judgment": "Saltul bursier Nvidia după întoarcerea CEO-ului este volatilitate financiară și analiză de broker.",
+      "fingerprint": "90ac27f33fe1c132d4f7e28d7ee2026a614e52e3032f2b13f947550568cea4bf",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 679,
+      "positivity": 67,
+      "impact": 89,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Contribuția Neptun Deep la PIB în 2028 este prognoză condiționată, iar extracția de gaze nu este automat știre verde.",
+      "fingerprint": "50b15e1e9ce087ede2c2ccbde328b07df19ce4a102c8102bf8109ab26d789886",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 680,
+      "positivity": 78,
+      "impact": 80,
+      "audienceRelevance": 79,
+      "decision": "candidate",
+      "judgment": "Ultima autorizație pentru centura Bușteni–Azuga este progres administrativ concret; nu echivalează cu traseu deschis ori timpi de drum reduși.",
+      "fingerprint": "a361c0d076456af5bddf5f7c631089997498ac2849fd0de34382ccdeee43f784",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 681,
+      "positivity": 66,
+      "impact": 81,
+      "audienceRelevance": 76,
+      "decision": "reject",
+      "judgment": "Creșterea creditării BNR include împrumuturi în valută și către stat; volumul singur nu arată acces mai bun sau datorii sustenabile.",
+      "fingerprint": "3806f3132f9bb7f80675ab0630f694916581355d37af32df79b61aa73cb20596",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 682,
+      "positivity": 71,
+      "impact": 84,
+      "audienceRelevance": 74,
+      "decision": "reject",
+      "judgment": "Fluxurile mari de gaze spre Moldova și Ungaria arată utilizarea conductelor, fără noutate de acces ori reducere de emisii.",
+      "fingerprint": "0186562317610e8f5a56ed609f39aaccc5bf9145aacce8a015bbddf28508907c",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 683,
+      "positivity": 45,
+      "impact": 49,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Comparația supravegherii statului cu tehnologia este text publicitar general, nu instrument de protecție nou.",
+      "fingerprint": "3f1df70834bd5f4ca97b97484ad996c89e1d17d97cba520930e02dfb552f5e72",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 684,
+      "positivity": 34,
+      "impact": 74,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Comunicatul despre probele CCR este continuarea disputei electorale, nu corecție instituțională implementată.",
+      "fingerprint": "741c1e24802e4d57d26b631f5f792ed5abf2a37322e850253eccdf2232660a23",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 685,
+      "positivity": 78,
+      "impact": 76,
+      "audienceRelevance": 70,
+      "decision": "reject",
+      "judgment": "Integrarea comercială regională descrisă de Raiffeisen este tendință retrospectivă, fără proiect distinct în săptămâna evaluată.",
+      "fingerprint": "c18c7e10de351e79ee94650b885df6c81d057dcd551a1b5a00e46b03545615bf",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 686,
+      "positivity": 73,
+      "impact": 85,
+      "audienceRelevance": 79,
+      "decision": "reject",
+      "judgment": "Deschiderea a 30 km A7 rămâne obiectiv afectat de vreme; prefer sursa cu stadiu precis și nu dublez promisiunea.",
+      "fingerprint": "3808cf4fa05ebec349da89f001c724c9cba9259add27eaf649cbeee72b41990a",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 687,
+      "positivity": 66,
+      "impact": 87,
+      "audienceRelevance": 82,
+      "decision": "reject",
+      "judgment": "Puține OUG și euro în 2035 sunt angajamente politice condiționate, nu predictibilitate fiscală obținută.",
+      "fingerprint": "f75c22b702a43275bd2ec897227c2a3e8ba8098f67eba00aa6bedbcc711a19b8",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 688,
+      "positivity": 42,
+      "impact": 75,
+      "audienceRelevance": 68,
+      "decision": "reject",
+      "judgment": "Recunoașterea suprasolicitării profesorilor precedă un studiu încă nelivrat; nu rezultă birocrație redusă.",
+      "fingerprint": "88a682cee6cd4cdb03f52448eba3d4160be14d6d01e4d2a2ee1461c25a4482ea",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 689,
+      "positivity": 27,
+      "impact": 75,
+      "audienceRelevance": 70,
+      "decision": "reject",
+      "judgment": "Extinderea controalelor privind diplome vândute privește suspiciuni de corupție, nu o reformă încheiată.",
+      "fingerprint": "9937193910aaa196fa81941796cf655612eeadb8f688f6c67f34ac4e8a1bb2a7",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 690,
+      "positivity": 81,
+      "impact": 81,
+      "audienceRelevance": 78,
+      "decision": "candidate",
+      "judgment": "OUG eBuget_NG cere raportarea rezultatelor educației; verific mecanismul concret, fără a promite automat școli mai bine finanțate.",
+      "fingerprint": "b9d36f61e45b5eb3b614638bab702fe4126a8a6d88474b01b35e4ddc277426db",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 691,
+      "positivity": 40,
+      "impact": 71,
+      "audienceRelevance": 64,
+      "decision": "reject",
+      "judgment": "Decizia CCR corectează o prevedere imprecisă, dar efectul asupra titularizării este mixt și tehnic.",
+      "fingerprint": "a886fe34410b0d0d0089f89c53397a66d63a815f78f66013c6af32d5acb6a510",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 692,
+      "positivity": 35,
+      "impact": 42,
+      "audienceRelevance": 43,
+      "decision": "reject",
+      "judgment": "Dezmințirea Universității Titulescu este răspuns într-un scandal de diplome, fără realizare academică nouă.",
+      "fingerprint": "7b0cf17699cbda40f7298836fcd1fca3b81b7c5740cd201763a52cd0cf71abab",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 693,
+      "positivity": 76,
+      "impact": 65,
+      "audienceRelevance": 64,
+      "decision": "reject",
+      "judgment": "Oferta de cursuri AI în proiecte școlare este prezentare comercială; extrasul nu dovedește cursuri finanțate ori beneficiari existenți.",
+      "fingerprint": "76db2154e6e8a100d27b03788abf60b9ad6d53f4ddbcdb888c8e4afd8dbb8c76",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 694,
+      "positivity": 13,
+      "impact": 89,
+      "audienceRelevance": 88,
+      "decision": "reject",
+      "judgment": "Datele despre tinerii fără ocupație și lipsa competențelor digitale sunt diagnostic negativ, fără intervenție nouă.",
+      "fingerprint": "d5ee66e6ccd3e9269ffa712b0bc79eaf1d60b44eec6a8b851e1c9c4906174b1b",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 695,
+      "positivity": 90,
+      "impact": 82,
+      "audienceRelevance": 93,
+      "decision": "candidate",
+      "judgment": "Observatorul European al Competențelor este resursă gratuită lansată pentru orientare profesională; verific direct platforma și datele pentru România.",
+      "fingerprint": "4cafccd3012f68f83c47164963103918a1b0d27f4466f800f6dcf5d4f028e694",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 696,
+      "positivity": 28,
+      "impact": 86,
+      "audienceRelevance": 82,
+      "decision": "reject",
+      "judgment": "Țintele de brevete și cercetare pentru 2035 pornesc din subfinanțare; nu sunt buget aprobat ori rezultate obținute.",
+      "fingerprint": "7ba8a23efb08e7cbe8df74b37e28f0ab55f152e0082fbb8daba041f2172dfda9",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 697,
+      "positivity": 31,
+      "impact": 88,
+      "audienceRelevance": 80,
+      "decision": "reject",
+      "judgment": "Raportul rețelei școlare recomandă investiții și testare, fără reformă adoptată și cu indicatori de excluziune severă.",
+      "fingerprint": "af5f11ca90a47c354612be14101e52dbc7ba889d5b0aecb46798daed38d9afd3",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 698,
+      "positivity": 83,
+      "impact": 60,
+      "audienceRelevance": 73,
+      "decision": "candidate",
+      "judgment": "Lectura liniștită în clasă a Ivonei Munteanu poate oferi o practică educațională distinctă, dacă sursa arată rezultate concrete dincolo de impresii.",
+      "fingerprint": "ef1a04ce4958f8232d5221369c779bf338b973fe6f166113a71d419e667ec766",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 699,
+      "positivity": 88,
+      "impact": 42,
+      "audienceRelevance": 64,
+      "decision": "reject",
+      "judgment": "Punctajul Dianei Chetreanu este realizare personală, dar extrasul evidențiază lipsa posturilor publice, nu acces medical extins.",
+      "fingerprint": "fa8f89f094f4d0aa2154d82a48a84a7e2c22acb85ab252a0bc7d78f74ac21947",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 700,
+      "positivity": 25,
+      "impact": 65,
+      "audienceRelevance": 63,
+      "decision": "reject",
+      "judgment": "Posibila trimitere a corpului de control la Goethe nu este măsură antibullying deja aplicată.",
+      "fingerprint": "4bf5958bf72f1970228f71677ed7d29bde1e033d5e308ec56fad7f70bc60f300",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 701,
+      "positivity": 94,
+      "impact": 50,
+      "audienceRelevance": 72,
+      "decision": "candidate",
+      "judgment": "Andreea Iordăchescu a absolvit Medicina după recuperare și a ales Neurologia; portret de reziliență de verificat fără exploatarea accidentului.",
+      "fingerprint": "b1298d1d45b9825cd8c1cfc66f230bd405f1951b4bce70ae54e88e9392c9db22",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 702,
+      "positivity": 29,
+      "impact": 75,
+      "audienceRelevance": 70,
+      "decision": "reject",
+      "judgment": "Anunțul oficial al controalelor diplomelor verifică suspiciuni, fără rezultat de integritate demonstrat.",
+      "fingerprint": "befcc96540684c829255f05108e702898f064dea4ba99dc71b33d55ccb764175",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 703,
+      "positivity": 88,
+      "impact": 39,
+      "audienceRelevance": 60,
+      "decision": "reject",
+      "judgment": "Rezultatul Alexiei Mârza și intenția empatiei sunt lăudabile, dar rămân performanță individuală de examen.",
+      "fingerprint": "4a968116470d699d0beac1d74b6773f1df0105eb764b922c5098cb56f45b7b89",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 704,
+      "positivity": 21,
+      "impact": 62,
+      "audienceRelevance": 56,
+      "decision": "reject",
+      "judgment": "Suspendarea profesoarei ASE și urmărirea pentru mită sunt parte din scandalul diplomelor universitare.",
+      "fingerprint": "031c4a5bdd26ba19d294dba82abd5f90e347085626e9b6556b500fa3c0449172",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 705,
+      "positivity": 31,
+      "impact": 52,
+      "audienceRelevance": 54,
+      "decision": "reject",
+      "judgment": "Dialogul parlamentar și notele foarte divergente arată probleme la concurs, nu selecție de directori îmbunătățită.",
+      "fingerprint": "c805194005a5ca85c66d9516bb008a81eb3ebb006596c314e80455e9a295e57b",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 706,
+      "positivity": 23,
+      "impact": 68,
+      "audienceRelevance": 60,
+      "decision": "reject",
+      "judgment": "Avertismentul senatorului despre reorganizare și lipsa calendarului este conflict instituțional fără soluție livrată.",
+      "fingerprint": "9a57476e763033beff1a76c92bc94054fd2b1624ffc1edcf6ac23976fe31f33b",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 707,
+      "positivity": 26,
+      "impact": 73,
+      "audienceRelevance": 67,
+      "decision": "reject",
+      "judgment": "Controlul la universități pentru diplome de 3.000 euro rămâne anchetă asupra presupusei fraude.",
+      "fingerprint": "ca12c6c9adfa0b9f70812b11ad54c758be7bbadd3b77041669939d6fe3a401db",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 708,
+      "positivity": 19,
+      "impact": 62,
+      "audienceRelevance": 56,
+      "decision": "reject",
+      "judgment": "Planurile manageriale copiate și punctajele diferite semnalează nereguli, nu transparență nou demonstrată.",
+      "fingerprint": "b4e3c02b56bed2cb12a55f834afba905712fbfcca6ca28d173a8ecea1f325c2c",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 709,
+      "positivity": 28,
+      "impact": 58,
+      "audienceRelevance": 52,
+      "decision": "reject",
+      "judgment": "Afirmația că un concurs trebuia suspendat este critică retrospectivă, nu remediere a selecției.",
+      "fingerprint": "ece2a69c29e862d6c5e4ec4ed2416237f0343da68e85132864b7970ac3b9aace",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 710,
+      "positivity": 46,
+      "impact": 68,
+      "audienceRelevance": 61,
+      "decision": "reject",
+      "judgment": "Reacția sindicală la finanțarea prin donații cere buget garantat, dar nu anunță bani obținuți.",
+      "fingerprint": "16d2129c6afe50cad5ae2ac7f7281a4bce620cae2925eca682ea845c6ee94bfc",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 711,
+      "positivity": 69,
+      "impact": 72,
+      "audienceRelevance": 69,
+      "decision": "reject",
+      "judgment": "Formarea AI în clase și aderarea la consorțiu sunt idei ale ministrului, nu program disponibil.",
+      "fingerprint": "61fb478e7a213f1e144fdbd0d31bc108e7e48ef04e9654ea783462cab384fcd4",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 712,
+      "positivity": 20,
+      "impact": 48,
+      "audienceRelevance": 46,
+      "decision": "reject",
+      "judgment": "Evacuarea elevilor după defecțiunea electrică este intervenție într-un incident, nu renovare de siguranță încheiată.",
+      "fingerprint": "2b985e0073fb1b5c47b384c6e0fe2ed167b30717a82eb1c88f93e629394f84fc",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 713,
+      "positivity": 26,
+      "impact": 65,
+      "audienceRelevance": 58,
+      "decision": "reject",
+      "judgment": "Explicația absenței concursurilor de inspectori descrie blocaj juridic și numiri politice, nu profesionalizare.",
+      "fingerprint": "01ebd66f53a7c120a4910b80fafea0c442bc486b497fc9468114f29c0e72fcab",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 714,
+      "positivity": 72,
+      "impact": 84,
+      "audienceRelevance": 82,
+      "decision": "reject",
+      "judgment": "Cererile Salvați Copiii pentru norme digitale sunt advocacy util, fără reguli noi adoptate în extras.",
+      "fingerprint": "d2bdcea5af1b180a2576e483eb2371b85983b297141ac63829b51bbf641e224e",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 715,
+      "positivity": 73,
+      "impact": 61,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Economia de 5.600 de ore la DesignVerse este estimare comercială pentru un produs, nu impact independent măsurat.",
+      "fingerprint": "8e3443a51b4873feec091af1580a00147afb1185e40f05618f6ffdda57be8675",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 716,
+      "positivity": 71,
+      "impact": 26,
+      "audienceRelevance": 43,
+      "decision": "reject",
+      "judgment": "Telefoanele OPPO cu baterii mari sunt lansare de produs comercial; autonomia nu demonstrează durabilitate ori reparabilitate.",
+      "fingerprint": "0bf60c166ad104f2d62aca329baea5af9a390de5aa3af0ced451f4f00998ecd6",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 717,
+      "positivity": 88,
+      "impact": 64,
+      "audienceRelevance": 67,
+      "decision": "reject",
+      "judgment": "Exitul inginerilor din Balcani este succes antreprenorial extern, dar fără utilitate ori legătură românească distinctă.",
+      "fingerprint": "555af358a9e507124eee0128aea80b4771d8d2fd655e54a2cddd17e19c151ffa",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 718,
+      "positivity": 68,
+      "impact": 59,
+      "audienceRelevance": 75,
+      "decision": "reject",
+      "judgment": "Topul salariilor medicale private este informație de piață de la recrutor, fără creștere salarială comparabilă demonstrată.",
+      "fingerprint": "f2a82938cdc74821863c74171841946376dedde5ac489353d271de1ae9d607b1",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 719,
+      "positivity": 77,
+      "impact": 70,
+      "audienceRelevance": 67,
+      "decision": "reject",
+      "judgment": "Reconfirmarea ratingului BT menține o evaluare existentă, nu schimbă serviciile oferite cititorilor.",
+      "fingerprint": "b7cd56f2e8fabfa9c0f86fef7161cf8a5940f73f55ba3e36458ddf0f96fb8b58",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 720,
+      "positivity": 44,
+      "impact": 72,
+      "audienceRelevance": 77,
+      "decision": "reject",
+      "judgment": "CECCAR solicită protecție pentru firme blocate la ONRC; măsura cerută nu este încă aprobată.",
+      "fingerprint": "6ce0e7fa2fc36f46ac29b48f0cc27bd79ce8eeff856254a284c7d0a9d7b2effd",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 721,
+      "positivity": 74,
+      "impact": 73,
+      "audienceRelevance": 70,
+      "decision": "reject",
+      "judgment": "Epuizarea fondurilor zootehnice arată cerere, dar oportunitatea de aplicare este deja închisă și investițiile nu sunt livrate.",
+      "fingerprint": "40910a7a3dc9a9485db009127e8fdd268ea966fbbf462f537ef3fafc61f9fee2",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 722,
+      "positivity": 56,
+      "impact": 76,
+      "audienceRelevance": 79,
+      "decision": "reject",
+      "judgment": "Voucherele private sunt proiect contestat care poate redirecționa sponsorizări de la ONG-uri; nu beneficiu net adoptat.",
+      "fingerprint": "916f9e09afad26526ae7e3bc5ccdb438ba6eb88387efd0364beb58d4fd370dba",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 723,
+      "positivity": 24,
+      "impact": 77,
+      "audienceRelevance": 81,
+      "decision": "reject",
+      "judgment": "Vulnerabilitățile neînchise după trei luni arată conformare slabă, nu siguranță cibernetică îmbunătățită.",
+      "fingerprint": "10185b449dedb935bc2b79bbe71086d3637ecd5ef8e3e7a19d2410dfa19e096b",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 724,
+      "positivity": 72,
+      "impact": 65,
+      "audienceRelevance": 68,
+      "decision": "reject",
+      "judgment": "Protocolul IBM–ICI este cadru general pentru explorarea cooperării dual-use, fără cercetare nouă sau acces disponibil.",
+      "fingerprint": "8ea7ec8851901bff4e96874bb46c89d63a298d4b15cd0e78ee75e72246e73f7b",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 725,
+      "positivity": 34,
+      "impact": 68,
+      "audienceRelevance": 72,
+      "decision": "reject",
+      "judgment": "Problemele bonificației de 3% necesită clarificări încă cerute, nu rezolvare fiscală pentru firme.",
+      "fingerprint": "d58cfe710272acfc82f4bf9576131015404e0fee3989c38031ad4c976043938d",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 726,
+      "positivity": 40,
+      "impact": 52,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Replica despre e-Răbdarea este critică ironică a poverii fiscale, nu simplificare administrativă.",
+      "fingerprint": "aa57bc91fe62a44c656c31311dc64b66753ea07d4e71dda0711845f893fd6ea7",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 727,
+      "positivity": 18,
+      "impact": 63,
+      "audienceRelevance": 55,
+      "decision": "reject",
+      "judgment": "Contestația DIICOT privind arestul lui Georgescu este etapă judiciară politizată, fără rezultat constructiv.",
+      "fingerprint": "9888698f4195db2f3e90fba2aa0ef0e2a06170ada104f0b7da6049f4e59f51a6",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 728,
+      "positivity": 6,
+      "impact": 29,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Reținerea actriței turce pentru droguri și prostituție este știre monden-penală.",
+      "fingerprint": "9de886a4dd03aed0c652d5361b6181ef63de9ea1c52ba53bfad0e814fbcddb66",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 729,
+      "positivity": 46,
+      "impact": 61,
+      "audienceRelevance": 62,
+      "decision": "reject",
+      "judgment": "Forajele casnice sunt promovare marcată publicitar, iar lipsa rețelelor de apă este context, nu proiect public nou.",
+      "fingerprint": "074e344300c076615e8c8272d1371df03e32de46b6b88e63b5a314e17e7264af",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 730,
+      "positivity": 64,
+      "impact": 48,
+      "audienceRelevance": 58,
+      "decision": "reject",
+      "judgment": "Textul publicitar despre programul de opt ore promovează recrutarea în Iași, fără schimbare verificabilă a condițiilor de muncă.",
+      "fingerprint": "4ec8b0869e3bd01050da30d1103c51ce9a270ab171491b7e09a40f65630e46f2",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 731,
+      "positivity": 80,
+      "impact": 23,
+      "audienceRelevance": 45,
+      "decision": "reject",
+      "judgment": "Clasamentul Nürnbergului vine de la o companie de brazi și este promovare turistică, nu progres civic.",
+      "fingerprint": "9dd524c591bd5d967de70b321ba838ed05901004f714bbeb103300393d2ecf96",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 732,
+      "positivity": 7,
+      "impact": 59,
+      "audienceRelevance": 53,
+      "decision": "reject",
+      "judgment": "Perchezițiile la frații Cămătaru privesc trafic și exploatare; numele celebre nu schimbă natura penală.",
+      "fingerprint": "5b7121271194827748fbc350e7b99547559b89cdb358b0614f76845598364446",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 733,
+      "positivity": 18,
+      "impact": 92,
+      "audienceRelevance": 83,
+      "decision": "reject",
+      "judgment": "Noile tarife vamale americane anunțate ar crește barierele comerciale; nu beneficiu economic verificat.",
+      "fingerprint": "eacbb5590a371d209cf7296e6d30757224124ff8a813deaa7ae8da659db089b5",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    },
+    {
+      "index": 734,
+      "positivity": 5,
+      "impact": 91,
+      "audienceRelevance": 75,
+      "decision": "reject",
+      "judgment": "Prioritatea Kremlinului pentru teritorii în locul acordurilor comerciale indică blocarea negocierilor, nu pace.",
+      "fingerprint": "b98fe046087db9dc3ed4116b5086e64a999e04e3aa08f3f28da8d94c34614307",
+      "assessedAt": "2026-11-28T06:14:49.523Z"
+    }
+  ]
+}

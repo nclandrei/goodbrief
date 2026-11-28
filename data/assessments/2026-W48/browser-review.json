@@ -1,0 +1,13 @@
+{
+  "reviewedAt": "2026-11-28T06:54:51Z",
+  "engine": "Chromium",
+  "devicePixelRatio": 2,
+  "views": [
+    {"kind": "newsletter", "viewportWidth": 1280, "headingCount": 10, "sourceLinks": 10, "scoreRows": 0, "horizontalOverflow": false},
+    {"kind": "editor-proof", "viewportWidth": 1280, "articleCount": 10, "sourceLinks": 10, "scoreRows": 10, "horizontalOverflow": false},
+    {"kind": "newsletter", "viewportWidth": 390, "headingCount": 10, "sourceLinks": 10, "scoreRows": 0, "horizontalOverflow": false},
+    {"kind": "editor-proof", "viewportWidth": 390, "articleCount": 10, "sourceLinks": 10, "scoreRows": 10, "horizontalOverflow": false}
+  ],
+  "deliverySha256": "483259bd77de24b97a5b34744a021f08e25b35aa3ab5a22c6829239e6b6b07e2",
+  "notes": "Am inspectat newsletterul și proba cu note în browser, inclusiv capturile complete și segmentele înguste pentru Wins/Green Stuff/Quick Hits/footer. Logo-ul este încărcat, textul se încadrează, titlurile și linkurile sunt lizibile. Numărătoarea DOM confirmă toate cele 10 știri; analizele automate ale imaginilor foarte lungi au numărat contradictoriu, astfel că am reverificat prin capturi pe segmente. Previzualizările inspectate au fost comparate byte-for-byte cu HTML-urile finale și cu randările draftului/probei la verificarea predării."
+}

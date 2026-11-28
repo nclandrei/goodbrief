@@ -1,0 +1,754 @@
+{
+  "assessments": [
+    {
+      "index": 1185,
+      "positivity": 18,
+      "impact": 34,
+      "audienceRelevance": 37,
+      "decision": "reject",
+      "judgment": "Forfaitul lui Sinner la Australian Open este retragere, iar fluxul nu oferă recuperare pozitivă.",
+      "fingerprint": "127d9aaf800cfb833caf4590690ce5f0f75652a1c1f61e29a495dfdf15d60dcb",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1186,
+      "positivity": 47,
+      "impact": 79,
+      "audienceRelevance": 58,
+      "decision": "reject",
+      "judgment": "Cererea Lituaniei de desemnare a GRU este poziție de securitate, nu sancțiune europeană adoptată.",
+      "fingerprint": "328f3d2b21cf2e2e075cb2fcf14f3542bbe8ec2bf2a6c4de3ec081e6465a8b1b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1187,
+      "positivity": 60,
+      "impact": 65,
+      "audienceRelevance": 76,
+      "decision": "reject",
+      "judgment": "Negarea renunțării la liberul arbitru este dezmințire de opinie Anthropic, fără produs ori protecție nouă.",
+      "fingerprint": "50f41fcbb293b42978deb8251cbb885bacd7c84f521df0688114692119e1c9a3",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1188,
+      "positivity": 4,
+      "impact": 51,
+      "audienceRelevance": 50,
+      "decision": "reject",
+      "judgment": "Reținerea șoferului după decesul pietonului pe DN1 rămâne accident mortal și dosar penal.",
+      "fingerprint": "fd3a403bc53dd596fc238dde9f05d08b37bcc97b04ee6b11868a001a4c3b03a1",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1189,
+      "positivity": 54,
+      "impact": 92,
+      "audienceRelevance": 80,
+      "decision": "reject",
+      "judgment": "Reuniunea specială despre Ucraina și buget este eveniment de negociere fără rezultat în titlul fără extras.",
+      "fingerprint": "21c20c69435e69d17d03f1493fa8df19aab762790e3548c2aceabfaae64d022c",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1190,
+      "positivity": 83,
+      "impact": 41,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Nostalgia Steluței Luca pentru EURO în România este interviu sportiv, nu noutate de acces sau performanță.",
+      "fingerprint": "1cf2aa94ab7c7fa5b91e04c0065cac8bf81c60bcb004045c79a6e8d63112baee",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1191,
+      "positivity": 60,
+      "impact": 11,
+      "audienceRelevance": 27,
+      "decision": "reject",
+      "judgment": "Sărbătorile religioase ale zilei sunt rubrică recurentă, nu dezvoltare constructivă nouă.",
+      "fingerprint": "593ccf0383760dc313b33a9ed9efb19df26104c10f616dff26da14257aae9721",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1192,
+      "positivity": 48,
+      "impact": 91,
+      "audienceRelevance": 70,
+      "decision": "reject",
+      "judgment": "Apelul Trump–Rutte pentru neextinderea războiului nu înseamnă încetarea atacurilor.",
+      "fingerprint": "f75772d4ac4600aba3351e7f5704904d3f242da0d6b60e2f3fdad82c720bb493",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1193,
+      "positivity": 77,
+      "impact": 38,
+      "audienceRelevance": 51,
+      "decision": "reject",
+      "judgment": "Seara regală a curajului civic ar putea premia oameni utili, dar extrasul lipsește și evenimentul de joi precedă ediția.",
+      "fingerprint": "69a0f4deaf6fdc0478e64d1a079df38bf00827def6f40be05046ab648060deae",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1194,
+      "positivity": 11,
+      "impact": 86,
+      "audienceRelevance": 95,
+      "decision": "reject",
+      "judgment": "Creditul insuficient pentru apartamente noi arată deteriorarea accesibilității locuirii, nu progres.",
+      "fingerprint": "d1075a9294309ccb7cb74731dd749530476c90b8607e05ebc70cfa69905bd154",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1195,
+      "positivity": 81,
+      "impact": 88,
+      "audienceRelevance": 87,
+      "decision": "candidate",
+      "judgment": "Autorizația noii cogenerări CET Titan poate ajuta termoficarea; verific dacă e înființare sau funcționare și nu promit căldură deja livrată.",
+      "fingerprint": "1fc1775d089cb925d98a55be539ee24731aecc721c0fd6d15df3a5636c0c5fae",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1196,
+      "positivity": 50,
+      "impact": 65,
+      "audienceRelevance": 60,
+      "decision": "reject",
+      "judgment": "Creșterea aproape nulă a comerțului auto este statistică mixtă, fără beneficiu distinct pentru cititori.",
+      "fingerprint": "bb54dda7a72dd4d1a68569cc39761402774f75b3192d01c139996532e7e13ccb",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1197,
+      "positivity": 45,
+      "impact": 49,
+      "audienceRelevance": 68,
+      "decision": "reject",
+      "judgment": "Izolarea CEO-ului este analiză de sănătate organizațională, fără intervenție nouă demonstrată.",
+      "fingerprint": "f460f5891c1a349a50a2c8719b712ec5f42be07bbca7862dbe8c3f47597ff10b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1198,
+      "positivity": 24,
+      "impact": 92,
+      "audienceRelevance": 83,
+      "decision": "reject",
+      "judgment": "Tarifele propuse de 15% pentru UE sunt barieră comercială, nu rezultat economic favorabil.",
+      "fingerprint": "43cccf312aa2274f27572f861bdad1f3e6995935dd075ab548fecf67b835e2ec",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1199,
+      "positivity": 80,
+      "impact": 87,
+      "audienceRelevance": 80,
+      "decision": "candidate",
+      "judgment": "Prelungirea cadrului de ajutor energetic până în iunie 2027 este decizie concretă; verific dacă România a adoptat o schemă, nu confund permisiunea UE cu bani acordați.",
+      "fingerprint": "92eca75054738bfbc58955ff0d0423162425c074f58213e980f59705d913004f",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1200,
+      "positivity": 52,
+      "impact": 72,
+      "audienceRelevance": 83,
+      "decision": "reject",
+      "judgment": "Interviul bancar avertizează despre identitate și AI, fără serviciu de siguranță nou disponibil.",
+      "fingerprint": "0e77c128727f5a632a35dd91ec07c8476c50009007caddd3f3b3319b15a8e8e3",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1201,
+      "positivity": 65,
+      "impact": 89,
+      "audienceRelevance": 77,
+      "decision": "reject",
+      "judgment": "Finanțarea securității gazelor din Marea Neagră este prioritate propusă pentru viitorul buget, nu alocare confirmată.",
+      "fingerprint": "3e4c3788697e00cf205d45efb5115042f0a5bfb4d738ecc5bb8e0793f78aff3b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1202,
+      "positivity": 12,
+      "impact": 63,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Istoricul sancțiunilor profesorului cercetat pentru ideologie nazistă este investigație de abuz, nu educație îmbunătățită.",
+      "fingerprint": "e3cd49484d1492a14ca333ad3e77def4afcaea5b84b332d1c3c2b69ed5013f24",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1203,
+      "positivity": 57,
+      "impact": 45,
+      "audienceRelevance": 48,
+      "decision": "reject",
+      "judgment": "Ministrul justifică documentele de evaluare, dar nu anunță simplificare ori instrument nou pentru profesori.",
+      "fingerprint": "73c6ae402ea41f3479a1f1fbee53082129158d9ec49f82730cacec4bb42261f0",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1204,
+      "positivity": 62,
+      "impact": 67,
+      "audienceRelevance": 62,
+      "decision": "reject",
+      "judgment": "Termenul de joi la ora 14 pentru date salariale este procedură expirată la ediție, nu dovadă a virării banilor.",
+      "fingerprint": "534048284a2890e1eb9e7e93287c1815496c0c0a29c9958bc1c80e6697be20a7",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1205,
+      "positivity": 42,
+      "impact": 66,
+      "audienceRelevance": 60,
+      "decision": "reject",
+      "judgment": "Reacția SIPA la ultimatumul ministerului este conflict despre plăți, fără soluție încheiată.",
+      "fingerprint": "c8c40b35ccc9cd9edaaf766bcb707b16afd6c4c5e3faafe729173f13a1a41265",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1206,
+      "positivity": 75,
+      "impact": 31,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Comparația laptopurilor performante este review de produse scumpe, nu acces tehnologic nou pentru comunitate.",
+      "fingerprint": "803af13218176c622e9c8ae7c2a4491b4a3f4dabd23f990927e03c795172def6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1207,
+      "positivity": 87,
+      "impact": 64,
+      "audienceRelevance": 74,
+      "decision": "candidate",
+      "judgment": "LEMET are scară industrială și angajați reali, dar verific ce este nou acum față de istoria afacerii începută în 1992.",
+      "fingerprint": "9e647b30bc2ac362d0e7f5878be13f65ce37ab169cdeb7197c571806e23bc40e",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1208,
+      "positivity": 56,
+      "impact": 37,
+      "audienceRelevance": 62,
+      "decision": "reject",
+      "judgment": "Critica deciziilor luate din teama de AI este interviu profesional, nu rezultat nou măsurat.",
+      "fingerprint": "d9c4bffe6736700ba6004732fe3cb21a49081accaf5663bd956b94a0f2a76ea1",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1209,
+      "positivity": 81,
+      "impact": 42,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Hackathonul de entertainment oferă premii, dar fără dată sau acces în extras și cu utilitate limitată față de resurse mai largi.",
+      "fingerprint": "a3cc91f8b7e4a8600c46a80bc01c3c941a737ebab8723cd21e546320a7b7f313",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1210,
+      "positivity": 85,
+      "impact": 57,
+      "audienceRelevance": 77,
+      "decision": "candidate",
+      "judgment": "HealthON din 17 decembrie poate reuni medici și dezvoltatori pentru soluții reale; verific înscrierea și nu prezint ideile de concurs ca tratamente validate.",
+      "fingerprint": "d702119f7bc666df2df7a094019300e85191d779e45dad26ae88909ee5753806",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1211,
+      "positivity": 83,
+      "impact": 61,
+      "audienceRelevance": 82,
+      "decision": "reject",
+      "judgment": "Atelierul antibullying din 27–28 noiembrie este util, dar se termină înainte de trimiterea de luni.",
+      "fingerprint": "d28fb9b609dfd486c2add748810a4ec52501eca004037d9de28f0648a558ce03",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1212,
+      "positivity": 53,
+      "impact": 62,
+      "audienceRelevance": 73,
+      "decision": "reject",
+      "judgment": "Interviul SCUT despre costul atacurilor cibernetice este analiză de risc, nu remediere ori resursă nouă concretă.",
+      "fingerprint": "3aa82e16ba551e0f492ed17dc3dc56f72a25279f6a52394a0a2464623a4114d3",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1213,
+      "positivity": 87,
+      "impact": 44,
+      "audienceRelevance": 63,
+      "decision": "reject",
+      "judgment": "AudioBolt este prototip de hackathon de 24 de ore, cu posibile riscuri de localizare; nu impact implementat.",
+      "fingerprint": "9448811f16d552739bcb03bb04ab52c7eba883aa2eaea17bbbb3c03766ee7494",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1214,
+      "positivity": 66,
+      "impact": 35,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Calculul costului reclamelor e-commerce este sfat de consultanță, fără serviciu sau rezultat nou de interes general.",
+      "fingerprint": "0634735918dca463e67ec4f3409539d0e77a29142b933153dabd984bea4a2981",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1215,
+      "positivity": 88,
+      "impact": 48,
+      "audienceRelevance": 75,
+      "decision": "candidate",
+      "judgment": "Portretul lui Ionuț Borcan combină studii și antreprenoriat în diaspora; verific ce face Clout Pact și dacă beneficiul depășește succesul personal.",
+      "fingerprint": "2cbbddfb8be94fb9e32f7480a09a803a01b83012fc1ff16e52c18bae05141912",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1216,
+      "positivity": 21,
+      "impact": 60,
+      "audienceRelevance": 46,
+      "decision": "reject",
+      "judgment": "Acuzația de aroganță Macron–Le Pen este conflict electoral francez, nu cooperare europeană nouă.",
+      "fingerprint": "996755baa645f4977bdbb4c4a9fee0011d2609c50591192195d56791bfc1cf24",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1217,
+      "positivity": 85,
+      "impact": 43,
+      "audienceRelevance": 48,
+      "decision": "reject",
+      "judgment": "Hypercarul Ford pentru Le Mans este lansare de motorsport, nu mobilitate accesibilă sau curată.",
+      "fingerprint": "c281771285dedcd3ac52679488d7940af14c87547fc474af48d1f4e5ed114a6d",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1218,
+      "positivity": 44,
+      "impact": 79,
+      "audienceRelevance": 66,
+      "decision": "reject",
+      "judgment": "Lipsa consensului și riscurile electorale ale reformei administrative nu indică implementare ori economii realizate.",
+      "fingerprint": "9b9420571885f9850699cc916bc12f4ae8000e0bb514e999f74838280135658b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1219,
+      "positivity": 88,
+      "impact": 33,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Semifinala Spaniei în Davis este reușită sportivă străină, fără conexiune românească distinctă.",
+      "fingerprint": "821f11c106156ae9de160984d2936c50398786c4c7cb15db69d9cc6eb5ff7c16",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1220,
+      "positivity": 11,
+      "impact": 53,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Furtunile și sutele de zboruri anulate în SUA sunt perturbare de transport externă.",
+      "fingerprint": "0fd7e7ef5a1f53bec5b72a5f1c655a68a983ea8af89a35f62217d3d2820d7bb6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1221,
+      "positivity": 14,
+      "impact": 85,
+      "audienceRelevance": 74,
+      "decision": "reject",
+      "judgment": "Acuzația facturilor neplătite de 50 miliarde lei este dispută politică și problemă bugetară.",
+      "fingerprint": "3e5627212dd7328709a9411b963f6c8e990c8b75345bfe3e4e063a0aa1f94dd0",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1222,
+      "positivity": 46,
+      "impact": 29,
+      "audienceRelevance": 34,
+      "decision": "reject",
+      "judgment": "Rezultatele Europa League amestecă victorii externe cu eșecul lui Ionuț Radu, fără reușită românească selectabilă.",
+      "fingerprint": "903fedaaa3a645ed791dff8e98d85f980ff57cdaad1a8437ea72e2802ae02106",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1223,
+      "positivity": 30,
+      "impact": 1,
+      "audienceRelevance": 8,
+      "decision": "reject",
+      "judgment": "Horoscopul împăcării cu trecutul este predicție neverificabilă, nu știre.",
+      "fingerprint": "18a4c0842dae832f4333b22f61a7b7621853b54b2c776b4cc78635130632d951",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1224,
+      "positivity": 84,
+      "impact": 10,
+      "audienceRelevance": 26,
+      "decision": "reject",
+      "judgment": "Premiul Loto este câștig individual de hazard, nu progres social și nici oportunitate financiară responsabilă.",
+      "fingerprint": "2447f37442c925ded237ce88ceb5411fc890f13300eccad49286352e7cc69d5b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1225,
+      "positivity": 12,
+      "impact": 78,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Carnea contaminată cu Salmonella și retragerea ei sunt alertă de siguranță alimentară, nu îmbunătățire demonstrată a producției.",
+      "fingerprint": "480e1701fc63dbb80f018eae41f7f9064b8361b66045e24449f5baca9a978fc2",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1226,
+      "positivity": 65,
+      "impact": 87,
+      "audienceRelevance": 72,
+      "decision": "reject",
+      "judgment": "Subvențiile agricole după performanță sunt plan pentru 2028, nu reformă deja aplicată.",
+      "fingerprint": "ece0e556b75aa20fd29065a70bd390abbe88defaf96af36df55c6c9b152918d8",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1227,
+      "positivity": 10,
+      "impact": 31,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "Înfrângerea Craiovei cu 0-4 și eliminarea unui jucător sunt rezultat sportiv negativ.",
+      "fingerprint": "6dfc960452975caa95de7cc569e2514be15855cbf550ec1f95884e6e56474e32",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1228,
+      "positivity": 77,
+      "impact": 82,
+      "audienceRelevance": 78,
+      "decision": "candidate",
+      "judgment": "Cele 15 centre de colectare ar putea ajuta producători locali; verific finanțarea și stadiul, deoarece ministrul anunță abia demararea anul viitor.",
+      "fingerprint": "263b9c556c2c502f8c54761fa57de5bf38debec84a2cceb1ed7bdeecd0c140b6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1229,
+      "positivity": 86,
+      "impact": 69,
+      "audienceRelevance": 74,
+      "decision": "candidate",
+      "judgment": "Analiza genetică pe 1,4 milioane de persoane poate aduce cunoaștere solidă despre înălțime; verific studiul și raritatea variantelor, nu promit intervenții.",
+      "fingerprint": "7d1bd074dcb1820b49e31b58f052a7b85c70038249612bcf9322fddedbedb0be",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1230,
+      "positivity": 0,
+      "impact": 41,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Amenințarea mamei cu drujba este violență familială, nu poveste despre efectele jocurilor demonstrată științific.",
+      "fingerprint": "74a181bff8991a7e700979a03936d3f4aba49f01f804bf0d36e70886855ba824",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1231,
+      "positivity": 11,
+      "impact": 38,
+      "audienceRelevance": 32,
+      "decision": "reject",
+      "judgment": "Întreruperea meciului după incidente și intervenția poliției este conflict în tribune.",
+      "fingerprint": "4609fcacdbaa2896430edb26f7e47567233f24d3bc1659079f36c6155a06977d",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1232,
+      "positivity": 92,
+      "impact": 88,
+      "audienceRelevance": 93,
+      "decision": "candidate",
+      "judgment": "Ghidul nou CNAS pentru insuficiență cardiacă poate ajuta accesul la servicii decontate; verific traseul și documentul original, fără a inventa drepturi noi.",
+      "fingerprint": "4da00ef3357ac08c47e02359b199e8879f51a1b71f1a5945f8ddc8b226a0f238",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1233,
+      "positivity": 8,
+      "impact": 42,
+      "audienceRelevance": 43,
+      "decision": "reject",
+      "judgment": "Comparația ofensatoare a lui Simion este limbaj diviziv în disputa electorală, nu progres civic.",
+      "fingerprint": "acee800f351cf17bc02be61f0afc233b2d1f30be4760a275ee94e414d5cbedf0",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1234,
+      "positivity": 78,
+      "impact": 24,
+      "audienceRelevance": 33,
+      "decision": "reject",
+      "judgment": "Prelungirea contractului lui Carlos Augusto este știre internă Inter, fără reușită distinctă a lui Chivu.",
+      "fingerprint": "b3d5e027c92f81c79c870730685740a69d1762833ca035416123e720fe6b0f44",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1235,
+      "positivity": 55,
+      "impact": 79,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Cererea indexării pensiilor este poziție politică, nu venit suplimentar aprobat.",
+      "fingerprint": "c56a43e0f98b7033ca6ef12d67a173eb6840c4fa88b69a7378e14efedbe6cc4b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1236,
+      "positivity": 39,
+      "impact": 92,
+      "audienceRelevance": 92,
+      "decision": "reject",
+      "judgment": "Pensionarea mai târzie și contribuțiile mai mari sunt scenarii pentru dificultăți de finanțare, nu reformă avantajoasă certă.",
+      "fingerprint": "e565d4789518994347da167a4c0fad0ba7f27e8f3f214c0a32501a690ff690f3",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1237,
+      "positivity": 7,
+      "impact": 53,
+      "audienceRelevance": 49,
+      "decision": "reject",
+      "judgment": "Mesajul violent și acuzațiile de urmărire ale lui Simion țin de conflict politic, fără rezultat constructiv.",
+      "fingerprint": "26f9952fe493758a642bf8f0807a2f06743383e6cd04ea6dc2867934ac3fe723",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1238,
+      "positivity": 62,
+      "impact": 94,
+      "audienceRelevance": 93,
+      "decision": "reject",
+      "judgment": "Prelungirea prețului administrat al gazelor este proiect în dezbatere cu preț de producător crescut, nu factură finală garantat redusă.",
+      "fingerprint": "4b0bb5efe647059f9b8d653649b2510583e12eabc5635b3ab536f388b9bb9088",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1239,
+      "positivity": 48,
+      "impact": 87,
+      "audienceRelevance": 69,
+      "decision": "reject",
+      "judgment": "Scutul aerian polonez este plan militar de reacție la amenințări, nu pace sau serviciu civil nou.",
+      "fingerprint": "7a1c8ea8e67ef4a4b37fa7cca4a6a5447531a7a460a22b18b40d20641e1579ea",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1240,
+      "positivity": 57,
+      "impact": 85,
+      "audienceRelevance": 72,
+      "decision": "reject",
+      "judgment": "Reorganizarea cu efecte din 2028 este inițiativă politică susținută în partid, nu lege adoptată.",
+      "fingerprint": "58512da5aa114f1d14d4c45d267be053a1456d70d1b21384931edfb51119681b",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1241,
+      "positivity": 37,
+      "impact": 76,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "Opoziția lui Benea la referendumuri este dispută privind participarea, nu administrare mai eficientă demonstrată.",
+      "fingerprint": "573a5194cd0b4a4d0f8c54880ba47c18a3acd33b79a750d89cb4a2513c41e609",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1242,
+      "positivity": 5,
+      "impact": 93,
+      "audienceRelevance": 92,
+      "decision": "reject",
+      "judgment": "Investigația tăierilor legate de furnizori IKEA documentează distrugere forestieră, nu conservare realizată.",
+      "fingerprint": "98219be37652c43a2da50ed3d9fda116b2c4f0db30b371368bb2261b5e5b4b33",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1243,
+      "positivity": 42,
+      "impact": 83,
+      "audienceRelevance": 69,
+      "decision": "reject",
+      "judgment": "Costurile electorale ale desființării orașelor și județelor sunt negociere de partid, fără servicii îmbunătățite.",
+      "fingerprint": "fc3598102c7c49fadbae691e608fd9ac37d8daa88df06aee2c13d50209c3f0db",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1244,
+      "positivity": 93,
+      "impact": 93,
+      "audienceRelevance": 88,
+      "decision": "candidate",
+      "judgment": "Contractul noului spital din Lugoj este finanțare concretă pentru 11 specialități și urgențe; verific suma și calendarul fără a prezenta spitalul ca deschis.",
+      "fingerprint": "1552b321c292dd97f9d5ebbc2ed7388f6c04cde680ea1e31a796b03ee8fbf0e6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1245,
+      "positivity": 12,
+      "impact": 56,
+      "audienceRelevance": 52,
+      "decision": "reject",
+      "judgment": "Întrebările despre împrejurările sechestrării primarului rămân conflict politico-penal și speculație.",
+      "fingerprint": "b4a11f96646d59a22e8837b6aa00f248a734b3fe691aeb7d601ed1e29f2ea808",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1246,
+      "positivity": 46,
+      "impact": 82,
+      "audienceRelevance": 71,
+      "decision": "reject",
+      "judgment": "Încetinirea creșterii populației britanice din restricțiile de vize este demografie cu efecte mixte, nu acces nou pentru români.",
+      "fingerprint": "e1a8f1c7e89b823ada72b405d427f02b3e168b6f3b6ae9772fe2a254cfd700a6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1247,
+      "positivity": 31,
+      "impact": 91,
+      "audienceRelevance": 72,
+      "decision": "reject",
+      "judgment": "Apelul Germaniei și Italiei pentru neextinderea războiului arată risc de escaladare, nu acord de pace.",
+      "fingerprint": "aeb52f8597f1f05e6a21bcff0847f89c175feeb9458b9728e5022a0fe2aee736",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1248,
+      "positivity": 53,
+      "impact": 91,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Amânarea evaluării trupelor americane menține incertitudinea, fără angajament nou stabil.",
+      "fingerprint": "138c385f69d11bcc735afdde45b973cb24bb36b6e777b9a15af2324aa8a4d702",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1249,
+      "positivity": 56,
+      "impact": 73,
+      "audienceRelevance": 66,
+      "decision": "reject",
+      "judgment": "Replica procurorului general la Simion apără instituția, dar nu este reformă ori rezultat judiciar pozitiv distinct.",
+      "fingerprint": "1b1522f2dc70267f6efa89050f4b99969d717e2aadc05ffcd8eb02ec06c7b983",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1250,
+      "positivity": 34,
+      "impact": 83,
+      "audienceRelevance": 57,
+      "decision": "reject",
+      "judgment": "Actualizarea datelor a 100.000 de rezerviști britanici este pregătire militară în tensiune, nu beneficiu civil nou.",
+      "fingerprint": "4f8c5e85cd1abeea7697fab08ee450368f09d57c271099aaa9f5cfac5227f0c6",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1251,
+      "positivity": 27,
+      "impact": 66,
+      "audienceRelevance": 43,
+      "decision": "reject",
+      "judgment": "Arestarea suspecților de atac la sinagogă este prevenirea unui posibil atentat, dar povestea rămâne criminalitate și terorism.",
+      "fingerprint": "e3892715fa57940bb68d121e556c990f5158d7de999e4d21fec23b7db12bb62e",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1252,
+      "positivity": 37,
+      "impact": 92,
+      "audienceRelevance": 78,
+      "decision": "reject",
+      "judgment": "Divergențele Macron–Merz și presiunea calendarului sunt blocaje de negociere bugetară.",
+      "fingerprint": "75f3a26f8de50c94b9398f3760490252b11d0b2c5d7b4541004ca77070075b2f",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1253,
+      "positivity": 13,
+      "impact": 59,
+      "audienceRelevance": 53,
+      "decision": "reject",
+      "judgment": "Urmărirea penală a lui Simion pentru instigare privește amenințări politice, nu progres civic.",
+      "fingerprint": "12e685f1b2c80d754dd9efdfb5b5328b5bd2d6014ecacb51161a197196fcd60f",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1254,
+      "positivity": 1,
+      "impact": 68,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Sechestrarea, drogarea și șantajarea primarului Baia Mare sunt infracțiuni și posibilă influență politică.",
+      "fingerprint": "c2023e5331310d79ca46c6749d8b48e0f1d956fc1d03792ab795c6688b6c1932",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1255,
+      "positivity": 61,
+      "impact": 72,
+      "audienceRelevance": 72,
+      "decision": "reject",
+      "judgment": "Apărarea diplomatică a diasporei și solicitarea trupelor germane sunt reacții la tensiuni, fără măsuri noi obținute.",
+      "fingerprint": "1e9ff60ce0e371b5af2a011273644367a95e78c231d6a3f5efeda0385177a457",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1256,
+      "positivity": 28,
+      "impact": 65,
+      "audienceRelevance": 42,
+      "decision": "reject",
+      "judgment": "Reținerea celor suspectați de atac la sinagogă este dosar antiterorist, nu inițiativă comunitară nouă.",
+      "fingerprint": "582ff685598d91c0253ddd1ea20755d6424daa6248513cc75a30b641f8bc6a8a",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1257,
+      "positivity": 51,
+      "impact": 89,
+      "audienceRelevance": 79,
+      "decision": "reject",
+      "judgment": "Estimarea unui avertisment de 30 de zile înaintea invaziei este afirmație de securitate, nu garanție verificată sau noutate practică.",
+      "fingerprint": "763efb7f07fd2d32cc3bc1899ba1b70f28a3ad2686b26bdff0e62fccc70c4684",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1258,
+      "positivity": 17,
+      "impact": 76,
+      "audienceRelevance": 76,
+      "decision": "reject",
+      "judgment": "Diversiunea informațională denunțată la Chișinău este ingerință rusească, fără instrument nou de reziliență descris.",
+      "fingerprint": "fdcd304854e5b882cae210a3cb3de751f3d2dc57edd19463724dcd5a482724fb",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    },
+    {
+      "index": 1259,
+      "positivity": 6,
+      "impact": 73,
+      "audienceRelevance": 73,
+      "decision": "reject",
+      "judgment": "Noile atacuri AfD la români și bulgari sunt discurs discriminatoriu, nu cooperare socială pozitivă.",
+      "fingerprint": "a5722f008fd156747d53efb471f91da3e8d5d3074ab2fc6244672bf5b9c1fc5c",
+      "assessedAt": "2026-11-28T06:22:04.110Z"
+    }
+  ]
+}
