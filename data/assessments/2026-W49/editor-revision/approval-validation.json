@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-05T09:10:41.926Z",
+  "weekId": "2026-W49",
+  "stage": "editor-approved",
+  "authorization": "Da, perfect. Ship it and lock it in.",
+  "approvedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "proofHash": "6a4e398ddb5bd0e4ea132d212be56e6f17834cc954a04f3a16918555820462c1",
+  "approvedDraftHash": "28cfdc42244c11444713ed7d6d88df1d9a20c78749e2bf0a6086ef301c69dd36",
+  "deliverySha256": "4be1a8b08fea55584c25e1c3738933fdf1f56d1e9cf949c4824e779445877459",
+  "selected": 11,
+  "categoryCounts": {
+    "local-heroes": 2,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 3
+  },
+  "expectedScheduledAt": "2026-12-07T07:00:00.000Z",
+  "testEmailId": "01a24569-fea4-7152-89d9-fea355a074a5",
+  "subscriberHtmlMatchesTestEmail": true,
+  "subscriberCopyMatchesRevisedProof": true,
+  "inspectedSubscriberHtmlUnchanged": true,
+  "originalAssessmentAndEmailReceiptsPreserved": true
+}

@@ -1,0 +1,14 @@
+{
+  "completedAt": "2026-12-05T07:45:11.701Z",
+  "elapsedMs": 6057438,
+  "inputHash": "cef9e94c676f9f4a78a61790b3fcf055a2af3f199799516b5b89c546078c89cb",
+  "assessmentHash": "0b895e0226a90f7e9440a39062dfdfa9b842f02b773a81e3e5c82e381e58886a",
+  "proofHash": "a1e84e92e2d8940e98908c4ce45447199d7e9677be7f4a88273cad3c3414a1ab",
+  "input": 1434,
+  "excluded": 12,
+  "assessed": 1422,
+  "missing": 0,
+  "missingIndices": [],
+  "candidates": 121,
+  "verified": 10
+}

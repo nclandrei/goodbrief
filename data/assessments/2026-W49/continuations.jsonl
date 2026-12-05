@@ -1,0 +1,4 @@
+{"at":"2026-12-05T06:04:35.799Z","eventId":"M-65mX2Eel1KZLQD7baYLHuX","turnStatus":"done","source":"agent.end","workerStatus":"active","missing":1422,"phase":"assessment","continuations":1,"noProgress":1,"errors":0}
+{"at":"2026-12-05T07:00:14.242Z","eventId":"M-1CTkMT3I0Cwavd1KqacipQ","turnStatus":"error","source":"agent.end","workerStatus":"active","missing":0,"phase":"source-check-and-finalize","continuations":2,"noProgress":0,"errors":1}
+{"at":"2026-12-05T07:00:15.885Z","eventId":"M-0359HVWqHQv1rd76fHHEs4","turnStatus":"error","source":"agent.end","workerStatus":"active","missing":0,"phase":"source-check-and-finalize","continuations":3,"noProgress":1,"errors":2}
+{"at":"2026-12-05T07:00:17.139Z","eventId":"M-0359HVZO6EA7pyKDYnb6mB","turnStatus":"error","source":"agent.end","workerStatus":"error","missing":0,"phase":"source-check-and-finalize","continuations":3,"noProgress":2,"errors":3}

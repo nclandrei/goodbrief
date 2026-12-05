@@ -1,0 +1,102 @@
+{
+  "weekId": "2026-W49",
+  "generatedAt": "2026-12-05T07:40:36.989Z",
+  "selected": [
+    {
+      "id": "838d7002af72281e",
+      "category": "local-heroes",
+      "title": "La Brașov s-a deschis Cămara, un magazin social pentru vârstnicii cu pensii mici",
+      "summary": "Asociația Îngrijire Acasă a deschis „Cămara”, unde vârstnicii cu venituri mici iau gratuit, în fiecare lună, alimente și produse de bază de 250 de lei, cu un card încărcat cu puncte. Au acces cei cu venituri de până la 1.200 de lei, iar cei cu pensii de până la 3.000 de lei pot primi cardul după o anchetă socială. Magazinul funcționează din donații, iar brașovenii pot ajuta inclusiv cu un bax de ulei dus la sediul asociației.",
+      "positivity": 98,
+      "impact": 89,
+      "audienceRelevance": 97
+    },
+    {
+      "id": "53f2c0b478138204",
+      "category": "local-heroes",
+      "title": "Comunitatea lui Silviu Faiăr a strâns 32.000 de euro pentru victimele violenței domestice",
+      "summary": "La maratonul caritabil de 1 Decembrie, cu care a marcat șase ani de streaming, urmăritorii lui Silviu Istrate au donat 32.000 de euro pentru Asociația ANAIS, iar Banca Transilvania a adăugat 15.000. În cele circa 40 de streamuri caritabile din acești ani, comunitatea lui a strâns în total 726.000 de euro pentru cauze sociale.",
+      "positivity": 99,
+      "impact": 89,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "94382e427a87da2c",
+      "category": "wins",
+      "title": "Guvernul a mărit numărul locurilor la rezidențiat de la 5.600 la 6.423",
+      "summary": "Hotărârea adoptată vineri adaugă peste 800 de locuri pentru absolvenții de medicină care au promovat examenul, dar rămăseseră fără loc. Guvernul spune că astfel toți cei care au promovat anul acesta pot ocupa un loc într-un spital, în condițiile în care multe spitale publice duc lipsă de personal. Costul estimat este de 49 de milioane de lei pe an.",
+      "positivity": 97,
+      "impact": 96,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "0d464d31724a3f9c",
+      "category": "wins",
+      "title": "S-a deschis tunelul Momaia, iar A1 e continuă de la București la Tigveni",
+      "summary": "Din 3 decembrie se circulă pe cei 9,86 km dintre Tigveni și Curtea de Argeș ai autostrăzii Sibiu – Pitești, inclusiv prin tunelul Momaia, de 1.350 de metri. Potrivit CNAIR, e primul tunel de autostradă din România forat în versant. În tunel, viteza maximă e de 80 km/h, iar vehiculele de peste 7,5 tone nu au deocamdată acces.",
+      "positivity": 98,
+      "impact": 97,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "3636f7c3d98e6cc2",
+      "category": "wins",
+      "title": "Aplicațiile care „dezbracă” oameni cu AI sunt interzise în UE de la 2 decembrie",
+      "summary": "Regulamentul european privind inteligența artificială interzice acum sistemele AI care generează imagini sexuale cu persoane fără acordul lor, precum și materiale cu abuz sexual asupra copiilor. Comisia Europeană le-a cerut deja Google Play, App Store, Google Search și Meta să explice cum opresc răspândirea acestor aplicații. Încălcările pot fi amendate cu până la 35 de milioane de euro sau 7% din cifra de afaceri globală.",
+      "positivity": 95,
+      "impact": 95,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "8a9dbb87dc469ce8",
+      "category": "green-stuff",
+      "title": "Guvernul a aprobat noul plan de management al Deltei Dunării, după 11 ani",
+      "summary": "Noul regulament interzice turismul cu vehicule de enduro, inclusiv ATV-uri, în ariile protejate administrate de ARBDD și pune reguli pentru acces, campare și construcții. Planul prevede refacerea legăturilor dintre lacuri și Dunăre, iar cel puțin jumătate din tarifele încasate se vor întoarce în domeniul din care provin. Măsurile costă circa 1,9 miliarde de lei și vor fi aplicate etapizat, în funcție de finanțare.",
+      "positivity": 98,
+      "impact": 98,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "93a4f2a8dac9d057",
+      "category": "green-stuff",
+      "title": "Din 12 februarie 2027, poți lua mâncarea și cafeaua la pachet în recipientul tău",
+      "summary": "Regulamentul european privind ambalajele obligă localurile care vând la pachet să umple recipientele aduse de clienți, fără preț mai mare sau condiții mai proaste, și să anunțe asta la vedere. Recipientul trebuie să fie curat, iar Asociația HoReCa spune că localurile îl pot refuza dacă nu pare sigur. Din februarie 2028, localurile care nu sunt microîntreprinderi vor trebui să ofere și ambalaje reutilizabile.",
+      "positivity": 94,
+      "impact": 93,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "1307766d5c5dc324",
+      "category": "green-stuff",
+      "title": "Lângă parcul solar Studina se construiește o baterie de 250 MWh",
+      "summary": "Parcul fotovoltaic de 174 MWp din Olt funcționează din februarie, iar alături se lucrează acum la un sistem de stocare de 120 MW / 250 MWh. Când va fi gata, bateria va permite ca o parte din energia solară produsă ziua să fie folosită seara. Se estimează că parcul produce anual cât consumă circa 122.500 de gospodării.",
+      "positivity": 95,
+      "impact": 94,
+      "audienceRelevance": 98
+    },
+    {
+      "id": "f6cc7ef7fc23e481",
+      "category": "quick-hits",
+      "title": "România a testat alerte de urgență transmise prin sateliții Galileo",
+      "summary": "Pe 26 și 27 noiembrie, mesaje de avertizare trimise de IGSU au ajuns prin sateliții europeni Galileo pe un smartphone obișnuit, cu o aplicație în versiune beta. Sistemul e gândit pentru dezastrele în care cad rețelele mobile; deocamdată a fost doar un test, iar populația nu a primit nicio alertă.",
+      "positivity": 97,
+      "impact": 96,
+      "audienceRelevance": 99
+    },
+    {
+      "id": "3c5a35e4142c083b",
+      "category": "quick-hits",
+      "title": "Tehnicile tradiționale de făcut iaurt intră în patrimoniul imaterial UNESCO",
+      "summary": "Înscrierea a fost aprobată la reuniunea comitetului UNESCO de la Xiamen, după o candidatură comună a României, Bulgariei și Turciei. Tot acolo, dosarul transhumanței, coordonat de România, s-a extins de la 10 la 16 țări.",
+      "positivity": 95,
+      "impact": 87,
+      "audienceRelevance": 97
+    }
+  ],
+  "wrapperCopy": {
+    "greeting": "Bună dimineața!",
+    "intro": "Vestea mare a săptămânii vine din Delta Dunării: după 11 ani, are un plan nou de management. Mai avem un tunel de autostradă deschis la Momaia și un magazin social pentru vârstnicii din Brașov.",
+    "signOff": "Să ai o săptămână bună,\nGood Brief",
+    "shortSummary": "Plan nou pentru Delta Dunării, tunelul Momaia deschis și un magazin social la Brașov."
+  }
+}

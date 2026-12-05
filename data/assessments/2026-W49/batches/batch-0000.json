@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 0,
+      "positivity": 4,
+      "impact": 77,
+      "audienceRelevance": 76,
+      "decision": "reject",
+      "judgment": "Avertismentul lui Ștefănuță privește ascensiunea extremismului și vulnerabilitatea Europei; miza este reală, dar relatarea transmite o amenințare, nu un progres.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "d1bc493e2ed46969149276164113bc70421f431cef4324c9fe779731862fedbf"
+    },
+    {
+      "index": 1,
+      "positivity": 70,
+      "impact": 28,
+      "audienceRelevance": 24,
+      "decision": "reject",
+      "judgment": "Trenul festiv Roma–München oferă o experiență turistică plăcută, însă fragmentul nu arată o conexiune nouă utilă românilor sau un beneficiu public distinct.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "98f2908ebffdf6498798b16f360ae3c5e5ef5fdb82f51bc2e02627d35e25db53"
+    },
+    {
+      "index": 2,
+      "positivity": 7,
+      "impact": 85,
+      "audienceRelevance": 91,
+      "decision": "reject",
+      "judgment": "Posibila taxare a remitențelor din Spania ar conta mult pentru familiile românești; este însă un risc politic discutat, nu o măsură favorabilă deja adoptată.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "9589ed1fabc56ec3991f59180393d0bea2796ece0a259b3219ea30557078c8dd"
+    },
+    {
+      "index": 3,
+      "positivity": 32,
+      "impact": 44,
+      "audienceRelevance": 46,
+      "decision": "reject",
+      "judgment": "Avansul aurului la începutul ședinței coexistă cu trei luni de depreciere; oscilația unei investiții nu dovedește o îmbunătățire pentru comunitate.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "7d2631ac16b3c4fbeac420f0012e14862e1bb2fbe4eb06b07b6b50dad6713ea1"
+    },
+    {
+      "index": 4,
+      "positivity": 1,
+      "impact": 48,
+      "audienceRelevance": 18,
+      "decision": "reject",
+      "judgment": "Furtul în creștere al acoperișurilor templelor japoneze este o pierdere de patrimoniu provocată de scumpirea cuprului, fără rezultat pozitiv în relatare.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "bbd3d8f886115b3acea382649ffd43408fe05c72f88058725cd9eaa168bcf37f"
+    },
+    {
+      "index": 5,
+      "positivity": 24,
+      "impact": 69,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Relaxarea exporturilor elvețiene de arme schimbă politica de neutralitate, dar păstrează interdicția pentru Ucraina și nu oferă un beneficiu civic clar.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "f8ec114206fb844a8340223b7473da2b01f7198a37621ffdbdb1937c91abbeac"
+    },
+    {
+      "index": 6,
+      "positivity": 11,
+      "impact": 35,
+      "audienceRelevance": 59,
+      "decision": "reject",
+      "judgment": "Afirmația lui Siegfried Mureșan despre izolarea PSD este o interpretare partizană a scrutinului spaniol, fără o realizare concretă de prezentat cititorilor.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "ac19f9f65cba4cbd466fc2e9eef40513e7029237ca9ee1e94fc66acec5d730d9"
+    },
+    {
+      "index": 7,
+      "positivity": 87,
+      "impact": 64,
+      "audienceRelevance": 81,
+      "decision": "candidate",
+      "judgment": "Reașezarea tronului lui Carol I în Sala Tronului poate face patrimoniul MNAR mai accesibil publicului; merită verificate data revenirii și condițiile de vizitare.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "87107b7554fd2bbc5dfa63af831211f367ab379ee97098474b7769e3298f0a2c"
+    },
+    {
+      "index": 8,
+      "positivity": 16,
+      "impact": 61,
+      "audienceRelevance": 54,
+      "decision": "reject",
+      "judgment": "Bucuria liderilor dreptei după victoria PP descrie competiția politică europeană; reacțiile festive nu constituie prin ele însele o veste bună pentru cititori.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "1c6b4f15e27356c96d26ab2ecee951e9d6a7622b037e690c064c08832019dc81"
+    },
+    {
+      "index": 9,
+      "positivity": 63,
+      "impact": 76,
+      "audienceRelevance": 85,
+      "decision": "reject",
+      "judgment": "Dreptul profesorilor la deconectare este relevant pentru viața profesională, însă USLIP solicită abia o dezbatere și nu anunță protecții introduse efectiv.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "cb1295d9a2d46b1b9a06560d9e315166bde976ea2d2d0b1e37a07360d3cbeae1"
+    },
+    {
+      "index": 10,
+      "positivity": 62,
+      "impact": 31,
+      "audienceRelevance": 64,
+      "decision": "reject",
+      "judgment": "Explicația CFR despre Crucea Sfântului Andrei poate ajuta cultura rutieră, dar descrie un indicator vechi și o legătură istorică, fără noutate de serviciu.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "5acfff9e8dce00a55eaafed92f28c58db1d6a82f6c133ea691c20edd9e6604ec"
+    },
+    {
+      "index": 11,
+      "positivity": 9,
+      "impact": 43,
+      "audienceRelevance": 24,
+      "decision": "reject",
+      "judgment": "Dosarul lui Sarkozy și riscul unei noi pedepse cu închisoarea țin de cronica judiciară; fragmentul nu documentează o schimbare pozitivă dincolo de proces.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "24f6f7a4e296bb7c79a100143010152d6413b9e382854aed7197ea5fe047600b"
+    },
+    {
+      "index": 12,
+      "positivity": 0,
+      "impact": 72,
+      "audienceRelevance": 19,
+      "decision": "reject",
+      "judgment": "Atacul din școala sud-coreeană a produs răniți și un stop cardio-respirator; reținerea suspectului nu schimbă premisa violentă a știrii.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "06c918ab18d0d2780269308de753b9e565b3fb912e6e15dbf1797e4cdef40db0"
+    },
+    {
+      "index": 13,
+      "positivity": 39,
+      "impact": 57,
+      "audienceRelevance": 29,
+      "decision": "reject",
+      "judgment": "Trump promite o lege pentru readucerea producțiilor la Hollywood, dar intenția protecționistă nu reprezintă încă un program aplicat sau un câștig demonstrat.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "c9e35c301ce1ec6cce0d9b571f16a9c419072ec68fe8b1a2e619c618d3f079ca"
+    },
+    {
+      "index": 14,
+      "positivity": 71,
+      "impact": 85,
+      "audienceRelevance": 65,
+      "decision": "reject",
+      "judgment": "IRIS2 are potențial important pentru comunicațiile europene, însă acest fragment reia planul unei constelații cu lansări în 2029, fără o etapă nouă precizată.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "c63756a158f572e4346bb5b1a855f57d119848eba403ed1504c2ba99ebc0ca45"
+    },
+    {
+      "index": 15,
+      "positivity": 67,
+      "impact": 19,
+      "audienceRelevance": 61,
+      "decision": "reject",
+      "judgment": "Istoria fasolei cu ciolan de 1 Decembrie este o lectură de sezon agreabilă, nu o inițiativă nouă; momentul festiv va fi trecut la ediția de luni.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "b89f36e861fd8ddaa02df14989617e9f3720650e92237027348b33ad49cb40f5"
+    },
+    {
+      "index": 16,
+      "positivity": 43,
+      "impact": 43,
+      "audienceRelevance": 68,
+      "decision": "reject",
+      "judgment": "Textul despre XTB și portofolii are un cadru comercial al investițiilor; extrasul nu dovedește rezultate educaționale sau un serviciu public nou pentru adolescenți.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "7a29aebc5e97106acf90b77a48aa71724231e291eb35d34c9d126501b4aeaadb"
+    },
+    {
+      "index": 17,
+      "positivity": 0,
+      "impact": 76,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Seismul de 7,4 din Insulele Aleutine și avertizarea privind replicile descriu un pericol natural; extrasul nu prezintă prevenție realizată ori reconstrucție.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "39e634fbe5c19887af30925eef2f7e1493219dc430dbb2e8c8466581bab4a65a"
+    },
+    {
+      "index": 18,
+      "positivity": 64,
+      "impact": 16,
+      "audienceRelevance": 53,
+      "decision": "reject",
+      "judgment": "Prezentarea tradiției despre apostolul Andrei și Dobrogea este explicativă și religioasă, fără un eveniment nou sau o schimbare tangibilă pentru comunitate.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "f3d07b7fca3f75f9af8cfdfe2ebe0170742130caa2d920e8a39ad339736af348"
+    },
+    {
+      "index": 19,
+      "positivity": 76,
+      "impact": 11,
+      "audienceRelevance": 57,
+      "decision": "reject",
+      "judgment": "Numărul românilor care poartă numele Andrei și Andreea oferă culoare onomastică, dar nu o realizare; sărbătoarea din 30 noiembrie precedă lectura ediției.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "731deb42994ab2fc12ea8ae1ca70cb2130b8f5169f12d1c8b897ca553ae29658"
+    },
+    {
+      "index": 20,
+      "positivity": 85,
+      "impact": 59,
+      "audienceRelevance": 28,
+      "decision": "reject",
+      "judgment": "Întoarcerea primului astronaut pakistanez dintr-o misiune chineză este o reușită științifică, însă legătura cu cititorii români este mai slabă decât a progreselor locale.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "db21fb8cfdc11a35c3816b9334d34d5d6915a5fa077246ea00c551a41a755542"
+    },
+    {
+      "index": 21,
+      "positivity": 23,
+      "impact": 45,
+      "audienceRelevance": 21,
+      "decision": "reject",
+      "judgment": "Vizita anunțată a lui Kim Jong Un în China este o evoluție diplomatică fără acord concret sau efect pozitiv identificabil în extrasul agențiilor oficiale.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "c2d4b86785e734df2c10090544c4e8252226c911701c0ce31a1fcb0641c3bcb3"
+    },
+    {
+      "index": 22,
+      "positivity": 5,
+      "impact": 18,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Ironiile lui Trump la adresa lui Pedro Sánchez adaugă conflict verbal după alegeri, nu informație despre o îmbunătățire a vieții oamenilor.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "90a7ec050ff20ec6b11d01cfbe01f948e76434c4c764f47a32227d9bc8d3953e"
+    },
+    {
+      "index": 23,
+      "positivity": 91,
+      "impact": 47,
+      "audienceRelevance": 59,
+      "decision": "candidate",
+      "judgment": "Aurul echipei feminine de sabie la Boston este un rezultat internațional concret, cu finală câștigată 45–38; poate funcționa ca știre scurtă dacă lotul rămâne variat.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "7f410e0db925f9aa777dd5cd2e69c27d70772294f5fafee67285b0a69717dd1e"
+    },
+    {
+      "index": 24,
+      "positivity": 38,
+      "impact": 51,
+      "audienceRelevance": 28,
+      "decision": "reject",
+      "judgment": "Victoria lui Stoianoglo în Găgăuzia este un rezultat electoral regional; declarația pro-UE nu dovedește încă un progres civic excepțional sau un efect pentru România.",
+      "assessedAt": "2026-12-05T06:08:49.047Z",
+      "fingerprint": "e03a697ecae6a3254a29c8eb14f3ff998eb73e14d375a49c837347cfa8547e9e"
+    }
+  ]
+}
