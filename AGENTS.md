@@ -77,6 +77,9 @@ docs/               # Optional plans/specs only when a task explicitly asks for 
 public/             # Static assets
 ```
 
+## Git Workflow
+We use trunk-based development: always commit and merge straight to `main`. Never open pull requests or create feature branches, and don't ask about PRs.
+
 ## Documentation
 
 Avoid adding new planning docs unless the task explicitly asks for them.
