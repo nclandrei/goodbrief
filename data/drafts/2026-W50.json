@@ -168,12 +168,30 @@
     "flagged": [],
     "status": "passed",
     "approvalSource": "editor-review",
-    "checkedAt": "2026-12-12T10:37:40.411Z"
+    "checkedAt": "2026-12-12T16:27:52.706Z"
   },
   "firstSection": "green-stuff",
   "deliveryLock": {
     "version": 1,
-    "approvedSha256": "f80c03b165f610095654fff59220e827c758b14b5fcbdcf932c71f414e62447a",
-    "approvedAt": "2026-12-12T10:37:40.411Z"
+    "approvedSha256": "2154bd7804ed4eeb9a206d320a7e751c6a4325925fac19e92bfe383b5d11a086",
+    "approvedAt": "2026-12-12T16:27:52.706Z"
+  },
+  "theme": {
+    "id": "first-snow",
+    "name": "Prima ninsoare",
+    "scene": "first-snow",
+    "header": {
+      "url": "https://goodbrief.ro/email/themes/holiday/first-snow/header.gif",
+      "alt": "Good Brief: un sat de munte sub prima ninsoare",
+      "width": 600,
+      "height": 300,
+      "placeholderColor": "#dfe9f3"
+    },
+    "palette": {
+      "page": "#dfe9f3",
+      "accent": "#2f5f8f",
+      "band": "#dfe9f3",
+      "bandText": "#26405a"
+    }
   }
 }
