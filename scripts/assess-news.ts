@@ -17,7 +17,10 @@ try {
     if (existsSync(runPath)) throw new Error('Refusing to overwrite a run; resume it instead');
     const raw = load(argument) as WeeklyBuffer;
     if (existsSync(inputPath) && hash(load(inputPath)) !== hash(raw)) throw new Error('Interrupted initialization has a different input snapshot');
-    const run = startAssessment(raw, new Date().toISOString());
+    // Eligibility is judged at the review clock that weekly-review.ts uses, not wall time.
+    const asOf = new Date(process.env.GOODBRIEF_REVIEW_NOW || Date.now());
+    if (!Number.isFinite(asOf.getTime())) throw new Error('Invalid GOODBRIEF_REVIEW_NOW review clock');
+    const run = startAssessment(raw, asOf.toISOString());
     save(inputPath, raw);
     save(join(directory, 'input-manifest.json'), { acquiredAt: run.startedAt, weekId: raw.weekId, inputHash: run.inputHash,
       rows: raw.articles.map((a, index) => ({ index, id: a?.id, fingerprint: fingerprint(raw, index) })) });

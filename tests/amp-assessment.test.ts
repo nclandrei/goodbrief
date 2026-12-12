@@ -65,7 +65,9 @@ test('eligibility records malformed, repeated, future and stale inputs, includin
 
 test('CLI survives interruption, rejects a bad batch atomically, resumes and blocks unfinished proof', () => {
   const dir = mkdtempSync(join(tmpdir(), 'amp-assessment-'));
-  const cli = (...args: string[]) => execFileSync(process.execPath, ['--import', 'tsx', join(WORKSPACE_ROOT, 'scripts/assess-news.ts'), ...args], { encoding: 'utf8', stdio: 'pipe' });
+  // Pin the review clock: the fixture's stories must stay inside the 14-day window.
+  const cli = (...args: string[]) => execFileSync(process.execPath, ['--import', 'tsx', join(WORKSPACE_ROOT, 'scripts/assess-news.ts'), ...args],
+    { encoding: 'utf8', stdio: 'pipe', env: { ...process.env, GOODBRIEF_REVIEW_NOW: now } });
   try {
     const path = join(dir, 'raw.json'); writeFileSync(path, JSON.stringify(raw));
     // Simulate death during init after snapshot persistence, before ledger persistence.
