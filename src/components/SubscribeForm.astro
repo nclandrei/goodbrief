@@ -5,7 +5,8 @@ interface Props {
 }
 
 const { class: className = '', showHeading = true } = Astro.props;
-const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
+// Public Turnstile site key for goodbrief.ro; the matching secret lives in Pages as TURNSTILE_SECRET_KEY.
+const turnstileSiteKey = '0x4AAAAAAGsXfFYMO8zaDdXa';
 ---
 
 <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
