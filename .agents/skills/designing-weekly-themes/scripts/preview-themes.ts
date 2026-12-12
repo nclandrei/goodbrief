@@ -1,7 +1,7 @@
 #!/usr/bin/env npx tsx
 // Renders a draft's newsletter in each proposed theme, plus chooser.html: one email
 // with all three themes and buttons that switch between them.
-// Previews only: the delivered email still comes from scripts/lib/newsletter-email.ts.
+// Applying the editor's choice to the draft is scripts/apply-theme.ts.
 // Usage: npx tsx preview-themes.ts <themes.json> <draft.json> <output-dir> [--art <id>=<header.gif>]... [--send]
 // --send emails chooser.html once to the single editor (TEST_EMAIL, else the Amp account
 // email), with the headers attached inline; a receipt in <output-dir> stops repeats.
@@ -76,15 +76,20 @@ function headerRows(theme: Theme) {
 const HEADER = /<!-- Header -->[\s\S]*?<!-- Intro -->/;
 const [plainBody, plainFooter] = plain.split('<!-- Footer -->');
 
+// Each preview is the delivered email itself: the theme as apply-theme.ts stores it,
+// rendered by the production builder, with the header pointed at the local copy.
 for (const theme of themes) {
-  const { page, accent, band, bandText } = theme.palette;
-  const body = plainBody.replaceAll('#f5f1eb', page).replaceAll('#3d5f46', accent)
-    .replace(HEADER, `<!-- Header -->\n          ${headerRows(theme)}\n\n          <!-- Intro -->`);
-  const footer = plainFooter
-    .replace('background-color: #f9fafb;', `background-color: ${band};`)
-    .replace(/(border-radius: 0 0 8px 8px;">)/, `$1\n              <p style="margin: 0 0 16px 0; font-size: 16px; color: ${bandText}; line-height: 1.5;">${escape(theme.closing)}</p>`)
-    .replaceAll('#6b7280', bandText).replaceAll('#3d5f46', bandText);
-  writeFileSync(join(dir, `${theme.id}.html`), `${body}<!-- Footer -->${footer}`);
+  const { src, height, poster, file } = headerImage(theme);
+  if (!file) throw new Error(`Theme ${theme.id} needs --art <id>=<header.gif>`);
+  const url = `https://goodbrief.ro/email/themes/preview/${theme.id}.gif`;
+  const { html } = buildNewsletterEmail({
+    ...draft,
+    theme: {
+      id: theme.id, name: theme.name, garland: theme.garland, closing: theme.closing, palette: theme.palette,
+      header: { url, alt: theme.headerArt.alt, width: 600, height, placeholderColor: poster },
+    },
+  });
+  writeFileSync(join(dir, `${theme.id}.html`), html.replace(url, src));
   console.log(`${theme.name}: ${join(dir, `${theme.id}.html`)}`);
 }
 

@@ -295,6 +295,17 @@ async function handleSend(
   }
 }
 
+// A themed header is a goodbrief.ro image; a broken image must not reach subscribers.
+async function assertThemeHeaderLive(url: string): Promise<void> {
+  const response = await fetch(url);
+  const type = response.headers.get('content-type') ?? '';
+  if (!response.ok || !type.startsWith('image/')) {
+    throw new Error(
+      `Theme header ${url} is not live (HTTP ${response.status}, ${type || 'no content type'}). Push it to main and wait for the Cloudflare Pages deploy before sending.`
+    );
+  }
+}
+
 // Main entry point
 async function main(): Promise<void> {
   const args = parseArgs();
@@ -325,6 +336,11 @@ async function main(): Promise<void> {
   const { html, subject, deliverySha256 } = email;
   console.log('✓ Email rendered\n');
   console.log(`Delivery SHA-256: ${deliverySha256}\n`);
+
+  if (draft.theme && args.mode !== 'preview') {
+    await assertThemeHeaderLive(draft.theme.header.url);
+    console.log(`✓ Theme "${draft.theme.name}" header is live`);
+  }
 
   // Handle mode
   switch (args.mode) {

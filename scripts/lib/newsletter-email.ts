@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import type {
   ArticleCategory,
   NewsletterDraft,
+  NewsletterTheme,
   ProcessedArticle,
   WrapperCopy,
 } from '../types.js';
@@ -49,17 +50,45 @@ export function groupArticlesByCategory(
   return groups;
 }
 
+const HEX_COLOR = /^#[0-9a-f]{6}$/i;
+const THEME_HEADER_URL = /^https:\/\/goodbrief\.ro\/email\/themes\/[\w./-]+\.(gif|png|jpg)$/;
+
+function escapeThemeText(value: string): string {
+  return value.replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]!);
+}
+
+export function validateNewsletterTheme(theme: NewsletterTheme): void {
+  const { header, palette } = theme;
+  if (!theme.id || !theme.name || !theme.garland || !theme.closing || !header?.alt) {
+    throw new Error(`Theme ${theme.id || '(no id)'} is missing its name, garland, closing or header alt text`);
+  }
+  if (!THEME_HEADER_URL.test(header.url)) {
+    throw new Error(`Theme ${theme.id} header must be hosted under https://goodbrief.ro/email/themes/`);
+  }
+  if (!Number.isInteger(header.width) || !Number.isInteger(header.height) || header.width < 1 || header.height < 1) {
+    throw new Error(`Theme ${theme.id} header needs whole-pixel width and height`);
+  }
+  for (const color of [header.placeholderColor, palette?.page, palette?.accent, palette?.band, palette?.bandText]) {
+    if (!HEX_COLOR.test(color ?? '')) throw new Error(`Theme ${theme.id} has an invalid colour: ${color}`);
+  }
+}
+
 export function renderNewsletterHtml(
   grouped: GroupedArticles,
   copy: WrapperCopy,
   weekId: string,
-  firstSection?: ArticleCategory
+  firstSection?: ArticleCategory,
+  theme?: NewsletterTheme
 ): string {
-  const brandGreen = '#3d5f46';
+  if (theme) validateNewsletterTheme(theme);
+  const brandGreen = theme?.palette.accent ?? '#3d5f46';
   const darkText = '#1f2937';
   const grayText = '#6b7280';
   const lightGray = '#e5e7eb';
   const bgColor = '#ffffff';
+  const pageBackground = theme?.palette.page ?? '#f5f1eb';
+  const footerText = theme?.palette.bandText ?? grayText;
+  const footerLink = theme?.palette.bandText ?? brandGreen;
 
   const sectionConfig: Record<
     ArticleCategory,
@@ -120,17 +149,26 @@ export function renderNewsletterHtml(
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Good Brief ${weekId}</title>
 </head>
-<body style="margin: 0; padding: 0; background-color: #f5f1eb; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #f5f1eb;">
+<body style="margin: 0; padding: 0; background-color: ${pageBackground}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: ${pageBackground};">
     <tr>
       <td align="center" style="padding: 32px 16px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width: 600px; background-color: ${bgColor}; border-radius: 8px;">
           <!-- Header -->
+          <tr>${theme ? `
+            <td align="center" style="padding: 0; background-color: ${theme.header.placeholderColor}; border-radius: 8px 8px 0 0;">
+              <img src="${theme.header.url}" alt="${escapeThemeText(theme.header.alt)}" width="${theme.header.width}" height="${theme.header.height}" style="display: block; width: 100%; max-width: ${theme.header.width}px; height: auto; border: 0; border-radius: 8px 8px 0 0; background-color: ${theme.header.placeholderColor};">
+            </td>
+          </tr>
           <tr>
+            <td align="center" style="padding: 18px 24px 8px 24px;">
+              <p style="margin: 0 0 12px 0; font-size: 16px; color: ${brandGreen}; letter-spacing: 4px;">${escapeThemeText(theme.garland)}</p>
+              <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>
+            </td>` : `
             <td align="center" style="padding: 32px 24px 16px 24px;">
               <img src="https://goodbrief.ro/logo.png" alt="Good Brief" width="120" style="display: block; margin-bottom: 8px;">
               <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>
-            </td>
+            </td>`}
           </tr>
 
           <!-- Intro -->
@@ -172,12 +210,13 @@ export function renderNewsletterHtml(
 
           <!-- Footer -->
           <tr>
-            <td align="center" style="padding: 24px; background-color: #f9fafb; border-radius: 0 0 8px 8px;">
-              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${grayText};">
-                Good Brief · <a href="https://goodbrief.ro" style="color: ${brandGreen};">goodbrief.ro</a>
+            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">${theme ? `
+              <p style="margin: 0 0 16px 0; font-size: 16px; color: ${footerText}; line-height: 1.5;">${escapeThemeText(theme.closing)}</p>` : ''}
+              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${footerText};">
+                Good Brief · <a href="https://goodbrief.ro" style="color: ${footerLink};">goodbrief.ro</a>
               </p>
-              <p style="margin: 0; font-size: 12px; color: ${grayText};">
-                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: ${grayText};">Unsubscribe</a>
+              <p style="margin: 0; font-size: 12px; color: ${footerText};">
+                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: ${footerText};">Unsubscribe</a>
               </p>
             </td>
           </tr>
@@ -208,7 +247,7 @@ export function buildNewsletterEmail(draft: NewsletterDraft): NewsletterEmail {
 
   const articles = draft.selected.slice(0, MAX_SENDABLE_ARTICLE_COUNT);
   const grouped = groupArticlesByCategory(articles);
-  const html = renderNewsletterHtml(grouped, draft.wrapperCopy, draft.weekId, draft.firstSection);
+  const html = renderNewsletterHtml(grouped, draft.wrapperCopy, draft.weekId, draft.firstSection, draft.theme);
 
   return {
     subject: NEWSLETTER_SUBJECT,

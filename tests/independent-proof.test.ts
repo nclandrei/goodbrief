@@ -307,6 +307,16 @@ test('weekly editor handoff requires manual review, sends once, and never approv
         ['💚 GREEN STUFF', '🌱 LOCAL HEROES', '🏆 WINS', '✨ QUICK HITS']);
     }
     assert.equal(JSON.parse((await weekly('prepare', threadId, '--week', weekId)).stdout).status, 'editor-ready');
+    // The editor's theme choice, like section order, changes the look but not the reviewed edition.
+    draft.theme = {
+      id: 'tema', name: 'Tema', garland: '✦ ✦', closing: 'Pe luni.',
+      header: { url: 'https://goodbrief.ro/email/themes/x/tema.gif', alt: 'Antet', width: 600, height: 400, placeholderColor: '#334455' },
+      palette: { page: '#eeeeee', accent: '#9c2f12', band: '#1d1a3a', bandText: '#f8d9a0' },
+    };
+    writeFileSync(draftPath, JSON.stringify(draft));
+    await weekly('stage', directory);
+    assert.match(readFileSync(join(directory, 'newsletter.html'), 'utf8'), /email\/themes\/x\/tema\.gif/);
+    assert.equal(JSON.parse((await weekly('prepare', threadId, '--week', weekId)).stdout).status, 'editor-ready');
     assert.match((await weekly('deliver', directory)).stdout, /not sending again/);
     assert.equal(readFileSync(receiptPath, 'utf8'), receipt);
     assert.equal(requests.length, 1);

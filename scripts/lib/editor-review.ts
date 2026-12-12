@@ -65,10 +65,11 @@ function sameJsonFile(path: string, value: unknown): void {
   writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`, { flag: 'wx' });
 }
 
-// Section order may change after an editor receives the proof; its receipt still binds
-// every other draft field. Subscriber approval hashes the fully rendered order too.
+// Section order and the chosen theme may change after an editor receives the proof;
+// its receipt still binds every other draft field. Subscriber approval hashes the fully
+// rendered email, including both.
 function reviewedDraftContent(draft: NewsletterDraft): NewsletterDraft {
-  const { firstSection, ...content } = draft;
+  const { firstSection, theme: _theme, ...content } = draft;
   getNewsletterSectionOrder(firstSection);
   return content;
 }
@@ -80,9 +81,10 @@ export async function stageEditorReview(root: string, directory: string, proof: 
   const draftPath = join(root, 'data', 'drafts', `${proof.weekId}.json`);
   if (existsSync(draftPath)) {
     const stored = readJson<NewsletterDraft>(draftPath);
-    if (stored.firstSection !== undefined) {
+    if (stored.firstSection !== undefined || stored.theme !== undefined) {
       if (hash(reviewedDraftContent(stored)) !== hash(draft)) throw new Error(`Refusing to replace different reviewed content at ${draftPath}`);
-      draft.firstSection = stored.firstSection;
+      if (stored.firstSection !== undefined) draft.firstSection = stored.firstSection;
+      if (stored.theme !== undefined) draft.theme = stored.theme;
     }
   }
   const history = loadHistoricalArticles({ rootDir: root, currentWeekId: proof.weekId, draftLookback: 4 });

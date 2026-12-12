@@ -77,3 +77,31 @@ test('selections beyond the sendable cap are truncated in draft order', () => {
     new RegExp(`Titlu editorial ${MAX_SENDABLE_ARTICLE_COUNT + 1}\\b`)
   );
 });
+
+const theme = {
+  id: 'roata-de-foc',
+  name: 'Roata de foc',
+  header: { url: 'https://goodbrief.ro/email/themes/2099-W50/roata-de-foc-0123abcd.gif', alt: 'Roata "GB" coboară dealul', width: 600, height: 400, placeholderColor: '#5d4b44' },
+  palette: { page: '#f6ecdd', accent: '#9c2f12', band: '#1d1a3a', bandText: '#f8d9a0' },
+  garland: '✦ ✧ ✦',
+  closing: 'Plăcintă & vești bune <până luni>',
+};
+
+test('a chosen theme restyles the delivered email and changes its delivery hash', () => {
+  const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
+  const plain = buildNewsletterEmail(draft);
+  const themed = buildNewsletterEmail({ ...draft, theme });
+  assert.notEqual(themed.deliverySha256, plain.deliverySha256);
+  assert.equal(buildNewsletterEmail({ ...draft, theme }).deliverySha256, themed.deliverySha256);
+  assert.match(themed.html, /<img src="https:\/\/goodbrief\.ro\/email\/themes\/2099-W50\/roata-de-foc-0123abcd\.gif" alt="Roata &quot;GB&quot; coboară dealul" width="600" height="400"/);
+  assert.doesNotMatch(themed.html, /logo\.png|#3d5f46|#f5f1eb/);
+  assert.match(themed.html, /<h2 style="[^"]*color: #9c2f12;/);
+  assert.match(themed.html, /background-color: #1d1a3a;[^>]*>\s*<p[^>]*color: #f8d9a0;[^>]*>Plăcintă &amp; vești bune &lt;până luni&gt;<\/p>/);
+  assert.match(plain.html, /logo\.png/);
+});
+
+test('a theme must use an image hosted on goodbrief.ro and valid colours', () => {
+  const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
+  assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...theme, header: { ...theme.header, url: 'https://example.com/x.gif' } } }), /goodbrief\.ro\/email\/themes/);
+  assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...theme, palette: { ...theme.palette, accent: 'red' } } }), /invalid colour/);
+});

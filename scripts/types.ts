@@ -119,6 +119,17 @@ export interface WeeklyBuffer {
   lastUpdated: string;
 }
 
+/** An edition's look, chosen by the editor; written by scripts/apply-theme.ts. */
+export interface NewsletterTheme {
+  id: string;
+  name: string;
+  /** Animated header hosted on goodbrief.ro, shown at width × height. */
+  header: { url: string; alt: string; width: number; height: number; placeholderColor: string };
+  palette: { page: string; accent: string; band: string; bandText: string };
+  garland: string;
+  closing: string;
+}
+
 export interface NewsletterDraft {
   weekId: string;
   generatedAt: string;
@@ -128,6 +139,7 @@ export interface NewsletterDraft {
   totalProcessed: number;
   wrapperCopy?: WrapperCopy;
   firstSection?: ArticleCategory;
+  theme?: NewsletterTheme;
   validation?: DraftValidation;
   deliveryLock?: DraftDeliveryLock;
 }

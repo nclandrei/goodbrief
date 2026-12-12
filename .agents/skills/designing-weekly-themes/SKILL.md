@@ -89,4 +89,8 @@ Render the edition in each theme with `npx tsx .agents/skills/designing-weekly-t
 
 Then run the same command once more with `--send` to email the chooser to the editor, subject `[TEME] Good Brief <weekId> – alege tema`. It is the run's only email besides the proof, it is not a newsletter `[TEST]`, and its receipt in the output directory stops a second send; on an uncertain receipt, inspect Resend instead of sending again. In your report, link the artifact, name the three themes with their hooks in one line each, say which you would pick and why, and ask the editor to choose.
 
-A chosen theme changes the delivered email, so it must be applied before the editor approves the subscriber draft. Do not change the draft, its approval or the delivery code to apply a theme without the editor's choice.
+## Apply the editor's choice
+
+The editor answers in the review thread with the stories and a theme, such as "articolele astea și tema 2". Theme numbers follow the order in `themes.json`, the same order as the chooser buttons. Apply the theme to the draft before approval with `npm run apply-theme -- --week <weekId> --themes <run-directory>/themes.json --id <id> --header <run-directory>/<id>.gif`; `--clear` restores the standard look. It copies the header to `public/email/themes/<weekId>/` and stores the theme in the draft, so approval locks the stories and the look together. Render the newsletter, check it, and approve only when the editor approves that exact edition. Commit and push the draft together with its header folder: the Sunday send refuses a themed draft whose header is not live on goodbrief.ro. Never apply a theme the editor did not choose.
+
+Keep painter's raw downloads outside the repository, for example in `/tmp`; the run directory holds only `themes.json`, the built headers and the previews.

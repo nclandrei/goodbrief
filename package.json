@@ -16,6 +16,7 @@
     "review:weekly": "npx tsx scripts/weekly-review.ts",
     "pipeline:verify-ingest-e2e": "npx tsx scripts/verify-ingest-e2e.ts",
     "approve-draft": "npx tsx scripts/approve-draft.ts",
+    "apply-theme": "npx tsx scripts/apply-theme.ts",
     "validate-draft-freshness": "npx tsx scripts/validate-draft-freshness.ts",
     "backfill-legacy-validation": "npx tsx scripts/backfill-legacy-validation.ts",
     "publish-issue": "npx tsx scripts/publish-issue.ts",
