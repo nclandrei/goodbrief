@@ -5,7 +5,10 @@ interface Props {
 }
 
 const { class: className = '', showHeading = true } = Astro.props;
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
 ---
+
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 <section class={`${showHeading ? 'py-16 px-8' : ''} ${className}`}>
   <div class={`${showHeading ? 'max-w-2xl' : 'max-w-md'} mx-auto text-center`}>
@@ -56,6 +59,13 @@ const { class: className = '', showHeading = true } = Astro.props;
           Vezi <a href="/privacy" class="underline hover:text-olive-500">Politica de confidențialitate</a>.
         </label>
       </div>
+
+      <div
+        class="cf-turnstile"
+        data-sitekey={turnstileSiteKey}
+        data-language="ro"
+        data-appearance="interaction-only"
+      ></div>
       
       <div class="form-message hidden text-sm py-2 px-4 rounded"></div>
     </form>
@@ -112,6 +122,13 @@ const { class: className = '', showHeading = true } = Astro.props;
         return;
       }
 
+      const turnstileInput = form.querySelector('[name="cf-turnstile-response"]') as HTMLInputElement | null;
+      const turnstileToken = turnstileInput?.value;
+      if (!turnstileToken) {
+        showMessage('Așteaptă o clipă verificarea anti-spam, apoi încearcă din nou.', false);
+        return;
+      }
+
       setLoading(true);
       formMessage.classList.add('hidden');
 
@@ -121,7 +138,7 @@ const { class: className = '', showHeading = true } = Astro.props;
           headers: {
             'Content-Type': 'application/json',
           },
-          body: JSON.stringify({ email }),
+          body: JSON.stringify({ email, turnstileToken }),
         });
 
         const data = await response.json() as { success: boolean; message: string };
@@ -134,6 +151,8 @@ const { class: className = '', showHeading = true } = Astro.props;
       } catch (error) {
         showMessage('A apărut o eroare. Te rugăm să încerci din nou.', false);
       } finally {
+        // Turnstile tokens are single-use, so get a fresh one for any retry.
+        (window as any).turnstile?.reset(form.querySelector('.cf-turnstile'));
         setLoading(false);
       }
     });

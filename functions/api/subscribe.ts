@@ -3,6 +3,22 @@ interface Env {
   RESEND_AUDIENCE_ID: string;
   RESEND_FROM_EMAIL?: string;
   RESEND_REPLY_TO?: string;
+  TURNSTILE_SECRET_KEY: string;
+}
+
+async function isHuman(token: string | undefined, request: Request, env: Env): Promise<boolean> {
+  if (!token || !env.TURNSTILE_SECRET_KEY) return false;
+  const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      secret: env.TURNSTILE_SECRET_KEY,
+      response: token,
+      remoteip: request.headers.get("CF-Connecting-IP") ?? undefined,
+    }),
+  });
+  const result = await response.json() as { success?: boolean };
+  return result.success === true;
 }
 
 const welcomeEmailHtml = `
@@ -115,8 +131,15 @@ export const onRequestOptions: PagesFunction = async () => {
 
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   try {
-    const body = await context.request.json() as { email?: string };
+    const body = await context.request.json() as { email?: string; turnstileToken?: string };
     const email = body.email?.trim().toLowerCase();
+
+    if (!(await isHuman(body.turnstileToken, context.request, context.env))) {
+      return jsonResponse(
+        { success: false, message: "Verificarea anti-spam a eșuat. Reîncarcă pagina și încearcă din nou." },
+        403
+      );
+    }
 
     if (!email) {
       return jsonResponse(
