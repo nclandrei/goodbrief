@@ -1,0 +1,85 @@
+{
+  "selectionReasoning": "Revizie cerută de editor pe 12 decembrie, după proof-ul inițial. Editorul a respins deschiderea cu Samaritanus (scoruri slabe) și legea part-time („nu e vibe-ul potrivit”), apoi a aprobat scoaterea scutirii de CASS, din aceeași familie de legi fiscale. Vișina a ieșit pentru că repeta formatul parc solar cu baterii după Studina din W49, iar bateriile apăruseră în 4 din ultimele 6 ediții. În locul lor, fostul cămin Mociur din Reșița (regenerare urbană cu bani publici, distinsă la Londra) deschide ediția ca Local Hero; roboții chirurgicali ai Spitalului Județean din Cluj, cu saloane renovate din bani strânși de tinerii Rotaract și Interact, intră la Wins; vârful de producție din 9 decembrie, dus de vânt și soare, ține Green Stuff la trei știri; marmura de Rușchița pentru Bienala de la Veneția, cerută explicit de editor, intră la Quick Hits. Coiful de la Pașcani, aprobat de editor în locul scutirii de CASS, nu a putut intra: titlul sursei („recuperat de polițiști”) declanșează regula editorial:crime-resolution a verificării de prospețime, iar pool-ul nu are altă relatare candidată despre coif. Ediția are 10 știri (1 Local Hero, 3 Wins, 3 Green Stuff, 3 Quick Hits) și nicio lege fiscală. Scorurile din proof vin neschimbate din ledgerul W50, notat pe o scară mai severă decât W46–W49.",
+  "alternativesAndCuts": [
+    "Tăiate la cererea editorului (12 decembrie): 1434 Samaritanus, 843 legea part-time și 848 scutirea de CASS. 304 Vișina a ieșit pentru că repeta formatul parc solar cu baterii după Studina (W49); bateriile apăruseră în 4 din ultimele 6 ediții.",
+    "709 Coiful de la Pașcani, aprobat de editor în locul scutirii de CASS, e blocat de verificarea de prospețime (editorial:crime-resolution), pentru că titlul Mediafax spune „recuperat de polițiști”. Pool-ul nu are altă relatare candidată despre coif. Expoziția de la Palatul Culturii din Iași e deschisă până pe 28 februarie 2027.",
+    "1178 (și 1399) A3: aproape 57 km noi, Nădășelu–Zimbor și Suplacu de Barcău–Chiribiș, pot fi deschiși săptămâna aceasta, dar CNAIR spune că deschiderea depinde de recepția lucrărilor.",
+    "426 Cei 3.414 MW conectați în 2026 (1.517 MW solar, 801 MW stocare, 496 MW eolian) se suprapun cu vârful de producție ales și sunt un bilanț de rețea, nu o schimbare nouă.",
+    "729 Propunerea Comisiei Europene de a elimina cuștile pentru păsări și creșterea animalelor pentru blană până în 2033 e importantă, dar e doar o propunere; devine candidat bun când e adoptată.",
+    "453 Prima pentru tinerii NEET la primul loc de muncă (1.000 de lei pe lună în primul an pentru tânăr, 2.250 de lei lunar pentru angajator) a fost deblocată după o suspendare în instanță; e relevantă, dar pentru un grup restrâns și e relansarea unei măsuri existente.",
+    "1052 Străpungerea primei galerii a tunelului Balota pe A1 e o etapă reală de șantier, dar W49 a avut deja tunelul Momaia.",
+    "183 Creșterea PIB de 2% față de trimestrul anterior arată bine, dar anual e doar 0,4%, iar în primele nouă luni PIB-ul a scăzut cu 0,3%; prea mixt pentru o veste bună.",
+    "1525 Obligația ca furnizorii de ultimă instanță să-și anunțe clienții când au oferte mai ieftine e utilă, dar e doar anunțată de ANRE, nu adoptată.",
+    "978 Ghidurile Ministerului Educației și UNICEF pentru sănătatea mintală a elevilor și 842 cele cinci programe școlare noi de cinema și educație media sunt Quick Hits bune, mai ales pentru profesori și părinți.",
+    "1519 Consolidarea Teatrului Național din Craiova, 1679 restaurarea Palatului Brukenthal din Avrig și 1167 turnul refăcut al Palatului Simion Gheorghiu din Galați sunt vești de patrimoniu; primele două sunt abia la început, iar 1167 e cel mai bun înlocuitor pentru coif.",
+    "Respinse la revizie: 375 microbuzul electric de la Câmpina apare doar ca material plătit (Antena 3, Jurnalul, Gândul, secțiunea de comunicate Mediafax); 1372 colecta Băncii pentru Alimente se încheie înainte de luni; 1160 grantul pentru Războieni-Cetate e aceeași știre cu 1485.",
+    "Respinse după preferințele editorului: 1732 maratonul caritabil al gamerilor, un format cu streameri, și știrile despre locurile suplimentare la rezidențiat (585, 1595, 1609, 1714)."
+  ],
+  "sourceLimitations": "Toate cele 10 finaliste au verificare pe sursa completă, nu doar pe RSS. Limitele care contează: (1) Fluxul Europa Liberă a dat 0 articole utilizabile la verificarea feedurilor, deci sursa lipsește din pool săptămâna aceasta. (2) Vânători-Neamț: pagina Ministerului Economiei nu s-a descărcat din orb (eroare curl), iar untourism.int și news.ro au răspuns 403; data ceremoniei (10 decembrie, Buenos Aires) și lista celor 49 de sate sunt confirmate prin Agerpres și Gazeta Civică, care leagă comunicatul și lista oficială. (3) Legea 220/2026: conținutul e verificat prin articolul complet Mediafax; Monitorul Oficial nu a fost consultat direct. Răspunderea producătorului exista deja în OUG 5/2015, deci copy-ul vorbește despre reguli actualizate, nu despre o obligație nouă pentru consumatori. (4) Datele APIA sunt lunare, deci volatile. (5) ERC: titlul RSS spunea peste 760 de milioane de euro, corpul articolului 673 de milioane; copy-ul folosește doar suma proiectului, 1.865.000 de euro, din comunicatul UBB citat de Edupedu. (6) Art Safari: prețul biletului nu apare în surse; sculptura a fost expusă ultima dată public în 2024, la Paris, iar copy-ul vorbește doar despre România. (7) „Fjord” apare a patra oară (selecția de la Cannes în aprilie, Palme d'Or în mai, sălile pline în iunie); nominalizările din 7 decembrie sunt etapa nouă. (8) Mociur: distincția de la Londra e cunoscută dintr-un comunicat al biroului THE UNIT, preluat de mai multe publicații, fără data exactă a ceremoniei. (9) Roboții de la Cluj sunt instalați, dar nu operau încă la verificare; prima operație nu are dată publică. (10) Vârful de producție e o valoare instantanee; alte publicații au raportat un vârf mai mic, de 9.466 MW la 10:23, iar copy-ul folosește cifrele Economedia de la 11:41. (11) Bienala de la Veneția se deschide abia în mai 2027. (12) Coiful de la Pașcani a fost aprobat de editor, dar regula crime-resolution îl blochează din cauza titlului sursei. Auditul de fraze repetate a semnalat 42 de fraze în 25 de perechi de rânduri. Le-am verificat pe toate: sunt preluări ale aceleiași știri de la outleturi diferite sau formulări generice corecte și nu schimbă nicio decizie. Aceste verificări nu dovedesc adevărul faptic al surselor.",
+  "spotChecks": [
+    {
+      "index": 2,
+      "notes": "Candidat ales. Articolul complet Mediafax confirmă Legea 220/2026, publicată în MO nr. 999 din 4 decembrie, alinierea la Directiva (UE) 2024/884 și obligația explicită pentru panourile fotovoltaice puse pe piață după 13 august 2012. Scorurile 60/62/60 rămân; copy-ul evită să spună că reciclarea devine nouă sau gratuită pentru consumatori."
+    },
+    {
+      "index": 183,
+      "notes": "Candidat tăiat. Sursa completă arată +2% față de trimestrul II, dar doar +0,4% an la an și −0,3% în primele nouă luni. Scorul de impact 50 a fost generos pentru o veste atât de mixtă, de aceea nu intră în ediție."
+    },
+    {
+      "index": 216,
+      "notes": "Candidat ales. Cifrele APIA din articolul complet confirmă 13,7% complet electrice, 15,1% plug-in hibride (față de 7,3%) și 70% electrificate, inclusiv mild-hybridele. Copy-ul spune „aproape una din șapte”, corect pentru 13,7%, și nu folosește cota de 70%."
+    },
+    {
+      "index": 304,
+      "notes": "Candidat ales. Economedia și StartupCafe confirmă începerea construcției, 262 MWp, bateriile de 110 MW / 440 MWh, investiția de 174,8 milioane de euro și cele 354 ha. 351 e aceeași știre și a rămas sursă secundară."
+    },
+    {
+      "index": 453,
+      "notes": "Candidat tăiat. Sursa completă spune 1.000 de lei pe lună pentru tânăr în primul an și 2.250 de lei lunar pentru angajator; e deblocarea unei scheme existente după o suspendare în instanță. Rămâne alternativă, nu finalistă."
+    },
+    {
+      "index": 585,
+      "notes": "Respins. E știrea despre cele 832 de locuri în plus la rezidențiat, tipul de subiect pe care editorul l-a respins explicit în W49; respingerea e consecventă cu 1595, 1609 și 1714."
+    },
+    {
+      "index": 729,
+      "notes": "Candidat tăiat după sursa completă: e o propunere a Comisiei (fără cuști pentru păsări, fără sacrificarea puilor masculi, fără ferme de blană până în 2033), nu o regulă adoptată. 946 e aceeași știre și a fost respinsă corect ca duplicat."
+    },
+    {
+      "index": 848,
+      "notes": "Candidat ales. ProTV și Edupedu confirmă votul de 214 pentru și 3 abțineri, aplicarea de la drepturile pentru ianuarie 2027 și includerea concediului de acomodare. 480 și 698 descriu etapa dinaintea votului; 848 e sursa folosită."
+    },
+    {
+      "index": 962,
+      "notes": "Candidat tăiat. Sursa completă confirmă vârful de 9.795 MW la 11:41, 4.585 MW din vânt și soare și exporturi nete de 2.090 MW, dar autorul subliniază importurile de seară. E o alternativă verde bună, nu o schimbare durabilă."
+    },
+    {
+      "index": 1052,
+      "notes": "Candidat tăiat. Titlul și excerptul ProTV spun că a fost străpunsă prima galerie a tunelului Balota de pe A1; nu am citit sursa completă pentru că știrea nu a intrat în selecție, iar W49 a avut deja un tunel de autostradă."
+    },
+    {
+      "index": 1178,
+      "notes": "Candidat tăiat. Postarea lui Lucian Bode spune „de săptămâna viitoare”, dar 1399 citează CNAIR: circulația se deschide doar dacă recepția de săptămâna viitoare e admisă. Nu am pus știrea în ediție ca să nu anunț o deschidere încă nesigură."
+    },
+    {
+      "index": 1372,
+      "notes": "Respins. Am recitit excerptul: o colectă de alimente cu voluntari în peste 1.000 de magazine, fără organizator și fără date. Fără ele nu pot spune cititorului cum ajută; ar putea deveni Local Hero dacă se confirmă că mai e în desfășurare."
+    },
+    {
+      "index": 1434,
+      "notes": "Candidat ales. Am citit tot reportajul Agerpres: platforma, butonul SOS, senzorul de cădere, medicul din platformă și escaladarea la 112 sunt descrise direct. Scorurile 70/40/40 sunt corecte; impactul nu e mai mare pentru că sursa nu spune câți oameni folosesc serviciul."
+    },
+    {
+      "index": 1525,
+      "notes": "Candidat tăiat. Din excerptul Mediafax reiese că ANRE „ar urma” să oblige furnizorii; e o intenție anunțată de președintele ANRE, nu un ordin publicat."
+    },
+    {
+      "index": 1569,
+      "notes": "Candidat ales. Data ceremoniei, 10 decembrie la Buenos Aires, e confirmată prin Agerpres și Gazeta Civică; 1602 și 1654 sunt aceeași știre și au fost respinse corect ca duplicate."
+    },
+    {
+      "index": 1732,
+      "notes": "Respins. E un maraton caritabil de jocuri video cu streameri; după feedbackul editorului din W49 nu includ formate cu influenceri, chiar dacă scopul e bun."
+    }
+  ]
+}

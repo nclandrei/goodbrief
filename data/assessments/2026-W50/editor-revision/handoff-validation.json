@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-12T08:54:59.182Z",
+  "kind": "editor-requested-revision",
+  "authorization": [
+    "Alright, starting off with first news article - why was that included? Its scores are horrendous - 70 for positivity, 40 for impact... Propose alternatives. The radu varga news - are we sure this has never been included in the newsletter? Visina cu parc de baterii - same, is it the first time appearing? The raluca turcan one with part time is also really not in the correct vibe. Dude, why was this edition so bad conpared to previous ones? Did you alter the prompt of the scheduled orb?",
+    "Rutarile anterioare au fost cu Astra? Sau Fable? Hai sa adaugam si marmura de ruschita. Da, scoate si cass. Celelalte propuneri sunt toate bune de schimbare. Trimite inca un email de test cand esti gata"
+  ],
+  "requestedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "originalProofHash": "e8ba23dd1386fe928afebc23e451463e3586dda179c2cf4dcce4f915dae6f3c8",
+  "revisedProofHash": "48e21e7404a874ee643085d38a28c6352bc1c29bda882673c19e588dae45f8af",
+  "draftHash": "55cdce28d2ca413d2dff8242510cf65780bd033a99ccd14cab66bf5a6ee59422",
+  "removedArticleIds": [
+    "73f455ed0ce09522",
+    "b44f426421bc8396",
+    "bd2b3b391067cc99",
+    "1e50401f15944112"
+  ],
+  "addedArticleIds": [
+    "e18f4d83980b7d7c",
+    "2711548d1fd25c41",
+    "5e3910019f3273d3",
+    "e7a834caca81062f"
+  ],
+  "selected": 10,
+  "categoryCounts": {
+    "local-heroes": 1,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 3
+  },
+  "otherSelectedStoriesUnchanged": true,
+  "assessmentScoresAndJudgmentsUnchanged": true,
+  "newSourceChecks": [
+    868,
+    905,
+    962,
+    716
+  ],
+  "blockedEditorChoice": {
+    "index": 709,
+    "reason": "editorial:crime-resolution (source title: \"recuperat de polițiști\")"
+  },
+  "originalCompletionAndEmailReceiptsRetained": true,
+  "productionDraftAndProofUnchanged": true,
+  "coverage": {
+    "input": 1739,
+    "excluded": 8,
+    "assessed": 1731,
+    "missing": 0,
+    "missingIndices": [],
+    "candidates": 47,
+    "verified": 14
+  },
+  "weekId": "2026-W50",
+  "draftApproved": false,
+  "proofPath": "/home/user/workspace/repo/data/assessments/2026-W50/editor-revision/editor-proof.html",
+  "newsletterPath": "/home/user/workspace/repo/data/assessments/2026-W50/editor-revision/newsletter.html",
+  "deliverySha256": "e59641e0afac6fd0583ae01f848f78ef1426b7f0fa544466c06942411f8a57e2",
+  "testEmail": {
+    "kind": "test",
+    "emailId": "01a26978-246a-7dd4-8ee3-b8e53d09aa25",
+    "acceptedAt": "2026-12-12T08:56:51.155Z",
+    "recipientCount": 1,
+    "proofHash": "48e21e7404a874ee643085d38a28c6352bc1c29bda882673c19e588dae45f8af",
+    "matchesRevisedProof": true
+  }
+}

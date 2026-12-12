@@ -1,0 +1,1004 @@
+{
+  "assessments": [
+    {
+      "index": 668,
+      "positivity": 1,
+      "impact": 15,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Agresiunea sexuală a unui elev de 14 ani în baia școlii, minimalizată de conducere, e un caz grav.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "2c61268f8f0637fb9c98bd37f5f36513fe1754cd204c7b78f424e0c25a3c347e"
+    },
+    {
+      "index": 669,
+      "positivity": 5,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Secțiile de ortopedie pline din cauza poleiului arată efectele vremii, nu o veste bună.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "3502c1e26f8e1ca10f44190e54c7539c4af9490e2023f48b6cfad6fa32b1922c"
+    },
+    {
+      "index": 670,
+      "positivity": 55,
+      "impact": 30,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Robotul cât un bob de orez pentru tumori cerebrale inoperabile e încă cercetare experimentală străină.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "b0e3d18a84c1f5d42e5e8211767c90da963f641a051001bf306f2494a18a8a48"
+    },
+    {
+      "index": 671,
+      "positivity": 1,
+      "impact": 4,
+      "audienceRelevance": 11,
+      "decision": "reject",
+      "judgment": "ProTV reconstituie gluma care a dus la moartea tânărului fără permis din Clinceni.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "8c7e90fa1c6af72e6d2c8caac38a611fcac76adea14af826d85c12c68385c792"
+    },
+    {
+      "index": 672,
+      "positivity": 30,
+      "impact": 15,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Comparația dintre meniul comandat și gătitul acasă de sărbători e sfat de consum.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "5bc2c5affea2482954748c6af928d1eb83b44f312f19bed528ffcc8914f3ecce"
+    },
+    {
+      "index": 673,
+      "positivity": 3,
+      "impact": 12,
+      "audienceRelevance": 16,
+      "decision": "reject",
+      "judgment": "Detaliile eliberării fraților Cămătaru fără altă măsură preventivă țin de același dosar.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "8560a1267be39d2571255c6114e67834e1ddf5cbe9c297b955888ab233ec15cf"
+    },
+    {
+      "index": 674,
+      "positivity": 9,
+      "impact": 9,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "ProTV reia arestarea suspectului pentru asasinarea valutistului din Oradea.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "1dee6795cd2a53d2ef6864fa9ec0ae3baab1311a89dbb344ae974001a9de193d"
+    },
+    {
+      "index": 675,
+      "positivity": 25,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Medaliile Kennedy Center acordate de Trump și închiderea clădirii pentru renovare sunt politică culturală americană.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "0e842636f62743e38620afa026f02125e0bdab72b4b4681d4ab31768069089d1"
+    },
+    {
+      "index": 676,
+      "positivity": 4,
+      "impact": 9,
+      "audienceRelevance": 9,
+      "decision": "reject",
+      "judgment": "ProTV reia inculparea celor trei acuzați de transferul serverelor Nvidia către China.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "2fc7526c518f84f7062db84a55e0f86d6baa5b40ee3ad8c33c06be48baafec46"
+    },
+    {
+      "index": 677,
+      "positivity": 25,
+      "impact": 15,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Efectul candidatului Lisnard asupra dobânzilor Franței e speculație electorală franceză.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "14119d2e57e464413500ea2b464f7271a13a7f706e4ed2be4837596213d28c0b"
+    },
+    {
+      "index": 678,
+      "positivity": 50,
+      "impact": 15,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Premiile Academiei Române pentru creațiile din 2024 sunt o festivitate anuală fără laureat precizat.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "3acd891ff23a33c844b98d412b1d258f55cb7b46099c904ed704df7a633d4061"
+    },
+    {
+      "index": 679,
+      "positivity": 10,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Cererea senatoarei Pauliuc contra PNL în instanță e dispută internă de partid.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "8e3e9c74b4ee352e5e3605840396a1aefd9ffca22dc0849189b40c77a9ae16c1"
+    },
+    {
+      "index": 680,
+      "positivity": 15,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Votul Austriei pentru prelungirea serviciului militar e reacție la amenințări de securitate.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d1ceba28d716e2c2489b64afb4c6af949a0369876d92bf3adb4948700c7771a4"
+    },
+    {
+      "index": 681,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Retragerea lui Nancy Pelosi din Congres e politică americană.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "5313d60e53c9b89c0166c1bb8d4045e50169c5b3f8b0040420a719286fc66752"
+    },
+    {
+      "index": 682,
+      "positivity": 25,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Promisiunea lui Sheinbaum de pace în Sinaloa privește violența din Mexic.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "e09e718f3f49375e625e10d578bc1e2cf670502fdcc922c10a0337eed0bd3e33"
+    },
+    {
+      "index": 683,
+      "positivity": 10,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Aprobarea primei faze a renovării costisitoare a Parlamentului e o cheltuială contestabilă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d4709347b46463f1afa381385cce62721f55e243d613bacfb8c3429bb59913c2"
+    },
+    {
+      "index": 684,
+      "positivity": 3,
+      "impact": 14,
+      "audienceRelevance": 9,
+      "decision": "reject",
+      "judgment": "Agerpres relatează lovirea turnului Kingdom Centre din Riad.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "bc33be7a0ba596d19a0c4ad13ae3d6f96d71632061e3750abad8bb7991369e3d"
+    },
+    {
+      "index": 685,
+      "positivity": 2,
+      "impact": 15,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Atacurile aeriene ale Afganistanului asupra Pakistanului sunt conflict armat.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "6dd86797fea7787e144c5f22b08034a9df23b60d5eea61fc881196cf5b70f8ed"
+    },
+    {
+      "index": 686,
+      "positivity": 28,
+      "impact": 2,
+      "audienceRelevance": 12,
+      "decision": "reject",
+      "judgment": "Agerpres rezumă etapa de Liga Campionilor; rezultate străine.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "bb964011a1d908f00f202040c3896cc0fc011cb1a4b6003720cf914868b5fc3a"
+    },
+    {
+      "index": 687,
+      "positivity": 15,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Comentariul lui Bolojan despre demisia lui Chisăliță e speculație politică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7a29c91f8798b37123585ec0d6f389b5428a0d74abb2ad8b54702e604d73c709"
+    },
+    {
+      "index": 688,
+      "positivity": 13,
+      "impact": 2,
+      "audienceRelevance": 9,
+      "decision": "reject",
+      "judgment": "Bolojan nu a lipsit din frondă de la recepția de 1 Decembrie; detaliu politic.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "00b711cd443770fab5b8116c7e487e94091d7a9c4b91ad2c023e80b5b21cb14f"
+    },
+    {
+      "index": 689,
+      "positivity": 20,
+      "impact": 20,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Decizia PNL de a trece în opoziție e reconfigurare politică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "c9fd373be2d9b05f859f634665b95ddcccb83387305d0ff18b07fa283dd08653"
+    },
+    {
+      "index": 690,
+      "positivity": 15,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Răspunsurile pozitive pentru F-35 obținute de Turcia țin de armament.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "486177830a0d1c0b8bdd89123973837c563e2b9680893ac14f20365a6fc666a5"
+    },
+    {
+      "index": 691,
+      "positivity": 23,
+      "impact": 23,
+      "audienceRelevance": 18,
+      "decision": "reject",
+      "judgment": "Agerpres reia refuzul lui Bolojan de a vota acum o moțiune de cenzură.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d6299c1c7d933360d65c8b2ec60bd7983b4f8e935db84213a0403082ffeb08e4"
+    },
+    {
+      "index": 692,
+      "positivity": 35,
+      "impact": 2,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Golul lui Rareș Ilie pentru Mantova în Serie B e o notă sportivă minoră.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "3435f959d9ad6247c4d1e1363ebf12d4e1678e93252d996e82713b85eed9c110"
+    },
+    {
+      "index": 693,
+      "positivity": 4,
+      "impact": 19,
+      "audienceRelevance": 19,
+      "decision": "reject",
+      "judgment": "Agerpres reia acuzația de schizofrenie politică lansată de Bolojan.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "34e24be7357f891a1edf3d22540bd12b34e0959201732d5b54ecf6fb79affc6e"
+    },
+    {
+      "index": 694,
+      "positivity": 19,
+      "impact": 24,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "Agerpres reia prelungirea termenului pentru ofertele Liberty Galați.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "5afce986167311fb48602325c12a608519d32d405d0716b5317383dffd7c1258"
+    },
+    {
+      "index": 695,
+      "positivity": 2,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Înăsprirea sancțiunilor iraniene contra cafenelelor pentru văl e represiune.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4405882bcbc57bf237610d50cb685fd5d4c5858e059521b02c2e0dab86ffa129"
+    },
+    {
+      "index": 696,
+      "positivity": 9,
+      "impact": 4,
+      "audienceRelevance": 4,
+      "decision": "reject",
+      "judgment": "Agerpres anunță plecarea lui Steven Cheung.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "29fdd2532b6967fb2cdeaff36de4762520d4c9a966334ada6d6d8d6a4690517f"
+    },
+    {
+      "index": 697,
+      "positivity": 28,
+      "impact": 2,
+      "audienceRelevance": 8,
+      "decision": "reject",
+      "judgment": "Victoriile Villarreal și Viking în Liga Campionilor sunt rezultate străine.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "1e0efd88746f7dc599aba50e3f28aab554a900ac351c8bae033175f0a619cd43"
+    },
+    {
+      "index": 698,
+      "positivity": 58,
+      "impact": 48,
+      "audienceRelevance": 58,
+      "decision": "reject",
+      "judgment": "Edupedu explică proiectul de scutire de CASS pentru părinții în concediu de creștere; aceeași știre ca 480, încă înaintea votului.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d1b8910ba15c6c1c6ce40bcb31d77eddcf5973406388d3d4b81b58002c1c0c9b"
+    },
+    {
+      "index": 699,
+      "positivity": 25,
+      "impact": 25,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Avertismentul că reforma administrativă ar reduce directorii și contabilii școlilor e scenariu incert.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "382508f16a22a1ea01051726743f8fb55b841de4857f2ff52f29b99e656745e4"
+    },
+    {
+      "index": 700,
+      "positivity": 55,
+      "impact": 15,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Nordic Festival din februarie 2027 e anunț de eveniment cultural.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7f488a4a770e5febc15e16e61493fa56fcfb2efa1c4b8e9c7432922392f20c02"
+    },
+    {
+      "index": 701,
+      "positivity": 60,
+      "impact": 15,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "DatologyAI, cofondat de Bogdan Gaza, a ajuns unicorn; reușită americană a unui român din diaspora.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "9d2356149e146bdf6bc982f6690d9bcb735e9704e825fae551eae1a2f0984ddf"
+    },
+    {
+      "index": 702,
+      "positivity": 15,
+      "impact": 15,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Grindeanu cere raportul despre anularea alegerilor; poziționare politică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "6f830dee86942f723ae12c0b8861b1f99edbb2452df2e65317f5686166707e64"
+    },
+    {
+      "index": 703,
+      "positivity": 10,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Penalizarea de 11 puncte a CFR Cluj e scandal financiar în fotbal.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "fa24fe728877b14a4f4881e331ed72bbc4d0123075a4f82382abd3fd1b8bd075"
+    },
+    {
+      "index": 704,
+      "positivity": 10,
+      "impact": 40,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Riscul ca România să piardă 2,2 miliarde din PNRR e veste proastă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "c7dca2ac846fa985de6b072df72fda311bcfbac1640d3f584188f09081650e06"
+    },
+    {
+      "index": 705,
+      "positivity": 30,
+      "impact": 30,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Prioritățile bugetare ale lui Grindeanu pentru 2027 sunt declarații.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "93d4691ecd435225b3c42028246c2405cbe9fee2f15999196b9886e909b63c15"
+    },
+    {
+      "index": 706,
+      "positivity": 10,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Explicația lui Peiu despre colaborarea AUR–PSD e politică de partid.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "a94235fbfe833d03ee8fec31d7ce87b1f7d53d69da9734403cfc9784220c0078"
+    },
+    {
+      "index": 707,
+      "positivity": 35,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Declarația lui Manole despre pași mai concreți contra violenței asupra femeilor nu prezintă o măsură precisă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d9b90dc957896752ffb0cbc8a89dafe8532d4fdc156e59c9c6cedcc146d93bed"
+    },
+    {
+      "index": 708,
+      "positivity": 5,
+      "impact": 20,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Rubio îi cere lui Zelenski recunoștință; tensiune diplomatică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "218bdd6e878e97503f37ef2d42a000b7ca78f5502e22fd1085ca8372df9301f7"
+    },
+    {
+      "index": 709,
+      "positivity": 72,
+      "impact": 30,
+      "audienceRelevance": 50,
+      "decision": "candidate",
+      "judgment": "Coiful medieval cu rune nordice găsit în Siret, singurul de acest fel din România, poate fi văzut acum la Palatul Culturii din Iași; Quick Hit cultural.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "8835d4b34f9f52ea96e84b71bbbc2b7aec557d96fa5b8c92149836dc7e92febd"
+    },
+    {
+      "index": 710,
+      "positivity": 20,
+      "impact": 40,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "Renunțarea Nuclearelectrica la NuScale lasă întrebări despre peste 200 de milioane cheltuite la Doicești.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "c9d62c2a8f58b6d0181faf9332beb3621f29b033586e719a3920f1d8ae26eddc"
+    },
+    {
+      "index": 711,
+      "positivity": 25,
+      "impact": 2,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Licitația „rochiei răzbunării” a Prințesei Diana e memorabilia de lux.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "53ade27950a47403322080484da025ec7d9dd457aeac1cb34f65c4a92e8b628a"
+    },
+    {
+      "index": 712,
+      "positivity": 35,
+      "impact": 20,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Creșterea comerțului cu Arabia Saudită anunțată de MAE e diplomație economică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d88c952632ac7024c071d563ee5b62f59704fa44bdbe2ab926d31f6e0bf3392e"
+    },
+    {
+      "index": 713,
+      "positivity": 40,
+      "impact": 40,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Aprobarea primei plăți SAFE de aproape un miliard de euro finanțează în special apărarea.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "ef92428b756ba03addda5e58d14010ebfa236119977307f13bfc9f9a9d3212b2"
+    },
+    {
+      "index": 714,
+      "positivity": 20,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Rechemarea a șapte ambasadori e o rotire diplomatică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "32f503faa5fd5e111977b835f63a349504e9297d93b0edd78bd2b5112167d7b9"
+    },
+    {
+      "index": 715,
+      "positivity": 50,
+      "impact": 10,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Laudele presei italiene pentru Tunelul Iubirii din Banat repetă un loc cunoscut, fără schimbare nouă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "981c3342004a007886360e637b1fb9b08e13f3a758dc5d5cff1796081b69456d"
+    },
+    {
+      "index": 716,
+      "positivity": 65,
+      "impact": 25,
+      "audienceRelevance": 45,
+      "decision": "candidate",
+      "judgment": "Proiectul despre marmura de la Rușchița va reprezenta România la Bienala de Arhitectură de la Veneția 2027; posibil Quick Hit cultural.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4102203638024d5414347f77df37e352d678f21021605c0a5c92fd278aa6ad91"
+    },
+    {
+      "index": 717,
+      "positivity": 55,
+      "impact": 5,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Povestea celor doi frați din părinți români premiați în Italia e emoționantă, dar vagă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4302dd1a5f668a8722d09b6d81ae1c9e0ed2006ccacaeb8d2f481e4476a59d5e"
+    },
+    {
+      "index": 718,
+      "positivity": 15,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Consultările lui Macron despre mutarea datelor alegerilor sunt politică franceză.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "eca3c1d0cb8d23f0998b42423c69f15fae8196879cdefbfa9d5284a524296b31"
+    },
+    {
+      "index": 719,
+      "positivity": 40,
+      "impact": 20,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Sistemul european EPRIS de indexare a cazierelor e unealtă polițienească tehnică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "167bf3264a93f6acd97fb01c51f3e1f01d7c4efe738524a0d0b27814238ab248"
+    },
+    {
+      "index": 720,
+      "positivity": 60,
+      "impact": 45,
+      "audienceRelevance": 55,
+      "decision": "candidate",
+      "judgment": "Rogobete anunță schimbul digital de date medicale cu spitale din alte state UE; candidat doar dacă sistemul funcționează deja.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "772674f8da18b885e3361d1dc024396f8f94af2ebceab90ff44cfd6e978e9e93"
+    },
+    {
+      "index": 721,
+      "positivity": 40,
+      "impact": 40,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "Mesajul AUR despre taxarea part-time revendică politic o lege, fără informație nouă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4db96d0216228746ae80333d847f1d62afee506845e16e18843c3b3ce1249de6"
+    },
+    {
+      "index": 722,
+      "positivity": 30,
+      "impact": 20,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Cele 36 de autospeciale ale Poliției de Frontieră sunt dotare instituțională.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "c494d408c0d804ee9693888666251cb394586a048633af1a13079bcd4a438342"
+    },
+    {
+      "index": 723,
+      "positivity": 60,
+      "impact": 45,
+      "audienceRelevance": 50,
+      "decision": "candidate",
+      "judgment": "Piesa de 180 de tone a TBM-ului pentru Tunelul Poiana de pe A1 a ajuns pe șantier; progres tangibil, dar intermediar.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4748fb95b6fb43354aa8c83696121d088057d3ded467ae9a5b95e328f00099d5"
+    },
+    {
+      "index": 724,
+      "positivity": 25,
+      "impact": 15,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Posibilul memorandum de apărare cu Japonia e cooperare militară încă nesemnată.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "cfc8cc0151dfc173dd6de61ee79f296179f1c2ee8f3ce0f7eca2c79e19efcd1b"
+    },
+    {
+      "index": 725,
+      "positivity": 15,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Investitorul legat de Pornhub care intră într-o fabrică de arme suedeză e o curiozitate neplăcută.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "f22d7ce432ec1da3bca37b5684014781c98a04805d6855fe4c01c0a57dd251a0"
+    },
+    {
+      "index": 726,
+      "positivity": 3,
+      "impact": 38,
+      "audienceRelevance": 45,
+      "decision": "reject",
+      "judgment": "ELCEN aruncă responsabilitatea crizei căldurii pe Primărie; disputa continuă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "6ec4f3e81865024f64c1c087ff573f90832270c379f19ab824344d26973bb04b"
+    },
+    {
+      "index": 727,
+      "positivity": 45,
+      "impact": 10,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Spectacolul „Les Contes d’Hoffmann” de vineri, 11 decembrie, a trecut înainte de lectura de luni.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "06413370689be92b966d685556d1b09b83863b21e9b34acdafeb5adfaeb5e0d0"
+    },
+    {
+      "index": 728,
+      "positivity": 25,
+      "impact": 2,
+      "audienceRelevance": 12,
+      "decision": "reject",
+      "judgment": "Apariția lui Messi în promo-ul serialului Harry Potter e marketing.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "9565abb69c65f8df269cf50eb4b1ebe0c8b1cd3607c416d428361f8c2d5cd14f"
+    },
+    {
+      "index": 729,
+      "positivity": 70,
+      "impact": 60,
+      "audienceRelevance": 55,
+      "decision": "candidate",
+      "judgment": "Comisia propune eliminarea cuștilor pentru găini, oprirea uciderii puilor masculi și interzicerea fermelor de blană până în 2033; propunere de verificat ca stadiu.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "195c4e4134a9e0942d0f2ba313bb7ded5d31d66e00f479e8846c941f5d1f950a"
+    },
+    {
+      "index": 730,
+      "positivity": 20,
+      "impact": 30,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Procesul privind ordinul pentru carnea de porc e litigiu de reglementare.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "27e8b25278e021b05d58e532a12e9598bad54c738e3caddfb6b0a8f3380eed8e"
+    },
+    {
+      "index": 731,
+      "positivity": 5,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "DNA îl cercetează pe primarul Bacăului pentru numirea unui manager de spital; abuz în serviciu.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "affa0c91f9280d837b47cf0518cbd50c01dc06def73cc7a7897c3bb7881fae6c"
+    },
+    {
+      "index": 732,
+      "positivity": 15,
+      "impact": 25,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Majorarea dobânzii Fed cu 0,25 puncte e politică monetară americană.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "a33c818ce04216275ce8de2bfdf8f2678a4d670efed2fd17cb0595b5162c9436"
+    },
+    {
+      "index": 733,
+      "positivity": 5,
+      "impact": 19,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "Biziday reia cererea lui Rubio ca Zelenski să arate recunoștință.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "6c6e751df48b64e9a15691c4d36fad552df133656f02d3bfb44fe4d496ff3e17"
+    },
+    {
+      "index": 734,
+      "positivity": 1,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Cele 30.000 de mesaje dintre ChatGPT și autoarea unui masacru din Canada sunt un caz cumplit.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "f5671c9ebc596d128ce6400440d456ca3d624ce503695350105a599c0ae3b18a"
+    },
+    {
+      "index": 735,
+      "positivity": 10,
+      "impact": 15,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Vizita secretă a directorului FBI la Moscova e o enigmă geopolitică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "b7d10b311a2259fbf5dc8ef354d7af98baf93f9218a13141d4cc19767964b549"
+    },
+    {
+      "index": 736,
+      "positivity": 55,
+      "impact": 30,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Sondajul despre SGR și reciclare e advertorial (P) comandat de revista Ecologic.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "d6d788613bce2bbbbc3967774386d1db5ccfd6fe176a13bb39ed3b0a855e5577"
+    },
+    {
+      "index": 737,
+      "positivity": 45,
+      "impact": 35,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Prelungirea ajutorului de 50 de lei pentru facturi și dublarea lui iarna ajută consumatorii vulnerabili, nu publicul larg.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "a8d38e13240ebc1c92e2f43e6407a3eb8e148f32864332e09c4cb055932c04cb"
+    },
+    {
+      "index": 738,
+      "positivity": 35,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Barometrul european de toamnă arată îngrijorarea românilor pentru locuri de muncă; date de opinie.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "1bfcbd4dbc6130b13122abb8c934f85ec131495578c3391f6a7f54741de0405a"
+    },
+    {
+      "index": 739,
+      "positivity": 5,
+      "impact": 20,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Ninsorile și poleiul anunțate până vineri sunt meteo expirat.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "ef908cb83015f0571e42f4da76248fcd4adfdf8c1a15d6a73f5adb0c7ca25826"
+    },
+    {
+      "index": 740,
+      "positivity": 15,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Studiul despre efectul estompat al interdicției rețelelor sociale în Australia arată limitele măsurii.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "ca3e394888535fd56432c88d2396c237505c80dd1c91777f2be5214d5f36a1ed"
+    },
+    {
+      "index": 741,
+      "positivity": 3,
+      "impact": 13,
+      "audienceRelevance": 8,
+      "decision": "reject",
+      "judgment": "Biziday notează 13 răniți în atacul asupra Kingdom Tower.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "61dcc5bae59ee6f87ce817a90ca8bdee697d8c078dfd3e1c96abb04f0c872034"
+    },
+    {
+      "index": 742,
+      "positivity": 30,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Analiza DW despre reorganizarea pe regiuni istorice e dezbatere teoretică.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "1c880ab8c7147f7542e0230df3fed6bf047e6b3653e878d1bfeed90300f16e85"
+    },
+    {
+      "index": 743,
+      "positivity": 10,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Tensiunile din Bundestag la interpelarea lui Merz sunt politică germană.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7b2f057cb5975397b82e8212cd99a72acb6850f220dde9a47d73267599e4bfee"
+    },
+    {
+      "index": 744,
+      "positivity": 10,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Americanii mutați în Rusia pentru „valori conservatoare” sunt subiect de propagandă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "b529bfa69a796640ce2bfdb91668022895d15ff4fbd3defa840956639bfad5bb"
+    },
+    {
+      "index": 745,
+      "positivity": 10,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Reticența lui Merz față de interzicerea AfD e dispută germană.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "2d576d8fc8acd367ea02c348f7dcbb9786e1b1f8f05d6428ed6afbd804c4c28b"
+    },
+    {
+      "index": 746,
+      "positivity": 10,
+      "impact": 15,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Verificarea scutirilor de mobilizare în Ucraina ține de război.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "e962b4589298327202146818c72d21f1ee427f4a9d045082568a1059fc7f0578"
+    },
+    {
+      "index": 747,
+      "positivity": 55,
+      "impact": 15,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Interviul despre cei 18 ani ai revistei Scena.ro e aniversare de nișă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "63a60aee75901036789b65c1bfc9925b8f5f3fdb11b1f7514026037a30042371"
+    },
+    {
+      "index": 748,
+      "positivity": 45,
+      "impact": 10,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Eseul despre copiii definiți de note e reflecție educațională.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7cb78d5c11c4bc95dfda59185b0a16274ce9368ecadd6c9fa29799631007e09b"
+    },
+    {
+      "index": 749,
+      "positivity": 15,
+      "impact": 10,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Textul despre persistența „pilelor, cunoștințelor și relațiilor” e analiză socială.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "b8f367fded6dbf47c1108f673419d683e8b03044c338799ca88e64a7b9514d6b"
+    },
+    {
+      "index": 750,
+      "positivity": 55,
+      "impact": 20,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Deschiderea primului magazin Dedeman propriu la Atena e expansiune comercială.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "5343f8d07fc982e8da2951ec4babae6708ef3cc935a96846a3ecadb32831f1cb"
+    },
+    {
+      "index": 751,
+      "positivity": 5,
+      "impact": 15,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Opinia despre apropierea de o „republică suveranistă” e comentariu alarmist.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "0d8e8796ba6c9efc056d33b3e6785504d2ea15cad032af7439773b658301bc0f"
+    },
+    {
+      "index": 752,
+      "positivity": 40,
+      "impact": 5,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Astronomul Adrian Șonka explică de ce horoscopul e păcăleală; text de opinie.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "3f9420d5707629178d66b4ec3941254acb72120e7572ea708424b812c79ebfe4"
+    },
+    {
+      "index": 753,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Eseul despre antimodele și alcoolismul unui părinte e mărturie personală.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "2a97b60074b833d8b963add405da04fa62c8c66e59b820140d852df4bae2457f"
+    },
+    {
+      "index": 754,
+      "positivity": 40,
+      "impact": 5,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Părerea astronomului despre extratereștri e popularizare fără știre.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "c50c0368f934196de5e8167640a79032188e1e87fb1892e0f8805259574801da"
+    },
+    {
+      "index": 755,
+      "positivity": 40,
+      "impact": 3,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Analiza despre filmele de cult e articol cultural atemporal.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "4b08fe372de04570769946a606ac393f3af57da9795e250e2beb6fb5f62c5a3d"
+    },
+    {
+      "index": 756,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Sistemul personal în cinci puncte contra anxietății e conținut de dezvoltare personală.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "03a5696832bb4a3ea58663c2e1e09b0f753a33995d152bdd2de064060c4a3070"
+    },
+    {
+      "index": 757,
+      "positivity": 60,
+      "impact": 15,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "Biletele la teatru vândute în câteva secunde arată un apetit cultural, dar textul e observație fără fapt nou.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7b52cdbe96aae293083fe1ef611c436d5e47818fb08ba8d7443241c350ddd681"
+    },
+    {
+      "index": 758,
+      "positivity": 5,
+      "impact": 25,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Acuzația Rusiei că România a inventat agresiunea hibridă e propagandă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "9faa7eed7ac634144f1ae0e9c888b114c048d86d53b6b6df3e8aba2036831210"
+    },
+    {
+      "index": 759,
+      "positivity": 25,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Plafonul de 3.000 de euro pentru euro digital e detaliu de politică monetară.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "a952fffda55bc389ba1ba0500315e6e59559c5425549baac018264f8ee982fce"
+    },
+    {
+      "index": 760,
+      "positivity": 9,
+      "impact": 4,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "ProTV reia depunctarea CFR Cluj.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "8f77f17b6ef13788c747d49107369a66cf7b0a2514167bfc62acfaa162438d54"
+    },
+    {
+      "index": 761,
+      "positivity": 8,
+      "impact": 0,
+      "audienceRelevance": 3,
+      "decision": "reject",
+      "judgment": "Horoscopul de 10 decembrie e divertisment.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "a29822e44f1a9c24ec59bf9847e0aaa36fb053356a39c7025f705b4e0762d201"
+    },
+    {
+      "index": 762,
+      "positivity": 5,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Kremlinul acuză România de pregătirea unirii cu Moldova; propagandă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "49bd977205453136b8c81b0d6fbc09a5ec16a4f139b638a23c2fb19533d4adc4"
+    },
+    {
+      "index": 763,
+      "positivity": 30,
+      "impact": 25,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Noua rundă de discuții pentru pace s-a încheiat fără acord.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "7aa09313206bf3164f6a342f11d80da9d035581a0891be3e221f3b6d237e407d"
+    },
+    {
+      "index": 764,
+      "positivity": 19,
+      "impact": 14,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "ProTV reia rechemarea ambasadorilor din SUA și Italia.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "75df0fb1576b2534ec445761bbf34b23622743bf9e5b3cd2e7c8a5123d108f13"
+    },
+    {
+      "index": 765,
+      "positivity": 10,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Sancționarea lui Bolojan de Comisia juridică e conflict parlamentar.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "3728538611b332380a902c4aa81fc777a493da654d710616b124c5e554d45e3a"
+    },
+    {
+      "index": 766,
+      "positivity": 40,
+      "impact": 40,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "ProTV indică 1,2 miliarde pentru SAFE; aceeași plată pentru apărare și infrastructură duală.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "cff80f6180b0c4aa07ec857da2fb873ec9ee01ee1faaedfdfce26ea08bd219d2"
+    },
+    {
+      "index": 767,
+      "positivity": 30,
+      "impact": 30,
+      "audienceRelevance": 35,
+      "decision": "reject",
+      "judgment": "Românii au greutăți la facturi, deși se declară optimiști; statistică mixtă.",
+      "assessedAt": "2026-12-12T06:23:30.702Z",
+      "fingerprint": "44d99a2a6edcf8889e6ffbe294fb0182077cf68cef7068f2e140aa2d8eef82c4"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "assessments": [
+    {
+      "index": 1688,
+      "positivity": 37,
+      "impact": 32,
+      "audienceRelevance": 32,
+      "decision": "reject",
+      "judgment": "Economedia prezintă renunțarea la indexarea obligatorie drept cedare la presiunea PSD.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "c99ceee247c2ee606b19376caaba4000b5dccf5ebb449ef9824c844c3683fe86"
+    },
+    {
+      "index": 1689,
+      "positivity": 10,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Noul site ANAF care dă rateuri în primele ore e un început stângaci.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "3a280daa0d226bc55e6c8105c52a4f17f5931bc3562f05531ff975611964742a"
+    },
+    {
+      "index": 1690,
+      "positivity": 3,
+      "impact": 30,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Avertismentul sindicatului Metrorex despre riscul de accidente e semnal negativ.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "e017affdb9592c22738984ed783bca900a074f9cccf2fa8b1cfea18fbf5a67ab"
+    },
+    {
+      "index": 1691,
+      "positivity": 55,
+      "impact": 30,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Creșterea ratei de ocupare în T3 e statistică pozitivă, dar abstractă pentru cititori.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "6cf4b1a6a5c92d49b34fcd1339dd707861df711c6d41a85b44ec6dd3ffe476fc"
+    },
+    {
+      "index": 1692,
+      "positivity": 9,
+      "impact": 14,
+      "audienceRelevance": 19,
+      "decision": "reject",
+      "judgment": "Economedia reia întârzierile la rovinieta de sâmbătă.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "f64c59571906d6677c4110ba266be2c7f3f2d52cffe135dc8b57df8e6c677740"
+    },
+    {
+      "index": 1693,
+      "positivity": 50,
+      "impact": 40,
+      "audienceRelevance": 45,
+      "decision": "reject",
+      "judgment": "Lansarea oficială a noului site ANAF și SPV e utilă, dar primele reacții arată blocaje; prea devreme pentru o veste bună.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "624f49569a480644589f86110869dcd094335f09af311ddc54b941a746b7782b"
+    },
+    {
+      "index": 1694,
+      "positivity": 35,
+      "impact": 25,
+      "audienceRelevance": 40,
+      "decision": "reject",
+      "judgment": "Topul ofertelor de curent pe un an pentru București e ghid comercial de consum.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "7418412a1a7fb28808be22a20bcc9601e244bf28cc74dcaae28a1e0539c6e151"
+    },
+    {
+      "index": 1695,
+      "positivity": 45,
+      "impact": 30,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Lucrul de noapte pe secțiunea Boița–Cornetu a A1 e etapă de șantier.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "6165f56742a90dbcc4dd4f5c4975fadfba0f7e2c76bb558f66d60902ca921e5e"
+    },
+    {
+      "index": 1696,
+      "positivity": 30,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Contractul pentru servicii cadastrale pe A8 e pas administrativ minor.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "e0a90ee5eb972a62263dfa69f3ca053bb9a1b92dbf68e127cdd70b22f05c99c0"
+    },
+    {
+      "index": 1697,
+      "positivity": 13,
+      "impact": 13,
+      "audienceRelevance": 13,
+      "decision": "reject",
+      "judgment": "Economedia reia suspendarea executorie a ordinului privind carnea de porc.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "7f380ed6c75619fabfbbf18f0cead4ade2ac7ab02be726cf024265390a9d5fa1"
+    },
+    {
+      "index": 1698,
+      "positivity": 55,
+      "impact": 30,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Autorizațiile pentru modernizarea gărilor din Caracal și Roșiori Nord sunt etapă timpurie.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "c9c610a02ba8c1dda0b82b235cfefd16a7dc26a62980e88260968b9ecca40c0b"
+    },
+    {
+      "index": 1699,
+      "positivity": 25,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Achiziția portofoliului CUB de către M Core e tranzacție imobiliară.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "9bc96fef8cd876d63c42d806a6ce1429958585a603cc9c58535ae0e9b58912ed"
+    },
+    {
+      "index": 1700,
+      "positivity": 8,
+      "impact": 8,
+      "audienceRelevance": 8,
+      "decision": "reject",
+      "judgment": "Critica Partidului Drept la fondul de rezervă e polemică.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "33cea14a2a2da9a65cbd90d74e0b7a5e22ce7cf69ea4f038a668cdb5ec6879d5"
+    },
+    {
+      "index": 1701,
+      "positivity": 49,
+      "impact": 29,
+      "audienceRelevance": 24,
+      "decision": "reject",
+      "judgment": "Economedia reia proiectul româno-bulgar de monitorizare pe Dunăre; încă fără efect vizibil.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "56370ab87a43db82851f5c797f7dad84daf49b0438fe1a6de89555b5d9a65307"
+    },
+    {
+      "index": 1702,
+      "positivity": 4,
+      "impact": 4,
+      "audienceRelevance": 4,
+      "decision": "reject",
+      "judgment": "Economedia reia atacurile asupra sistemelor de imigrație din șase țări.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "65af1daea6b5b7b71939148cee91c285d5fd40fbc34e0caa8fd1328bd50d2902"
+    },
+    {
+      "index": 1703,
+      "positivity": 20,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Sondajul despre comasarea localităților arată o țară împărțită.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "4da6c49934c0a968ed72381b27f40ffe6c1dc4cfdea2b9321bdaefc85b00de70"
+    },
+    {
+      "index": 1704,
+      "positivity": 29,
+      "impact": 24,
+      "audienceRelevance": 29,
+      "decision": "reject",
+      "judgment": "Economedia reia dublarea accizei minime la țigări.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "6137a8a240658a1fd2511046e1f4b11a58a3e8a60465324f04dc7ecd1788bf16"
+    },
+    {
+      "index": 1705,
+      "positivity": 10,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Numirea unui lider PSD ca secretar de stat la Educație e numire politică.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "f03584ee9f6e48e46b8985e5a4b9125e2f68a09eea915ac5d388fc83d6025ca8"
+    },
+    {
+      "index": 1706,
+      "positivity": 10,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Scurtarea fără anunț a termenului pentru certificatele profesorilor e decizie problematică.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "8b101c238b7fa02a928fb2afe9bffc4190cfdd1a3230abd6edc9889d6539cbaa"
+    },
+    {
+      "index": 1707,
+      "positivity": 25,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Intenția ministrului de a relua concursul de directori e reacție la un eșec.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "5feb21d8d4ff3963be2ffdff8c7812e30331bdddf43fc0fbe007e4140c4961a7"
+    },
+    {
+      "index": 1708,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Anularea numirii șefului ISMB ca director la Sf. Sava e victorie juridică personală.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "5198816939cde08c8532b946463e53d975ed53acbeec780e7245247432cb977a"
+    },
+    {
+      "index": 1709,
+      "positivity": 3,
+      "impact": 25,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Minimul istoric al nașterilor din ultimul secol e veste demografică gravă.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "be44afef9339e5b2960b1e09cc7df8cda653d5b196aeb9ed083d109384a73873"
+    },
+    {
+      "index": 1710,
+      "positivity": 4,
+      "impact": 9,
+      "audienceRelevance": 9,
+      "decision": "reject",
+      "judgment": "Edupedu reia indignarea institutelor față de numirea lui Lavric.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "6a7902e4c20279a4b956dbf1ddae006fb4bb468b89e011d1ca177ac3a7cd20d0"
+    },
+    {
+      "index": 1711,
+      "positivity": 55,
+      "impact": 10,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Liceul din Peciu Nou premiat la BacUp, cu elevi în containere, e poveste mixtă de școală.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "ecc377bd203c4c9af8e19a7518fce9bd146d3bc11bbdabfc3cb1a2b469bc2d9f"
+    },
+    {
+      "index": 1712,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Evenimentul UVT despre condamnarea comunismului e material publicitar (P).",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "0ac9e76ebbacd301d4589ed8a202e0d95de3d5af4b0532da27a2cd6e2fb66aea"
+    },
+    {
+      "index": 1713,
+      "positivity": 20,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Solidaritatea cu cercetătoarea Adina Marincea vine după amenințări grave.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "05a6caaac252a4612b9c156863029633eb3684b537e6e2baba3e433c8d43c7e9"
+    },
+    {
+      "index": 1714,
+      "positivity": 33,
+      "impact": 23,
+      "audienceRelevance": 23,
+      "decision": "reject",
+      "judgment": "Edupedu detaliază repartiția suplimentară la rezidențiat, tip de subiect evitat de editor.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "d6898987204fbaae5eab243d29bed06c0a890aa5d62f8f6b0993ff195e4cae61"
+    },
+    {
+      "index": 1715,
+      "positivity": 40,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Revenirea la cursuri fizice la Arad repară o criză financiară a universității.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "c2b034b00d5bdc4bafb6d251e615df13e242890bce13bde3dc1f0b1708940226"
+    },
+    {
+      "index": 1716,
+      "positivity": 50,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Întâlnirea despre prevenirea cyberbullyingului de luni e eveniment de nișă pentru profesori.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "fe3842b0c3794de61a6f9932a3dae4b298caf31f6401ece3133b6e20dcc3f6f1"
+    },
+    {
+      "index": 1717,
+      "positivity": 5,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Alarma profesoarei Maria Manea despre elevii care nu știu să scrie e îngrijorare.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "d57b125c7f9ad19c2a104f9a418443801d4ba7198eb016778987a9b8d737327a"
+    },
+    {
+      "index": 1718,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Publicarea listei olimpiadelor 2027 e calendar școlar.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "34a2c2d6347aef237f96c1688d86a10be92de1f36f7d601cdd0dc22b969dcc73"
+    },
+    {
+      "index": 1719,
+      "positivity": 30,
+      "impact": 10,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Pledoaria șefului ISJ Buzău pentru teme făcute la școală e opinie.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "95b953caa3c2a849c9e461d4abdc35a5e1e1e56ab2f3f23d360329e2e4a78a9d"
+    },
+    {
+      "index": 1720,
+      "positivity": 39,
+      "impact": 2,
+      "audienceRelevance": 14,
+      "decision": "reject",
+      "judgment": "Edupedu reia fontul Sans AI creat în Australia.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "d016aa35f1e3684d8b70e7e865d67e4ec9abccbc05e59b778ef69872a42724fb"
+    },
+    {
+      "index": 1721,
+      "positivity": 3,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Instigările la adresa cercetătoarei Adina Marincea sunt violență online.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "37dd435ef97a39748ee737ad67baa3b5106f9dd56905bad145478c08fb7db004"
+    },
+    {
+      "index": 1722,
+      "positivity": 20,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Opinia Ancăi Nedelcu despre rolul părintelui și al profesorului e comentariu.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "24beca6e259ef77461dfaa99b5ab4e2538e36ffdca8a8fdf61ce39c087159ac6"
+    },
+    {
+      "index": 1723,
+      "positivity": 20,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Hotărârea pentru directoarea demisă ilegal la Târgu Jiu e caz administrativ.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "a0a5a9ca5d9a8ba886f5caaf5a87eaee0fe85d6ebb48d4f9e759dc71cfa69731"
+    },
+    {
+      "index": 1724,
+      "positivity": 30,
+      "impact": 15,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Extinderea coordonatorilor de rezidențiat la cadrele universitare e ajustare tehnică.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "e5c11c8248f1b6177520029b7d4fca41e744ea02a7ec3b8660494f65f4454763"
+    },
+    {
+      "index": 1725,
+      "positivity": 20,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Fișa postului profesorilor pentru 2026–2027 e document administrativ.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "d86da4a92ae043ac59c21bfaada47345e0fac9ee4cc50f72552f397045cf4a30"
+    },
+    {
+      "index": 1726,
+      "positivity": 40,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Metoda Innovation Labs de construire a ideilor fără AI e profil de program.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "c0211f6fdaa8d621dda89c439d3294857477a947bccff453cf1994c468427004"
+    },
+    {
+      "index": 1727,
+      "positivity": 30,
+      "impact": 1,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Jocurile anunțate la The Game Awards sunt știre de gaming.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "e810c76514d525fca0cfd4cd32bc936e06c92b77383e106fbcb84c4492d56e2b"
+    },
+    {
+      "index": 1728,
+      "positivity": 40,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Înscrierile la Romania Startup & Scaleup Awards sunt anunț de competiție.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "1e81b0025b5fc18f3b118407e3624e68a0ae8cefa163224124b6769246ce25ff"
+    },
+    {
+      "index": 1729,
+      "positivity": 45,
+      "impact": 30,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Suma totală PNRR confirmată e bilanț financiar mixt.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "62f6a2043cc8e1001a087590e99c563ada6d7cea25f8bf1ef4a8b1a087bfd304"
+    },
+    {
+      "index": 1730,
+      "positivity": 35,
+      "impact": 20,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Explicația avocatului despre Legea 219/2026 pentru site-uri e ghid juridic.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "12ba79204424313bd0ce623065c92f2a260ca10303fb28d318db6b1fdd53d63c"
+    },
+    {
+      "index": 1731,
+      "positivity": 37,
+      "impact": 32,
+      "audienceRelevance": 32,
+      "decision": "reject",
+      "judgment": "StartupCafe reia decizia privind impozitul pe proprietate.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "ca601924c0330bc1100a6409d49fe320e3883474e6ccd936514c6b1066c318e3"
+    },
+    {
+      "index": 1732,
+      "positivity": 55,
+      "impact": 15,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Maratonul caritabil al gamerilor e strângere de fonduri cu streameri, format pe care editorul nu-l vrea.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "9012910803b7dde2277a170f3438e2842b6f9e7d425331b8fefb18d8dd6954cf"
+    },
+    {
+      "index": 1733,
+      "positivity": 30,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Propunerile ROMDEF pentru firmele mici din apărare sunt lobby.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "63f6a995b59f590d8c07d2026b270d251a96e91528508e6865be6a708cf227ee"
+    },
+    {
+      "index": 1734,
+      "positivity": 9,
+      "impact": 24,
+      "audienceRelevance": 29,
+      "decision": "reject",
+      "judgment": "StartupCafe adună reacțiile ironice la noul SPV.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "f0f3e733d9b2f9729b1e2e5473e9fd308e5fe89203fca882fafe3495dac5a6f0"
+    },
+    {
+      "index": 1735,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Povestea LATTE.ro e material publicitar [P].",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "8b7a40b4b8814d44a3472f79be2e2380d585f0f2e420e1cf2448bce8045a34bf"
+    },
+    {
+      "index": 1736,
+      "positivity": 10,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Lipsa companiilor românești din acceleratorul NATO e veste dezamăgitoare.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "b45cddb4236abad2b24b6d9c981f12d6bcdf841ffc10a25b84e2150ffe7741ff"
+    },
+    {
+      "index": 1737,
+      "positivity": 48,
+      "impact": 38,
+      "audienceRelevance": 43,
+      "decision": "reject",
+      "judgment": "StartupCafe reia lansarea noului site ANAF; păstrez 1693 ca referință.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "1b3625d6dabf618318eef27543b7618292501f30ff688c75fb9f1d2a2e592f13"
+    },
+    {
+      "index": 1738,
+      "positivity": 40,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Dublarea clienților BT Capital Partners e bilanț de broker.",
+      "assessedAt": "2026-12-12T06:48:37.023Z",
+      "fingerprint": "3634cb26093860091138c09ebea71fc3046d1da5409e066e890f8c7bac3d2ce0"
+    }
+  ]
+}

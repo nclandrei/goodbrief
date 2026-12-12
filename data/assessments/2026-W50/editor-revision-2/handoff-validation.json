@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-12T09:49:21.250Z",
+  "kind": "editor-requested-reorder",
+  "authorization": [
+    "Better. But reorder, I don’t like the current order."
+  ],
+  "requestedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "basedOn": {
+    "directory": "editor-revision",
+    "proofHash": "48e21e7404a874ee643085d38a28c6352bc1c29bda882673c19e588dae45f8af",
+    "testEmailId": "01a26978-246a-7dd4-8ee3-b8e53d09aa25"
+  },
+  "originalProofHash": "e8ba23dd1386fe928afebc23e451463e3586dda179c2cf4dcce4f915dae6f3c8",
+  "revisedProofHash": "658392661951ed4356cc90f4b986dc1c905124a62e38393f9e90d5ee25cfc2d5",
+  "draftHash": "468779ee459e657881c27caca3a56d34dfa72d3cec87697c24da2286e6580f4a",
+  "firstSection": "green-stuff",
+  "renderedOrder": [
+    "green-stuff | Aproape una din șapte mașini noi înmatriculate în noiembrie e 100% electrică",
+    "green-stuff | Noile reguli pentru deșeurile electronice includ explicit panourile solare",
+    "green-stuff | Cu mult vânt și soare, România a atins pe 9 decembrie vârful de producție al anului",
+    "local-heroes | Un fost cămin muncitoresc din Reșița, refăcut în 50 de apartamente, a fost premiat la Londra",
+    "wins | Vânători-Neamț a primit titlul Best Tourism Village 2026 de la UN Tourism",
+    "wins | Spitalul Județean din Cluj a instalat doi roboți chirurgicali, fără costuri în plus pentru pacienți",
+    "wins | Cercetătoarea Rada Varga de la UBB câștigă un grant ERC de 1.865.000 de euro",
+    "quick-hits | „Fjord” are patru nominalizări la Globurile de Aur, inclusiv pentru Sebastian Stan",
+    "quick-hits | „Cumințenia Pământului” poate fi văzută la Art Safari până pe 20 decembrie",
+    "quick-hits | Marmura de Rușchița va fi tema pavilionului României la Bienala de Arhitectură de la Veneția"
+  ],
+  "storiesAndScoresUnchanged": true,
+  "changedWrapperCopy": [
+    "intro",
+    "shortSummary"
+  ],
+  "selected": 10,
+  "categoryCounts": {
+    "local-heroes": 1,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 3
+  },
+  "coverage": {
+    "input": 1739,
+    "excluded": 8,
+    "assessed": 1731,
+    "missing": 0,
+    "missingIndices": [],
+    "candidates": 47,
+    "verified": 14
+  },
+  "originalCompletionAndEmailReceiptsRetained": true,
+  "productionDraftAndProofUnchanged": true,
+  "weekId": "2026-W50",
+  "draftApproved": false,
+  "proofPath": "/home/user/workspace/repo/data/assessments/2026-W50/editor-revision-2/editor-proof.html",
+  "newsletterPath": "/home/user/workspace/repo/data/assessments/2026-W50/editor-revision-2/newsletter.html",
+  "deliverySha256": "f80c03b165f610095654fff59220e827c758b14b5fcbdcf932c71f414e62447a",
+  "testEmail": null
+}

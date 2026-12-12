@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-12T10:37:47.180Z",
+  "weekId": "2026-W50",
+  "stage": "editor-approved",
+  "authorization": "Ship it and lock it in for Monday’s newsletter.",
+  "approvedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "approvedFrom": "Inspected desktop and 390px renders of editor-revision-2; the editor chose not to receive another [TEST].",
+  "proofHash": "658392661951ed4356cc90f4b986dc1c905124a62e38393f9e90d5ee25cfc2d5",
+  "approvedDraftHash": "4c1efe861ae1f46f37abdb691bb0295cde17b1ad926da8930de307d6908703eb",
+  "deliverySha256": "f80c03b165f610095654fff59220e827c758b14b5fcbdcf932c71f414e62447a",
+  "firstSection": "green-stuff",
+  "selected": 10,
+  "categoryCounts": {
+    "local-heroes": 1,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 3
+  },
+  "expectedScheduledAt": "2026-12-14T07:00:00.000Z",
+  "latestTestEmail": {
+    "emailId": "01a26978-246a-7dd4-8ee3-b8e53d09aa25",
+    "proofHash": "48e21e7404a874ee643085d38a28c6352bc1c29bda882673c19e588dae45f8af",
+    "differsOnlyIn": [
+      "section and story order",
+      "intro",
+      "shortSummary"
+    ]
+  },
+  "subscriberHtmlMatchesInspectedNewsletter": true,
+  "subscriberCopyMatchesReorderedProof": true,
+  "originalAssessmentAndEmailReceiptsPreserved": true
+}

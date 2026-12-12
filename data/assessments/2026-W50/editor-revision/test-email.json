@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "kind": "test",
+  "proofHash": "48e21e7404a874ee643085d38a28c6352bc1c29bda882673c19e588dae45f8af",
+  "htmlHash": "d5822f0a51145413713288b70fd8e47c3a66f5a5bff2f2685e2431fb3e30cf00",
+  "recipientHash": "498bc57ab7cbf934779ca50599a32a858aab3753c5584de8533cc950475c5b6a",
+  "recipientCount": 1,
+  "status": "accepted",
+  "attemptedAt": "2026-12-12T08:56:50.915Z",
+  "acceptedAt": "2026-12-12T08:56:51.155Z",
+  "emailId": "01a26978-246a-7dd4-8ee3-b8e53d09aa25"
+}

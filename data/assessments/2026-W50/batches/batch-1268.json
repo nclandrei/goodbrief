@@ -1,0 +1,204 @@
+{
+  "assessments": [
+    {
+      "index": 1268,
+      "positivity": 2,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Moartea muncitorului român pe un șantier din Milano e o tragedie.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "9d006bde0fde17751c427ab4165ca5533b3d80296691d778764954aa413130a7"
+    },
+    {
+      "index": 1269,
+      "positivity": 70,
+      "impact": 5,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Albatrosul Wisdom care revine în Hawaii a 70-a oară e o poveste de natură străină.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "c9d66e58b3ccd2a5e0f7135cafe4abfe21d9768fad02d0105038bd01b34015b7"
+    },
+    {
+      "index": 1270,
+      "positivity": 25,
+      "impact": 5,
+      "audienceRelevance": 15,
+      "decision": "reject",
+      "judgment": "Sfaturile de curățenie de Crăciun cu un aspirator sunt material publicitar.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "36314f4a96c6d43396c6dd7ba7f8ab94a9ecd327a02907aa86241fcfc81de1e9"
+    },
+    {
+      "index": 1271,
+      "positivity": 10,
+      "impact": 2,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Atacul lui Cantona la conducerea lui United e fotbal străin.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "546fb2b537c7375534c7009e4d49c4edcbfdee348e931eb918d677ae5e3babc9"
+    },
+    {
+      "index": 1272,
+      "positivity": 25,
+      "impact": 2,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Problema copiilor născuți pe Marte e speculație.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "bd46f49f5210081fb11f714d0e094e72628be9efa1de198feb2c627a8d86fe37"
+    },
+    {
+      "index": 1273,
+      "positivity": 30,
+      "impact": 2,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Derby-ul Clujului e știre sportivă.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "b5b1e46c3f2aff903301cb48ba98fbb0329efa4fdba197bb41908764113af5dd"
+    },
+    {
+      "index": 1274,
+      "positivity": 5,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Promo-ul emisiunii Analiza Momentului e comentariu politic.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "924f9c7cf4e536a556247778198bb510971c0fff4503701e8835a14fd7be63d6"
+    },
+    {
+      "index": 1275,
+      "positivity": 30,
+      "impact": 20,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Estimarea Anthropic că AI va depăși experții în doi ani e prognoză incertă.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "bf8129ce65723e07ca912fa7cd45a625554d0c8b560abef612602016a2abc0cb"
+    },
+    {
+      "index": 1276,
+      "positivity": 5,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Avertismentul Australiei despre atacurile cibernetice cu AI e știre externă.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "1127c3b191deeec9b9834292ec01ae472778460f10ccdd2075a53a83b5c71fa0"
+    },
+    {
+      "index": 1277,
+      "positivity": 30,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Renunțarea lui von der Leyen la un al treilea mandat e politică europeană.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "b652f1c98f78e3c87d428007ef9ee3b2f971e9fb47d694d920f01d1702ca9a3a"
+    },
+    {
+      "index": 1278,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Noul premier israelian Gadi Eisenkot e politică externă.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "1b9b16213de670e92dd386981798d7c910bfdd305067a01be572a2d400490fba"
+    },
+    {
+      "index": 1279,
+      "positivity": 2,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Trupele rusești suplimentate în Kaliningrad sunt amenințare militară.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "ee5ba2b73920af2d8b6d02a1787c1dd3248afcf168df2c204c96cda589090ff4"
+    },
+    {
+      "index": 1280,
+      "positivity": 15,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Interviul lui Nicușor Dan despre mandate e politică.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "5ccabcd76218099c0b6fc3b26d034c78deb53be5420ca1f85d74c37b95a01f38"
+    },
+    {
+      "index": 1281,
+      "positivity": 25,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Studiul despre încrederea în AI la alegerea medicului e advertorial (P).",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "538c92a27932c916914ee5835837f772eb782df7f4a6e9ec241fef340f25aa85"
+    },
+    {
+      "index": 1282,
+      "positivity": 10,
+      "impact": 2,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Software-ul de call center Daktela e reclamă (P).",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "9a782983f80317a4ec9c3a39b6d9aabb5887c3d6b9853e14298def8d7f4af05c"
+    },
+    {
+      "index": 1283,
+      "positivity": 5,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Reportajul DW din Krivoi Rog e despre război.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "df08c06226fa8e33a893ccc41a64b2eebc2d3666ab016b43f8f10dfb056e002a"
+    },
+    {
+      "index": 1284,
+      "positivity": 3,
+      "impact": 9,
+      "audienceRelevance": 9,
+      "decision": "reject",
+      "judgment": "DW reia retorica nucleară a lui Putin.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "80a08fb935ae5cd2b698784026feaddb13cc1bd82f546cfa98e520dfea9ee2a4"
+    },
+    {
+      "index": 1285,
+      "positivity": 5,
+      "impact": 5,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Îngrijorarea comunității evreiești față de premierul AfD e politică germană.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "b1a2ab54d4bcf4060b8fa6220a1d53acd20e335c4be4d2425736449601cae104"
+    },
+    {
+      "index": 1286,
+      "positivity": 8,
+      "impact": 17,
+      "audienceRelevance": 12,
+      "decision": "reject",
+      "judgment": "DW reia compensațiile Volkswagen pentru plecări.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "3ad7a6c24a4c0e35806d70fcff7a1460288d0b1bc34a4fc6d924f297af0c90a8"
+    },
+    {
+      "index": 1287,
+      "positivity": 5,
+      "impact": 5,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Pamfletul despre președintele observator e opinie.",
+      "assessedAt": "2026-12-12T06:39:29.332Z",
+      "fingerprint": "bc84e115242a9c7848e774f10029c532ba012b185580cbca5d313dbe6726e967"
+    }
+  ]
+}

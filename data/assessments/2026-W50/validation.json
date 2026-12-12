@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-12T06:48:38.170Z",
+  "inputHash": "cb9af9104cfd442c007a1b256525bfc4e69368524bd0959f96364a17dc0f1898",
+  "assessmentHash": "aab0df7d4b7337615653b8f33ab9959fd2ced93d8f7fb005438c30b2b5ca2e58",
+  "input": 1739,
+  "excluded": 8,
+  "assessed": 1731,
+  "missing": 0,
+  "missingIndices": [],
+  "candidates": 47,
+  "verified": 0,
+  "complete": true
+}
