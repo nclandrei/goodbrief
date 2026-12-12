@@ -24,6 +24,7 @@
     "email:preview": "npx tsx scripts/send-newsletter.ts --preview",
     "email:test": "npx tsx scripts/send-newsletter.ts --test",
     "email:send": "npx tsx scripts/send-newsletter.ts --send",
+    "email:theme-test": "npx tsx scripts/send-holiday-theme-test.ts",
     "notify-draft": "npx tsx scripts/notify-draft.ts",
     "alert-missing-draft": "npx tsx scripts/alert-missing-draft.ts",
     "alert-workflow-failure": "npx tsx scripts/alert-workflow-failure.ts",

@@ -8,12 +8,14 @@
  *
  * Usage:
  *   npm run apply-theme -- --week 2026-W51 --themes <themes.json> --id <theme-id> --header <header.gif>
+ *   npm run apply-theme -- --week 2026-W51 --holiday mos-craciun   (first-snow, mos-craciun or new-year)
  *   npm run apply-theme -- --week 2026-W51 --clear
  */
 
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { getHolidayTheme } from './lib/holiday-themes.js';
 import { validateNewsletterTheme } from './lib/newsletter-email.js';
 import { resolveProjectRoot } from './lib/project-root.js';
 import type { NewsletterDraft, NewsletterTheme } from './types.js';
@@ -47,13 +49,17 @@ function main(): void {
   if (!existsSync(draftPath)) throw new Error(`Draft not found at ${draftPath}`);
   const draft = JSON.parse(readFileSync(draftPath, 'utf8')) as NewsletterDraft;
 
+  const holiday = option(args, '--holiday');
   if (args.includes('--clear')) {
     delete draft.theme;
+  } else if (holiday) {
+    // Holiday looks already ship their images in public/email/themes/holiday/.
+    draft.theme = getHolidayTheme(holiday);
   } else {
     const themesPath = option(args, '--themes');
     const id = option(args, '--id');
     const headerPath = option(args, '--header');
-    if (!themesPath || !id || !headerPath) throw new Error('Use --themes <themes.json> --id <theme-id> --header <header.gif>, or --clear');
+    if (!themesPath || !id || !headerPath) throw new Error('Use --themes <themes.json> --id <theme-id> --header <header.gif>, --holiday <id>, or --clear');
     const proposal = JSON.parse(readFileSync(themesPath, 'utf8')) as { weekId: string; themes: ProposedTheme[] };
     if (proposal.weekId !== weekId) throw new Error(`${themesPath} proposes themes for ${proposal.weekId}, not ${weekId}`);
     const chosen = proposal.themes.find(theme => theme.id === id);

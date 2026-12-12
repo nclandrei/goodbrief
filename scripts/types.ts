@@ -126,8 +126,15 @@ export interface NewsletterTheme {
   /** Animated header hosted on goodbrief.ro, shown at width × height. */
   header: { url: string; alt: string; width: number; height: number; placeholderColor: string };
   palette: { page: string; accent: string; band: string; bandText: string };
-  garland: string;
-  closing: string;
+  /** Ornament row under the header; holiday scenes have none. */
+  garland?: string;
+  /** Footer line; holiday scenes have none, so the edition's sign-off is the only wish. */
+  closing?: string;
+  /**
+   * A holiday look from scripts/lib/holiday-themes.ts. Its header GIF becomes the
+   * fallback for a CSS-animated scene, and snow drifts over the whole email.
+   */
+  scene?: string;
 }
 
 export interface NewsletterDraft {

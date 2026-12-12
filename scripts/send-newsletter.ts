@@ -15,6 +15,7 @@ import {
   recordDraftTestDelivery,
 } from './lib/draft-delivery.js';
 import { buildNewsletterEmail } from './lib/newsletter-email.js';
+import { getHolidayAssets } from './lib/holiday-themes.js';
 import { formatValidationNotesForConsole } from './lib/validation-notes.js';
 import {
   createDesiredNewsletterDelivery,
@@ -295,13 +296,13 @@ async function handleSend(
   }
 }
 
-// A themed header is a goodbrief.ro image; a broken image must not reach subscribers.
-async function assertThemeHeaderLive(url: string): Promise<void> {
+// A theme's images live on goodbrief.ro; a broken image must not reach subscribers.
+async function assertThemeImageLive(url: string): Promise<void> {
   const response = await fetch(url);
   const type = response.headers.get('content-type') ?? '';
   if (!response.ok || !type.startsWith('image/')) {
     throw new Error(
-      `Theme header ${url} is not live (HTTP ${response.status}, ${type || 'no content type'}). Push it to main and wait for the Cloudflare Pages deploy before sending.`
+      `Theme image ${url} is not live (HTTP ${response.status}, ${type || 'no content type'}). Push it to main and wait for the Cloudflare Pages deploy before sending.`
     );
   }
 }
@@ -338,8 +339,9 @@ async function main(): Promise<void> {
   console.log(`Delivery SHA-256: ${deliverySha256}\n`);
 
   if (draft.theme && args.mode !== 'preview') {
-    await assertThemeHeaderLive(draft.theme.header.url);
-    console.log(`✓ Theme "${draft.theme.name}" header is live`);
+    const images = draft.theme.scene ? getHolidayAssets(draft.theme.scene).map(asset => asset.url) : [draft.theme.header.url];
+    for (const url of images) await assertThemeImageLive(url);
+    console.log(`✓ Theme "${draft.theme.name}" images are live`);
   }
 
   // Handle mode

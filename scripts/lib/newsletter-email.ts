@@ -8,6 +8,15 @@ import type {
 } from '../types.js';
 import { getArticleDisplayTitle } from './article-title.js';
 import { getNewsletterSectionOrder, MAX_SENDABLE_ARTICLE_COUNT } from './newsletter-policy.js';
+import {
+  HOLIDAY_SCENE_IDS,
+  holidayImageUrl,
+  isHolidayScene,
+  renderHolidayHero,
+  renderHolidayStageOpen,
+  renderHolidayStyle,
+  type HolidaySceneId,
+} from './holiday-themes.js';
 
 export const NEWSLETTER_SUBJECT = 'Good Brief – Your weekly dose de vești bune';
 export const NEWSLETTER_DELIVERY_HASH_VERSION = 'goodbrief-delivery-v1';
@@ -59,11 +68,15 @@ function escapeThemeText(value: string): string {
 
 export function validateNewsletterTheme(theme: NewsletterTheme): void {
   const { header, palette } = theme;
-  if (!theme.id || !theme.name || !theme.garland || !theme.closing || !header?.alt) {
+  if (!theme.id || !theme.name || (!theme.scene && (!theme.garland || !theme.closing)) || !header?.alt) {
     throw new Error(`Theme ${theme.id || '(no id)'} is missing its name, garland, closing or header alt text`);
   }
   if (!THEME_HEADER_URL.test(header.url)) {
     throw new Error(`Theme ${theme.id} header must be hosted under https://goodbrief.ro/email/themes/`);
+  }
+  // The GIF is the scene's fallback in Gmail and Outlook, so it must be that scene's own render.
+  if (theme.scene !== undefined && (!isHolidayScene(theme.scene) || header.url !== holidayImageUrl(theme.scene, 'header.gif'))) {
+    throw new Error(`Theme ${theme.id} scene must be one of ${HOLIDAY_SCENE_IDS.join(', ')}, with that scene's header GIF`);
   }
   if (!Number.isInteger(header.width) || !Number.isInteger(header.height) || header.width < 1 || header.height < 1) {
     throw new Error(`Theme ${theme.id} header needs whole-pixel width and height`);
@@ -89,6 +102,9 @@ export function renderNewsletterHtml(
   const pageBackground = theme?.palette.page ?? '#f5f1eb';
   const footerText = theme?.palette.bandText ?? grayText;
   const footerLink = theme?.palette.bandText ?? brandGreen;
+  // A holiday scene plays in CSS where it can; its header GIF, lazy so iOS Mail never
+  // fetches it while hidden, stands in for Gmail and Outlook.
+  const scene = theme?.scene as HolidaySceneId | undefined;
 
   const sectionConfig: Record<
     ArticleCategory,
@@ -147,9 +163,9 @@ export function renderNewsletterHtml(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Good Brief ${weekId}</title>
+  <title>Good Brief ${weekId}</title>${scene ? renderHolidayStyle(scene) : ''}
 </head>
-<body style="margin: 0; padding: 0; background-color: ${pageBackground}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<body style="margin: 0; padding: 0; background-color: ${pageBackground}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">${scene ? renderHolidayStageOpen(scene) : ''}
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: ${pageBackground};">
     <tr>
       <td align="center" style="padding: 32px 16px;">
@@ -157,12 +173,12 @@ export function renderNewsletterHtml(
           <!-- Header -->
           <tr>${theme ? `
             <td align="center" style="padding: 0; background-color: ${theme.header.placeholderColor}; border-radius: 8px 8px 0 0;">
-              <img src="${theme.header.url}" alt="${escapeThemeText(theme.header.alt)}" width="${theme.header.width}" height="${theme.header.height}" style="display: block; width: 100%; max-width: ${theme.header.width}px; height: auto; border: 0; border-radius: 8px 8px 0 0; background-color: ${theme.header.placeholderColor};">
+              <img ${scene ? 'class="gb-gif" ' : ''}src="${theme.header.url}" alt="${escapeThemeText(theme.header.alt)}" width="${theme.header.width}" height="${theme.header.height}" ${scene ? 'loading="lazy" ' : ''}style="display: block; width: 100%; max-width: ${theme.header.width}px; height: auto; border: 0; border-radius: 8px 8px 0 0; background-color: ${theme.header.placeholderColor};">${scene ? renderHolidayHero(scene, escapeThemeText(theme.header.alt)) : ''}
             </td>
           </tr>
           <tr>
-            <td align="center" style="padding: 18px 24px 8px 24px;">
-              <p style="margin: 0 0 12px 0; font-size: 16px; color: ${brandGreen}; letter-spacing: 4px;">${escapeThemeText(theme.garland)}</p>
+            <td align="center" style="padding: 18px 24px 8px 24px;">${theme.garland ? `
+              <p style="margin: 0 0 12px 0; font-size: 16px; color: ${brandGreen}; letter-spacing: 4px;">${escapeThemeText(theme.garland)}</p>` : ''}
               <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>
             </td>` : `
             <td align="center" style="padding: 32px 24px 16px 24px;">
@@ -210,7 +226,7 @@ export function renderNewsletterHtml(
 
           <!-- Footer -->
           <tr>
-            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">${theme ? `
+            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">${theme?.closing ? `
               <p style="margin: 0 0 16px 0; font-size: 16px; color: ${footerText}; line-height: 1.5;">${escapeThemeText(theme.closing)}</p>` : ''}
               <p style="margin: 0 0 8px 0; font-size: 14px; color: ${footerText};">
                 Good Brief · <a href="https://goodbrief.ro" style="color: ${footerLink};">goodbrief.ro</a>
@@ -223,7 +239,7 @@ export function renderNewsletterHtml(
         </table>
       </td>
     </tr>
-  </table>
+  </table>${scene ? '\n  </div>' : ''}
 </body>
 </html>
   `.trim();

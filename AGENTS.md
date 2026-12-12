@@ -23,6 +23,7 @@ npm run test        # Run Node.js test suite (tests/*.test.ts)
 npm run email:dev                           # React Email dev server (localhost:3001)
 npm run email:preview -- --week 2026-W02    # Preview newsletter HTML in browser
 npm run email:test -- --week 2026-W02       # Send test newsletter to TEST_EMAIL
+npm run email:theme-test -- --week 2026-W49 --theme all  # One [TEST] email per holiday look (add --output <dir> to preview locally)
 # Subscriber delivery is scheduled only by the Send Newsletter GitHub workflow
 npx tsx scripts/send-welcome-test.ts        # Send test welcome email to TEST_EMAIL
 
@@ -43,7 +44,7 @@ npm run alert-missing-draft -- <week> <reason>  # Alert when Monday send has no 
 npm run alert-workflow-failure -- --workflow "<name>" --run-url "<url>"  # Alert on GH workflow failure
 npm run cleanup-raw-data # Remove old data/raw/*.json files
 npm run validate-draft-freshness -- --week 2026-W02  # Validate archive freshness gate
-npm run apply-theme -- --week 2026-W51 --themes <run>/themes/themes.json --id <id> --header <run>/themes/<id>.gif  # Store the editor's chosen theme on the draft before approval (--clear for the standard look)
+npm run apply-theme -- --week 2026-W51 --themes <run>/themes/themes.json --id <id> --header <run>/themes/<id>.gif  # Store the editor's chosen theme on the draft before approval (--holiday first-snow|mos-craciun|new-year for a holiday look, --clear for the standard look)
 npm run backfill-legacy-validation -- --through-week 2026-W09  # Backfill validation metadata for legacy drafts/issues
 ```
 

@@ -6,6 +6,11 @@ import {
   TARGET_SELECTED_ARTICLE_COUNT,
 } from '../scripts/lib/newsletter-policy.js';
 import type { NewsletterDraft, ProcessedArticle } from '../scripts/types.js';
+import { getHolidayTheme, HOLIDAY_SCENE_IDS } from '../scripts/lib/holiday-themes.js';
+import { existsSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const PUBLIC_DIR = new URL('../public/', import.meta.url).pathname;
 
 function makeArticle(index: number): ProcessedArticle {
   return {
@@ -104,4 +109,40 @@ test('a theme must use an image hosted on goodbrief.ro and valid colours', () =>
   const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
   assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...theme, header: { ...theme.header, url: 'https://example.com/x.gif' } } }), /goodbrief\.ro\/email\/themes/);
   assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...theme, palette: { ...theme.palette, accent: 'red' } } }), /invalid colour/);
+});
+
+test('a holiday look animates its header where CSS runs and falls back to its GIF elsewhere', () => {
+  const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
+  const christmas = buildNewsletterEmail({ ...draft, theme: getHolidayTheme('mos-craciun') });
+  assert.doesNotMatch(christmas.html, /logo\.png/);
+  // The edition's sign-off is the only wish: the footer band opens straight on the site link.
+  assert.match(christmas.html, /background-color: #22306e; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 8px 0; font-size: 14px;/);
+
+  // Gmail and Outlook drop the @supports block: the GIF must show and the scene and particles must stay hidden.
+  assert.match(christmas.html, /<img class="gb-gif" src="https:\/\/goodbrief\.ro\/email\/themes\/holiday\/mos-craciun\/header\.gif"/);
+  assert.match(christmas.html, /<div class="gb-hero" style="display: none;">/);
+  const particles = [...christmas.html.matchAll(/<i class="gb-f[^"]*"[^>]*>/g)].map(match => match[0]);
+  assert.ok(particles.length > 10);
+  for (const particle of particles) assert.match(particle, /style="display: none;"/);
+
+  for (const id of HOLIDAY_SCENE_IDS) {
+    const { html } = buildNewsletterEmail({ ...draft, theme: getHolidayTheme(id) });
+    const style = html.match(/<style>([\s\S]*?)<\/style>/)?.[1] ?? '';
+    const supports = style.indexOf('@supports');
+    assert.ok(supports > -1 && supports < style.indexOf('display:block!important') && supports < style.indexOf('.gb-gif{display:none'));
+    // Animating layout properties would re-lay out the whole email on every frame.
+    const keyframes = [...style.matchAll(/@keyframes[^{]*\{((?:[^{}]*\{[^}]*\})*)\}/g)].map(match => match[1]).join('');
+    assert.ok(keyframes.includes('transform'), id);
+    assert.doesNotMatch(keyframes, /\b(top|left|right|bottom|margin[a-z-]*|width|height)\s*:/, id);
+
+    // Subscribers load the images from the site, so every one the email references must ship in public/.
+    const images = [...new Set([...html.matchAll(/https:\/\/goodbrief\.ro\/(email\/[^"' )]+)/g)].map(match => match[1]))];
+    assert.ok(images.length >= 4, id);
+    for (const image of images) assert.ok(existsSync(join(PUBLIC_DIR, image)), `${id} references missing ${image}`);
+    // Gmail shows only the GIF, so it keeps the same budget as a weekly theme's header.
+    assert.ok(statSync(join(PUBLIC_DIR, 'email/themes/holiday', id, 'header.gif')).size <= 300_000, id);
+  }
+
+  // A scene paired with another scene's GIF would show Gmail readers a different look.
+  assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...getHolidayTheme('new-year'), scene: 'first-snow' } }), /scene/);
 });
