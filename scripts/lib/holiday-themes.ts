@@ -44,7 +44,7 @@ const HOLIDAY_THEMES: Record<HolidaySceneId, NewsletterTheme> = {
     { page: '#dfe9f3', accent: '#2f5f8f', band: '#dfe9f3', bandText: '#26405a' }),
   'mos-craciun': holidayTheme('mos-craciun', 'Moș Crăciun', 'Good Brief: Moș Crăciun iese pe hornul lui GB, într-un sat din Maramureș',
     { page: '#22306e', accent: '#a8231b', band: '#22306e', bandText: '#eef1fb' }),
-  'new-year': holidayTheme('new-year', 'Revelion', 'Good Brief: artificii care scriu 2027 deasupra Bucureștiului înzăpezit',
+  'new-year': holidayTheme('new-year', 'Revelion', 'Good Brief: deasupra Bucureștiului înzăpezit, artificiile desenează steaua cu opt colțuri de pe ie',
     { page: '#120f45', accent: '#4a3aa8', band: '#120f45', bandText: '#f4ecd8' }),
 };
 
