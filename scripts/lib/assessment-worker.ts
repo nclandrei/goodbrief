@@ -142,7 +142,7 @@ export function assessmentWorkerContext(root: string, threadId: string): string 
     (worker.goal === 'editor-review'
       ? 'Write editorial-review.json with selectionReasoning, alternativesAndCuts, sourceLimitations and at least 12 distinct spotChecks {index, notes}, including candidates and rejects across the pool. ' +
         'Run weekly-review.ts stage before assess-news.ts finish, so freshness failures can still change the proposal. Inspect the staged proof and newsletter in the browser. ' +
-        'Then finish the assessment and run weekly-review.ts deliver. Completion requires the matching unapproved draft and one accepted editor-only proof, not merely a finished assessment. ' +
+        'Then finish the assessment, follow the designing-weekly-themes skill so the proof carries the theme buttons (skip it if themes fail or under 25 minutes remain), and run weekly-review.ts deliver. Completion requires the matching unapproved draft and one accepted editor-only proof, not merely a finished assessment. ' +
         'Do not send a separate test email automatically. Never approve, push, email subscribers, or change or clear the recurring weekly schedule. '
       : 'Run assess-news.ts finish. No email, approval, push, production writes, or production schedule changes. ' +
         'Manage only this run’s bounded recovery schedule and clear it at any terminal outcome. ') +

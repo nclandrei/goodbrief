@@ -5,7 +5,7 @@ description: "Proposes three distinct visual themes for a Good Brief newsletter 
 
 # Designing weekly themes
 
-Each Monday edition can wear its own look. After the stories are final, propose three themes and let the editor choose one or none; the standard look stays the default. A theme changes only the header art, colours, ornament row and footer closing line. It never changes the stories, their copy, the subject line or the draft's wrapper copy.
+Each Monday edition can wear its own look. After the stories are final and before the proof is sent, propose three themes; the editor proof carries buttons that switch between them, and the editor chooses one or none; the standard look stays the default. A theme changes only the header art, colours, ornament row and footer closing line. It never changes the stories, their copy, the subject line or the draft's wrapper copy.
 
 ## A theme has five parts
 
@@ -45,7 +45,7 @@ The first frame must work alone, because Outlook desktop shows only that frame. 
 
 ## Output
 
-Write `themes.json` in the run directory, shaped like this example (values are illustrative):
+Write `themes/themes.json` in the run directory, shaped like this example (values are illustrative):
 
 ```json
 {
@@ -75,22 +75,24 @@ Write `themes.json` in the run directory, shaped like this example (values are i
 }
 ```
 
-Then run `node .agents/skills/designing-weekly-themes/scripts/check-themes.mjs <run-directory>/themes.json` and fix every error it prints. It checks the shape, three distinct hook types, a news theme, evidence URLs, distinct styles and colour contrast: `accent` on white and `bandText` on `band` need at least 4.5:1.
+Then run `node .agents/skills/designing-weekly-themes/scripts/check-themes.mjs <run-directory>/themes/themes.json` and fix every error it prints. It checks the shape, three distinct hook types, a news theme, evidence URLs, distinct styles and colour contrast: `accent` on white and `bandText` on `band` need at least 4.5:1.
 
 ## Keep the header fast
 
 The header is the first thing a reader sees on a phone, so it must draw fast. Each header GIF stays within 300 KB with a first frame within 100 KB, which draws a full first frame in about half a second on a slow mobile connection. Themes add no CSS animation: Gmail drops it anyway, and falling snow or confetti in CSS makes the phone redo the page layout on every frame.
 
-Make each theme's header with painter as an animated GIF from `scene`, `motion` and `logoRole`, 12 frames. Painter's animation mode takes no reference image, so describe the logo in the prompt as above. It returns a 512×512 square whatever ratio you ask for and redraws every frame, so even still parts flicker and the raw file is 1–2 MB. Build the header with `node .agents/skills/designing-weekly-themes/scripts/build-header.mjs <painter.gif> <run-directory>/<id>.gif --top <px>`. It crops a 512×341 band starting `<top>` pixels down, freezes pixels that only flicker, and steps down to 8 or 6 frames and fewer colours until the budget holds. It also writes `<id>.gif.json` with the sizes and a placeholder colour. Choose `<top>` so the logo and the action stay in the band, and look at frame one and a middle frame (`magick <id>.gif -coalesce frame.png`) for clipped subjects or smears. If the script reports the header over budget, ask painter again for a stiller scene with a smaller moving subject. It needs gifsicle (`sudo apt-get install -y gifsicle` if it is missing).
+Make each theme's header with painter as an animated GIF from `scene`, `motion` and `logoRole`, 12 frames. Painter's animation mode takes no reference image, so describe the logo in the prompt as above. It returns a 512×512 square whatever ratio you ask for and redraws every frame, so even still parts flicker and the raw file is 1–2 MB. Build the header with `node .agents/skills/designing-weekly-themes/scripts/build-header.mjs <painter.gif> <run-directory>/themes/<id>.gif --top <px>`. It crops a 512×341 band starting `<top>` pixels down, freezes pixels that only flicker, and steps down to 8 or 6 frames and fewer colours until the budget holds. It also writes `<id>.gif.json` with the sizes and a placeholder colour. Choose `<top>` so the logo and the action stay in the band, and look at frame one and a middle frame (`magick <id>.gif -coalesce frame.png`) for clipped subjects or smears. If the script reports the header over budget, ask painter again for a stiller scene with a smaller moving subject. It needs gifsicle (`sudo apt-get install -y gifsicle` if it is missing).
 
 ## Show the editor
 
-Render the edition in each theme with `npx tsx .agents/skills/designing-weekly-themes/scripts/preview-themes.ts <run-directory>/themes.json <draft.json> <run-directory>/themes --art <id>=<run-directory>/<id>.gif` (one `--art` per theme). It writes one preview per theme and `chooser.html`: one email holding all three themes with three buttons at the top that switch the header, colours and closing line. The buttons work in Apple Mail on iOS and macOS; Gmail and Outlook show the three headers stacked with their names. Open `chooser.html` in Chromium at 640px wide, click each button and screenshot each state, and check that exactly one header and one closing line show each time. Publish the three theme screenshots side by side in one visual artifact titled `Teme <weekId>`.
+Theme work happens after `assess-news finish` and before `weekly-review deliver`, because the proof email carries the themes. Themes never block the proof: if they fail, or fewer than 25 minutes remain before the worker deadline in `.amp/assessment-worker.json`, deliver the proof without them and report why.
 
-Then run the same command once more with `--send` to email the chooser to the editor, subject `[TEME] Good Brief <weekId> – alege tema`. It is the run's only email besides the proof, it is not a newsletter `[TEST]`, and its receipt in the output directory stops a second send; on an uncertain receipt, inspect Resend instead of sending again. In your report, link the artifact, name the three themes with their hooks in one line each, say which you would pick and why, and ask the editor to choose.
+Render the staged edition in each theme with `npx tsx .agents/skills/designing-weekly-themes/scripts/preview-themes.ts <run-directory>`, screenshot each `themes/preview/<id>.html` at 640px wide in Chromium, and publish the three side by side in one visual artifact titled `Teme <weekId>`. Then preview the proof with `npx tsx scripts/send-independent-proof.ts --week <weekId> --run <run-directory> --dry-run --output /tmp/proof.html`: it must print that the proof includes buttons for the three themes. Open it, click each button, and check that exactly one header and one closing line show each time.
+
+`weekly-review deliver` then sends the single proof with the theme buttons and the headers attached. There is no separate theme email. The buttons work in Apple Mail on iOS and macOS; Gmail and Outlook show the three headers stacked with their names. In your report, link the artifact, name the three themes with their hooks in one line each, say which you would pick and why, and ask the editor to choose.
 
 ## Apply the editor's choice
 
-The editor answers in the review thread with the stories and a theme, such as "articolele astea și tema 2". Theme numbers follow the order in `themes.json`, the same order as the chooser buttons. Apply the theme to the draft before approval with `npm run apply-theme -- --week <weekId> --themes <run-directory>/themes.json --id <id> --header <run-directory>/<id>.gif`; `--clear` restores the standard look. It copies the header to `public/email/themes/<weekId>/` and stores the theme in the draft, so approval locks the stories and the look together. Render the newsletter, check it, and approve only when the editor approves that exact edition. Commit and push the draft together with its header folder: the Sunday send refuses a themed draft whose header is not live on goodbrief.ro. Never apply a theme the editor did not choose.
+The editor answers in the review thread with the stories and a theme, such as "articolele astea și tema 2". Theme numbers follow the order in `themes.json`, the same order as the buttons in the proof. Apply the theme to the draft before approval with `npm run apply-theme -- --week <weekId> --themes <run-directory>/themes/themes.json --id <id> --header <run-directory>/themes/<id>.gif`; `--clear` restores the standard look. It copies the header to `public/email/themes/<weekId>/` and stores the theme in the draft, so approval locks the stories and the look together. Render the newsletter, check it, and approve only when the editor approves that exact edition. Commit and push the draft together with its header folder: the Sunday send refuses a themed draft whose header is not live on goodbrief.ro. Never apply a theme the editor did not choose.
 
-Keep painter's raw downloads outside the repository, for example in `/tmp`; the run directory holds only `themes.json`, the built headers and the previews.
+Keep painter's raw downloads outside the repository, for example in `/tmp`; `themes/` holds only `themes.json`, the built headers and their reports, and the previews.

@@ -282,10 +282,26 @@ test('weekly editor handoff requires manual review, sends once, and never approv
       'finish', directory, join(directory, 'proposal.json')], { env });
     assert.match(wakeAssessment(root, directory, threadId).instructions!, /phase=editor-handoff/);
     assert.equal(requests.length, 0);
+    // Proposed themes ride in the same proof email as switch buttons, never as a second email.
+    const gif = Buffer.from('R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==', 'base64');
+    mkdirSync(join(directory, 'themes'), { recursive: true });
+    const themeIds = ['unu', 'doi', 'trei'];
+    writeFileSync(join(directory, 'themes', 'themes.json'), JSON.stringify({ weekId, themes: themeIds.map((id, i) => ({
+      id, name: `Tema ${id}`, hook: `Legătura ${id}.`, garland: '✦ ✦', closing: `Pe luni, ${id}.`, headerArt: { alt: `Antet ${id}` },
+      palette: { page: '#eeeeee', accent: ['#9c2f12', '#3b2e8f', '#2f5d1e'][i], band: '#1d1a3a', bandText: '#f8d9a0' },
+    })) }));
+    for (const id of themeIds) {
+      writeFileSync(join(directory, 'themes', `${id}.gif`), gif);
+      writeFileSync(join(directory, 'themes', `${id}.gif.json`), JSON.stringify({ posterColor: '#334455', firstFrameBytes: gif.length }));
+    }
     await weekly('deliver', directory);
     assert.equal(requests.length, 1);
     assert.deepEqual(requests[0].to, ['editor@example.com']);
     assert.match(requests[0].subject, /^\[PROOF INDEPENDENT\]/);
+    const sent = requests[0] as unknown as { html: string; attachments: Array<{ content_id?: string; contentId?: string }> };
+    assert.equal(sent.attachments.length, 3);
+    for (const id of themeIds) assert.match(sent.html, new RegExp(`<label for="gb-t\\d"[^>]*>\\d · Tema ${id}</label>[\\s\\S]*src="cid:gb-theme-${id}"`));
+    assert.match(JSON.parse(readFileSync(join(directory, 'proof-email.json'), 'utf8')).themesHash, /^[0-9a-f]{64}$/);
     const draftPath = join(root, 'data', 'drafts', `${weekId}.json`);
     const draft = JSON.parse(readFileSync(draftPath, 'utf8'));
     assert.equal(draft.validation.status, 'failed');

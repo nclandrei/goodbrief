@@ -1,8 +1,9 @@
 #!/usr/bin/env npx tsx
 
 import 'dotenv/config';
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { basename, dirname, join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { Resend } from 'resend';
 import type { ArticleCategory, NewsletterDraft, ProcessedArticle, WeeklyBuffer, WrapperCopy } from './types.js';
 import { resolveProjectRoot } from './lib/project-root.js';
@@ -15,6 +16,7 @@ import { getNewsletterSectionOrder, MAX_SENDABLE_ARTICLE_COUNT, MIN_SENDABLE_ART
 import { hash, validateAssessedSelection, type AssessmentRun } from './lib/amp-assessment.js';
 import { readJson, saveAssessmentJson } from './lib/assessment-files.js';
 import type { EditorEmailReceipt } from './lib/editor-review.js';
+import { addThemeSwitcher, hashThemeOptions, loadThemeOptions, type ThemeOption } from './lib/theme-switcher.js';
 
 export interface IndependentArticle {
   id: string;
@@ -176,7 +178,23 @@ async function main(): Promise<void> {
   validateIndependentProof(proof, raw);
   const testEmail = args.includes('--test-email');
   const newsletter = testEmail ? buildNewsletterEmail(materializeIndependentDraft(proof, raw)) : null;
-  const html = newsletter?.html ?? renderIndependentProof(proof, raw);
+  // The receipt binds the proof content; proposed themes ride along with their own hash.
+  const proofHtml = newsletter?.html ?? renderIndependentProof(proof, raw);
+  let themes: ThemeOption[] | undefined;
+  if (directory && !testEmail) {
+    try {
+      themes = loadThemeOptions(directory);
+    } catch (error) {
+      // Themes never block the proof.
+      console.log(`Theme buttons skipped: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  const dryRun = args.includes('--dry-run');
+  const cid = (option: ThemeOption) => `gb-theme-${option.theme.id}`;
+  const html = themes
+    ? addThemeSwitcher(proofHtml, themes, proof.weekId, option => (dryRun ? pathToFileURL(option.file).href : `cid:${cid(option)}`))
+    : proofHtml;
+  if (themes) console.log(`Proof includes buttons for ${themes.length} themes: ${themes.map(option => option.theme.name).join(', ')}`);
   if (args.includes('--materialize-draft')) {
     const draftPath = join(ROOT_DIR, 'data', 'drafts', `${week}.json`);
     if (existsSync(draftPath)) throw new Error(`Refusing to overwrite existing draft at ${draftPath}`);
@@ -210,10 +228,14 @@ async function main(): Promise<void> {
       ? `[TEST] Good Brief ${week} – Vești bune din România`
       : `[PROOF INDEPENDENT] Good Brief ${week} – Vești bune din România`,
     html,
+    ...(themes ? {
+      attachments: themes.map(option => ({ filename: basename(option.file), content: readFileSync(option.file), contentType: 'image/gif', contentId: cid(option) })),
+    } : {}),
   };
   const receiptPath = directory ? join(directory, testEmail ? 'test-email.json' : 'proof-email.json') : undefined;
   const receipt: EditorEmailReceipt = {
-    version: 1, kind: testEmail ? 'test' : 'proof', proofHash: hash(proof), htmlHash: hash(html),
+    version: 1, kind: testEmail ? 'test' : 'proof', proofHash: hash(proof), htmlHash: hash(proofHtml),
+    ...(themes ? { themesHash: hashThemeOptions(themes) } : {}),
     recipientHash: hash(recipients), recipientCount: recipients.length, status: 'sending', attemptedAt: new Date().toISOString(),
   };
   if (receiptPath && existsSync(receiptPath)) {

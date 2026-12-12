@@ -21,6 +21,8 @@ export interface EditorEmailReceipt {
   kind: 'proof' | 'test';
   proofHash: string;
   htmlHash: string;
+  /** Present when the proof carried the proposed themes' switch buttons. */
+  themesHash?: string;
   recipientHash: string;
   recipientCount: number;
   status: 'sending' | 'accepted';
