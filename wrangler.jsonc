@@ -2,7 +2,5 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "goodbrief",
   "compatibility_date": "2025-12-31",
-  "pages_build_output_dir": "./dist",
-  // Anonymous share clicks and signup sources; read with `npm run sharing-report`.
-  "analytics_engine_datasets": [{ "binding": "SHARING", "dataset": "goodbrief_sharing" }]
+  "pages_build_output_dir": "./dist"
 }
