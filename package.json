@@ -28,7 +28,8 @@
     "notify-draft": "npx tsx scripts/notify-draft.ts",
     "alert-missing-draft": "npx tsx scripts/alert-missing-draft.ts",
     "alert-workflow-failure": "npx tsx scripts/alert-workflow-failure.ts",
-    "cleanup-raw-data": "npx tsx scripts/cleanup-raw-data.ts"
+    "cleanup-raw-data": "npx tsx scripts/cleanup-raw-data.ts",
+    "sharing-report": "npx tsx scripts/sharing-report.ts"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.0",

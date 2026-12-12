@@ -78,6 +78,22 @@ const turnstileSiteKey = '0x4AAAAAAGsXfFYMO8zaDdXa';
   turnstileScript.async = true;
   document.head.appendChild(turnstileScript);
 
+  // Where this visit came from, for anonymous signup counts: the UTM tags on the page
+  // (shared links and forwarded emails carry them) and the referring site's hostname.
+  function signupSource() {
+    const params = new URLSearchParams(location.search);
+    let referrer = '';
+    try {
+      referrer = document.referrer ? new URL(document.referrer).hostname : '';
+    } catch {}
+    return {
+      utmSource: params.get('utm_source') ?? '',
+      utmMedium: params.get('utm_medium') ?? '',
+      utmCampaign: params.get('utm_campaign') ?? '',
+      referrer,
+    };
+  }
+
   document.querySelectorAll('.subscribe-form').forEach((form) => {
     const emailInput = form.querySelector('.subscribe-email') as HTMLInputElement;
     const consentCheckbox = form.querySelector('.subscribe-consent') as HTMLInputElement;
@@ -143,7 +159,7 @@ const turnstileSiteKey = '0x4AAAAAAGsXfFYMO8zaDdXa';
           headers: {
             'Content-Type': 'application/json',
           },
-          body: JSON.stringify({ email, turnstileToken }),
+          body: JSON.stringify({ email, turnstileToken, source: signupSource() }),
         });
 
         const data = await response.json() as { success: boolean; message: string };

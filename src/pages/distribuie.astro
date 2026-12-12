@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { SITE_URL, shareTargets } from '../lib/sharing';
+
+// The email links here as /distribuie?editia=<week>; the page builds every share link for
+// that edition in the browser, so it stays a static page. Without a valid edition (or
+// without JavaScript) it shares the home page.
+const issues = Object.fromEntries(
+  (await getCollection('issues')).map((issue) => [`/issues/${issue.id}/`, { title: issue.data.title, summary: issue.data.summary }])
+);
+const fallback = shareTargets(() => SITE_URL);
+const buttons = [
+  { channel: 'whatsapp', label: 'WhatsApp' },
+  { channel: 'facebook', label: 'Facebook' },
+  { channel: 'telegram', label: 'Telegram' },
+  { channel: 'linkedin', label: 'LinkedIn' },
+  { channel: 'x', label: 'X' },
+  { channel: 'email', label: 'Email' },
+] as const;
+---
+
+<BaseLayout title="Distribuie Good Brief" description="Trimite Good Brief cuiva căruia i-ar plăcea vești bune din România.">
+  <section class="py-12 md:py-20">
+    <div class="max-w-md mx-auto px-4">
+      <h1 class="font-serif text-headline text-charcoal mb-3 text-center">Distribuie Good Brief</h1>
+      <p class="text-neutral-600 text-center mb-8">
+        Mulțumim că ne recomanzi! Trimite linkul cuiva căruia i-ar prinde bine vești bune, o dată pe săptămână.
+      </p>
+
+      <div id="edition" class="hidden mb-6 rounded-lg border border-neutral-200 bg-white p-4">
+        <p class="text-xs uppercase tracking-wide text-neutral-500 mb-1">Ediția pe care o trimiți</p>
+        <p id="edition-title" class="font-medium text-charcoal"></p>
+        <p id="edition-summary" class="text-sm text-neutral-600 mt-1"></p>
+      </div>
+
+      <label for="share-link" class="block text-sm font-medium text-charcoal mb-2">Linkul tău</label>
+      <div class="flex flex-col gap-2 mb-2">
+        <input
+          id="share-link"
+          type="text"
+          readonly
+          value={SITE_URL}
+          class="flex-1 min-w-0 px-3 py-3 rounded-lg border border-neutral-200 bg-white text-sm text-neutral-700"
+        />
+        <button
+          id="copy-link"
+          type="button"
+          class="px-5 py-3 bg-olive-500 text-white font-medium rounded-lg hover:bg-olive-600 transition-colors whitespace-nowrap"
+        >Copiază linkul</button>
+      </div>
+      <p id="copy-status" class="text-sm text-olive-700 h-5 mb-6" aria-live="polite"></p>
+
+      <p class="text-sm font-medium text-charcoal mb-3">Sau trimite-l direct</p>
+      <div class="grid grid-cols-2 gap-3">
+        {buttons.map(({ channel, label }) => (
+          <a
+            data-channel={channel}
+            href={fallback[channel]}
+            target={channel === 'email' ? undefined : '_blank'}
+            rel="noopener"
+            class="share-target px-4 py-3 rounded-lg border border-neutral-200 bg-white text-center font-medium text-charcoal hover:border-olive-500 hover:text-olive-600 transition-colors"
+          >{label}</a>
+        ))}
+        <button
+          id="native-share"
+          type="button"
+          class="hidden col-span-2 px-4 py-3 rounded-lg border border-neutral-200 bg-white font-medium text-charcoal hover:border-olive-500 hover:text-olive-600 transition-colors"
+        >Alte aplicații…</button>
+      </div>
+
+      <p class="text-xs text-neutral-500 text-center mt-10">
+        Numărăm doar câte linkuri sunt deschise, pe ediție și aplicație, fără să știm cine le-a trimis.
+        Vezi <a href="/privacy" class="underline">Politica de confidențialitate</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script define:vars={{ issues }}>
+  window.__goodbriefIssues = issues;
+</script>
+
+<script>
+  import { SHARE_SUBJECT, SHARE_TEXT, isWeekId, issuePath, shareTargets, trackedLink, type ShareChannel } from '../lib/sharing';
+
+  const week = new URLSearchParams(location.search).get('editia');
+  if (isWeekId(week)) {
+    const linkFor = (channel: ShareChannel) => trackedLink(week, channel);
+    const targets = shareTargets(linkFor);
+    const input = document.getElementById('share-link') as HTMLInputElement;
+    input.value = linkFor('link');
+    document.querySelectorAll<HTMLAnchorElement>('.share-target').forEach((anchor) => {
+      anchor.href = targets[anchor.dataset.channel as keyof typeof targets];
+    });
+
+    const issue = (window as any).__goodbriefIssues?.[issuePath(week)];
+    if (issue) {
+      document.getElementById('edition-title')!.textContent = issue.title;
+      document.getElementById('edition-summary')!.textContent = issue.summary;
+      document.getElementById('edition')!.classList.remove('hidden');
+    }
+
+    const nativeShare = document.getElementById('native-share') as HTMLButtonElement;
+    if (navigator.share) {
+      nativeShare.classList.remove('hidden');
+      nativeShare.addEventListener('click', () => {
+        navigator.share({ title: SHARE_SUBJECT, text: SHARE_TEXT, url: linkFor('app') }).catch(() => {});
+      });
+    }
+  }
+
+  document.getElementById('copy-link')!.addEventListener('click', async () => {
+    const input = document.getElementById('share-link') as HTMLInputElement;
+    const status = document.getElementById('copy-status')!;
+    try {
+      await navigator.clipboard.writeText(input.value);
+    } catch {
+      input.select();
+      document.execCommand('copy');
+    }
+    status.textContent = 'Link copiat! Lipește-l într-un mesaj.';
+  });
+</script>

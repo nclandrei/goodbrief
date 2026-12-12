@@ -17,9 +17,13 @@ import {
   renderHolidayStyle,
   type HolidaySceneId,
 } from './holiday-themes.js';
+import { compareWeekIds } from './newsletter-week.js';
+import { trackedLink } from '../../src/lib/sharing.js';
 
 export const NEWSLETTER_SUBJECT = 'Good Brief – Your weekly dose de vești bune';
 export const NEWSLETTER_DELIVERY_HASH_VERSION = 'goodbrief-delivery-v1';
+// Earlier editions keep the HTML their editor approved, so their delivery locks still match.
+export const SHARING_START_WEEK = '2026-W51';
 
 export interface GroupedArticles {
   'local-heroes': ProcessedArticle[];
@@ -91,7 +95,8 @@ export function renderNewsletterHtml(
   copy: WrapperCopy,
   weekId: string,
   firstSection?: ArticleCategory,
-  theme?: NewsletterTheme
+  theme?: NewsletterTheme,
+  sharing = compareWeekIds(weekId, SHARING_START_WEEK) >= 0
 ): string {
   if (theme) validateNewsletterTheme(theme);
   const brandGreen = theme?.palette.accent ?? '#3d5f46';
@@ -105,6 +110,12 @@ export function renderNewsletterHtml(
   // A holiday scene plays in CSS where it can; its header GIF, lazy so iOS Mail never
   // fetches it while hidden, stands in for Gmail and Outlook.
   const scene = theme?.scene as HolidaySceneId | undefined;
+  // A pale tint of the accent (12% over white) for the top Share pill, so it follows the theme.
+  // The pill and the story count share one fixed 32px line, so their texts share a baseline
+  // and the pill text sits centred whatever font the mail app uses.
+  const pillColor = '#' + [1, 3, 5]
+    .map((i) => Math.round(parseInt(brandGreen.slice(i, i + 2), 16) * 0.12 + 255 * 0.88).toString(16).padStart(2, '0'))
+    .join('');
 
   const sectionConfig: Record<
     ArticleCategory,
@@ -195,10 +206,24 @@ export function renderNewsletterHtml(
               </p>
               <p style="margin: 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
                 ${copy.intro}
-              </p>
+              </p>${sharing ? `
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top: 12px;">
+                <tr>
+                  <td valign="middle" style="padding-top: 3px; font-size: 14px; line-height: 29px; color: ${grayText};">${articleCount} știri, sub 5 minute.</td>
+                  <td valign="middle" align="right">
+                    <table role="presentation" cellpadding="0" cellspacing="0" align="right">
+                      <tr>
+                        <td height="32" bgcolor="${pillColor}" style="height: 32px; padding: 0 16px; border-radius: 16px; background-color: ${pillColor}; white-space: nowrap;">
+                          <a href="${trackedLink(weekId, 'top')}" style="display: block; padding-top: 3px; color: ${brandGreen}; font-size: 14px; line-height: 29px; font-weight: 600; text-decoration: none;">Distribuie</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>` : `
               <p style="margin: 12px 0 0 0; font-size: 14px; color: ${grayText};">
                 ${articleCount} știri, sub 5 minute.
-              </p>
+              </p>`}
             </td>
           </tr>
 
@@ -217,7 +242,24 @@ export function renderNewsletterHtml(
               <hr style="border: none; border-top: 1px solid ${lightGray}; margin: 0 0 24px 0;">
               <p style="margin: 0 0 16px 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
                 ${copy.signOff}
-              </p>
+              </p>${sharing ? `
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin: 8px 0 24px 0;">
+                <tr>
+                  <td align="center" style="padding: 24px 16px; background-color: ${pageBackground}; border-radius: 8px;">
+                    <p style="margin: 0 0 14px 0; font-size: 16px; font-weight: 600; color: ${darkText}; line-height: 1.5;">Știi pe cineva căruia i-ar plăcea Good Brief?</p>
+                    <table role="presentation" cellpadding="0" cellspacing="0" align="center">
+                      <tr>
+                        <td align="center" bgcolor="${brandGreen}" style="border-radius: 6px;">
+                          <a href="${trackedLink(weekId, 'end')}" style="display: inline-block; padding: 12px 28px; border-radius: 6px; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none;">Distribuie Good Brief</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${grayText}; line-height: 1.6;">
+                Ai primit acest email de la un prieten? <a href="${trackedLink(weekId, 'forward')}" style="color: ${brandGreen}; font-weight: 600;">Abonează-te gratuit</a>
+              </p>` : ''}
               <p style="margin: 0; font-size: 14px; color: ${grayText}; line-height: 1.6;">
                 Ai o poveste bună? Reply la acest email sau scrie-ne la <a href="mailto:hello@goodbrief.ro" style="color: ${brandGreen};">hello@goodbrief.ro</a>.
               </p>

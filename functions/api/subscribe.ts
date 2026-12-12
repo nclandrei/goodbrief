@@ -1,4 +1,7 @@
+import { signupBlobs, type SignupSource } from "../../src/lib/sharing";
+
 interface Env {
+  SHARING?: AnalyticsEngineDataset;
   RESEND_API_KEY: string;
   RESEND_AUDIENCE_ID: string;
   RESEND_FROM_EMAIL?: string;
@@ -131,7 +134,7 @@ export const onRequestOptions: PagesFunction = async () => {
 
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   try {
-    const body = await context.request.json() as { email?: string; turnstileToken?: string };
+    const body = await context.request.json() as { email?: string; turnstileToken?: string; source?: SignupSource };
     const email = body.email?.trim().toLowerCase();
 
     if (!(await isHuman(body.turnstileToken, context.request, context.env))) {
@@ -186,6 +189,9 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         500
       );
     }
+
+    const blobs = signupBlobs(body.source);
+    context.env.SHARING?.writeDataPoint({ indexes: [blobs[1]], blobs, doubles: [1] });
 
     try {
       await sendWelcomeEmail(email, context.env);
