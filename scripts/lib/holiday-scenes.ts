@@ -9,7 +9,7 @@
 // Scene units are 1000 x 500: x% = x / 10 and y% = y / 5.
 
 export interface HolidayScene {
-  /** Files in the theme's image folder: the backdrop first, the Gmail GIF last. */
+  /** Files the email loads from the theme's image folder: the backdrop first, the Gmail GIF last. */
   assets: string[];
   markup: string;
   css: string;
@@ -128,60 +128,175 @@ ${sequence(
   return { assets: ['backdrop.jpg', 'badge.png', 'cap.png', 'sled.png', 'header.gif'], markup, css, seconds: 5.6, driftStart: 2.35 };
 }
 
-// Moș Crăciun: the sleigh sweeps over the Maramureș village, Santa leaps out with
-// a somersault and drops down GB's chimney, and the village lights up from GB outwards.
-function mosCraciun(dir: string): HolidayScene {
+// Moș Crăciun: the sleigh sweeps over the Maramureș village; Santa crouches, springs
+// out of his seat, somersaults over to GB's snowy chimney, lands and drops in behind
+// it, and the village lights up from GB outwards.
+//
+// Santa is one element from start to finish, inside the sleigh's moving layers, so he
+// rides with it exactly. Once he leaps, his own keyframes subtract the sleigh's further
+// motion, sampled from the same curves the sleigh uses. Nothing swaps one copy of him
+// for another, and the chimney hides him as he drops, so no clipping box is needed.
+const SLEIGH = { x: 1030, y: 30, w: 230, h: (230 * 116) / 345 };
+const SANTA = { w: 38, h: 38 * 1.2391 };
+// Santa's box inside the sleigh box: his boots stay above the bottom of the side panel.
+const SEAT = { x: 139, y: 17 };
+// His box when his boots touch the snow on top of GB's chimney.
+const LAND = { x: 217, y: 198.5 };
+const SLEIGH_START = 0.3;
+const SLEIGH_SECONDS = 2.35;
+// The sleigh bottoms out at this point of its path, level and between bobs; Santa leaps then.
+const TURN = 0.53;
+const LEAP = SLEIGH_START + TURN * SLEIGH_SECONDS;
+const LEAP_SECONDS = 0.85;
+const APEX = 40;
+const RISE = 20;
+const DIP = { depth: 4, seconds: 0.2 };
+const SETTLE_SECONDS = 0.16;
+const DROP = { distance: 70, seconds: 0.3 };
+const FRAME = 1 / 30;
+
+const smoothstep = (x: number) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
+
+/** CSS ease-in-out, cubic-bezier(.42, 0, .58, 1): the eased progress at time progress x. */
+function easeInOut(x: number): number {
+  let t = x;
+  for (let i = 0; i < 8; i++) {
+    const at = 1.26 * t * (1 - t) ** 2 + 1.74 * t * t * (1 - t) + t ** 3;
+    const slope = 1.26 * (1 - t) ** 2 + 0.96 * t * (1 - t) + 1.26 * t * t;
+    t -= (at - x) / slope;
+  }
+  return t * t * (3 - 2 * t);
+}
+
+/** How far the sleigh has moved from its start at time t (scene units), as mc-px and mc-py move it. */
+function sleighOffset(t: number): { x: number; y: number } {
+  const u = Math.min(Math.max((t - SLEIGH_START) / SLEIGH_SECONDS, 0), 1);
+  if (u <= TURN) return { x: (-740 * u) / TURN, y: 65 * easeInOut(u / TURN) };
+  const v = (u - TURN) / (1 - TURN);
+  return { x: -740 - 620 * v, y: 65 - 105 * easeInOut(v) };
+}
+
+/** The sleigh's tilt: nose down as it dives in, level at the turn, nose up as it climbs away. */
+const tiltAt = (u: number) => 16 * (smoothstep((u - 0.28) / 0.6) - smoothstep((TURN - 0.28) / 0.6));
+
+/** Times from each bound to the next in steps of about one 30 fps frame, including every bound. */
+function frames(...bounds: number[]): number[] {
+  const times = [bounds[0]];
+  for (let i = 1; i < bounds.length; i++) {
+    const steps = Math.max(1, Math.round((bounds[i] - bounds[i - 1]) / FRAME));
+    for (let k = 1; k <= steps; k++) times.push(bounds[i - 1] + ((bounds[i] - bounds[i - 1]) * k) / steps);
+  }
+  return times;
+}
+
+/** Keyframes that sample a transform at the given times, as percentages of their span. */
+function sampled(times: number[], transform: (t: number) => string): string {
+  const [first, last] = [times[0], times[times.length - 1]];
+  const values = times.map(transform);
+  return times
+    // A sample equal to both neighbours adds nothing to linear interpolation.
+    .filter((_, i) => values[i] !== values[i - 1] || values[i] !== values[i + 1])
+    .map(t => `${pct(((t - first) / (last - first)) * 100)}{transform:${transform(t)}}`)
+    .join('');
+}
+
+const fixed = (value: number) => `${+value.toFixed(1)}`;
+
+function mosCraciun(_dir: string, inline: (file: string) => string): HolidayScene {
   const lights = [[404, 367], [441, 365], [489, 372], [640, 369], [658, 368], [932, 294], [955, 292]];
   const trail = [0, 1, 2, 3, 4, 5];
   const markup = `
 <i class="gb-l mc-star"></i>
 <div class="gb-w mc-lights">${lights.map((_, i) => `<i class="gb-l mc-l mc-l${i}"></i>`).join('')}</div>
+<i class="gb-l mc-pf mc-pf1"></i>
 ${trail.map(k => `<div class="gb-w mc-tx${k}"><div class="gb-w mc-ty${k}">${star(`mc-tw mc-tw${k}`, '#ffe3a3')}</div></div>`).join('')}
-<div class="gb-w mc-px"><div class="gb-w mc-py"><div class="gb-l mc-sl"><div class="mc-tilt"><img class="mc-img" src="${dir}sleigh.png" alt=""><img class="gb-l mc-sit" src="${dir}santa-sit.png" alt=""><img class="gb-l mc-img mc-front" src="${dir}sleigh-front.png" alt=""></div></div></div></div>
-<div class="gb-l mc-g"><img class="mc-img" src="${dir}badge.png" alt=""><div class="gb-l mc-gp"><img class="mc-img mc-glow" src="${dir}glow.png" alt=""></div></div>
-<div class="gb-l mc-clip"><img class="gb-l mc-sd" src="${dir}santa-jump.png" alt=""></div>
-<i class="gb-l mc-pf mc-pf1"></i><i class="gb-l mc-pf mc-pf2"></i>
-<div class="gb-w mc-jx"><div class="gb-w mc-jy"><img class="gb-l mc-sj" src="${dir}santa-jump.png" alt=""></div></div>`;
-  const leap = 1.55;
-  const drop = 2.26;
-  const land = 2.55;
+<div class="gb-w mc-px"><div class="gb-w mc-py"><div class="gb-l mc-sl"><div class="gb-w mc-tilt"><img class="mc-img" src="${inline('sleigh.png')}" alt=""></div><div class="gb-w mc-ts"><div class="gb-l mc-sj"><img class="mc-img mc-santa" src="${inline('santa.png')}" alt=""></div></div><div class="gb-w mc-tilt"><img class="mc-img" src="${inline('sleigh-front.png')}" alt=""></div></div></div></div>
+<div class="gb-l mc-g"><img class="mc-img" src="${inline('badge.png')}" alt=""><div class="gb-l mc-gp"><img class="mc-img mc-glow" src="${inline('glow.png')}" alt=""></div></div>
+<i class="gb-l mc-pf mc-pf2"></i>`;
+
+  // Santa springs out with the upward speed his leap starts with, from rest, after a crouch.
+  const start = { x: SLEIGH.x + sleighOffset(LEAP).x + SEAT.x, y: SLEIGH.y + sleighOffset(LEAP).y + SEAT.y - RISE };
+  const fall = LAND.y - start.y;
+  const up = -2 * APEX - 2 * Math.sqrt(APEX * APEX + APEX * fall);
+  const riseSeconds = (2 * RISE * LEAP_SECONDS) / -up;
+  const dipStart = LEAP - riseSeconds - DIP.seconds;
+  // Horizontally he leaves with the sleigh's speed and slows to a stop over the chimney.
+  const sleighSpeed = 620 / ((1 - TURN) * SLEIGH_SECONDS);
+  const ease = (sleighSpeed * LEAP_SECONDS) / (start.x - LAND.x);
+  const landed = LEAP + LEAP_SECONDS;
+  const dropStart = landed + SETTLE_SECONDS;
+  const gone = dropStart + DROP.seconds;
+
+  // Santa's offset from his seat (scene units): within the sleigh until the leap, then
+  // his path over the village minus wherever the sleigh has moved since.
+  const offset = (t: number) => {
+    if (t <= LEAP - riseSeconds) return { x: 0, y: DIP.depth * Math.sin((Math.PI * (t - dipStart)) / DIP.seconds) ** 2 };
+    if (t <= LEAP) return { x: 0, y: -RISE * ((t - LEAP + riseSeconds) / riseSeconds) ** 2 };
+    let at: { x: number; y: number };
+    if (t <= landed) {
+      // Clamped: a sample at touchdown can land a rounding error past it, and (1 - s) ** ease is NaN below zero.
+      const s = Math.min((t - LEAP) / LEAP_SECONDS, 1);
+      at = { x: start.x + (LAND.x - start.x) * (1 - (1 - s) ** ease), y: start.y + up * s + (fall - up) * s * s };
+    } else {
+      at = { x: LAND.x, y: LAND.y + DROP.distance * Math.min(Math.max((t - dropStart) / DROP.seconds, 0), 1) ** 2 };
+    }
+    const sleigh = sleighOffset(t);
+    return { x: at.x - (SLEIGH.x + sleigh.x + SEAT.x), y: at.y - (SLEIGH.y + sleigh.y + SEAT.y) };
+  };
+  // One unhurried forward somersault (at most about 13° per 60 Hz frame), upright again
+  // before touchdown, then a squash on the snow.
+  const pose = (t: number) => {
+    const turn = -360 * smoothstep(((t - LEAP) / LEAP_SECONDS - 0.04) / 0.84);
+    const w = Math.min(Math.max((t - landed) / SETTLE_SECONDS, 0), 1);
+    const squash = t < landed ? 0 : 0.2 * (1 - w) ** 2 * Math.cos(3 * Math.PI * w);
+    const [sx, sy] = [1 + 0.6 * squash, 1 - squash];
+    return `translateY(${fixed(((1 - sy) / 2) * 100)}%) rotate(${fixed(turn)}deg) scale(${+sx.toFixed(3)},${+sy.toFixed(3)})`;
+  };
+  const santaKeyframes = sampled(frames(dipStart, LEAP - riseSeconds, LEAP, landed, dropStart, gone), t => {
+    const { x, y } = offset(t);
+    return `translate(${fixed((x / SANTA.w) * 100)}%,${fixed((y / SANTA.h) * 100)}%)`;
+  });
+  const poseKeyframes = sampled(frames(LEAP, landed, dropStart, gone), pose);
+  const tiltKnots = [...Array.from({ length: 17 }, (_, i) => i / 16), TURN].sort((a, b) => a - b);
+  const sleighTilt = sampled(tiltKnots, u => `rotate(${+tiltAt(u).toFixed(2)}deg)`);
+  const santaTilt = sampled(tiltKnots.filter(u => u <= TURN), u => `rotate(${+tiltAt(u).toFixed(2)}deg)`);
+  const bob = (LEAP - SLEIGH_START) / 2;
   const css = `
+.gb-scene{background:#3b4c9b url(${inline('backdrop-lqip.jpg')}) 0 0/100% 100% no-repeat}
 .mc-star{${around(585, 340, 70)};${glow('255,214,120', 0.95)};animation:gb-amb-star 1.6s ease-in-out infinite}
 .mc-l{${glow('255,198,110')}}${lights.map(([x, y], i) => `.mc-l${i}{${around(x, y, 70)}}`).join('')}
 .mc-tw{${around(1257, 105, 16)};opacity:0}
-.mc-sl{${at(1030, 30, 230)};animation:gb-amb-bob .55s ease-in-out infinite alternate}
-.mc-tilt{position:relative}
+.mc-sl{${at(SLEIGH.x, SLEIGH.y, SLEIGH.w, SLEIGH.h)}}
 .mc-img{display:block;width:100%;height:auto}
-.mc-front{left:0;top:0}
-.mc-sit{left:60.77%;top:33.36%;width:15.84%}
+.mc-sj{left:${pct((SEAT.x / SLEIGH.w) * 100)};top:${pct((SEAT.y / SLEIGH.h) * 100)};width:${pct((SANTA.w / SLEIGH.w) * 100)};height:${pct((SANTA.h / SLEIGH.h) * 100)}}
 .mc-g{left:10.06%;top:48.04%;width:18.29%;transform-origin:50% 92.8%}
 .mc-gp{left:0;top:0;width:100%;animation:gb-amb-pulse 2.8s ease-in-out infinite}
-.mc-clip{${at(176.6, 149, 120, 110)};overflow:hidden}
-.mc-sd{left:24.17%;top:30.18%;width:51.67%;opacity:0}
-.mc-sj{${at(417, 99.8, 62)};opacity:0}
 .mc-pf{${glow('236,239,246', 0.95)};opacity:0}
-.mc-pf1{${around(237, 240, 90)}}.mc-pf2{${around(220, 252, 60)}}
+/* The landing spray sits behind Santa, so it never veils him; the chimney's snow hides its lower half. */
+.mc-pf1{${around(LAND.x + 19, LAND.y + SANTA.h, 64, 40)}}.mc-pf2{${around(237, 240, 90)}}
 @keyframes gb-amb-star{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.12)}}
-@keyframes gb-amb-bob{from{transform:translateY(-4%)}to{transform:translateY(4%)}}
 @keyframes gb-amb-pulse{0%,100%{opacity:1}50%{opacity:.72}}
 ${sequence(
   {
     ...SHARED_FRAMES,
-    'mc-px': '0%{transform:translateX(0)}53%{transform:translateX(-74%)}100%{transform:translateX(-136%)}',
-    'mc-py': '0%{transform:translateY(0)}53%{transform:translateY(13%)}100%{transform:translateY(-8%)}',
-    'mc-tilt': '0%{transform:rotate(-4deg)}45%{transform:rotate(-7deg)}62%{transform:rotate(4deg)}100%{transform:rotate(10deg)}',
-    'mc-sit': '0%,52.8%{opacity:1}53%,100%{opacity:0}',
-    'mc-jx': 'from{transform:translateX(0)}to{transform:translateX(-21.14%)}',
-    'mc-jy': '0%{transform:translateY(0);animation-timing-function:cubic-bezier(.25,.7,.45,1)}38%{transform:translateY(-11.64%);animation-timing-function:cubic-bezier(.55,0,.85,.45)}100%{transform:translateY(16.48%)}',
-    'mc-sj': '0%{opacity:0;transform:rotate(0)}3%{opacity:1}97%{opacity:1}100%{opacity:0;transform:rotate(-360deg)}',
-    'mc-sd': '0%{opacity:0;transform:translateY(0)}2%{opacity:1;transform:translateY(0);animation-timing-function:cubic-bezier(.55,0,1,.5)}100%{opacity:1;transform:translateY(120%)}',
+    'mc-px': `0%{transform:translateX(0)}${TURN * 100}%{transform:translateX(-74%)}100%{transform:translateX(-136%)}`,
+    'mc-py': `0%{transform:translateY(0)}${TURN * 100}%{transform:translateY(13%)}100%{transform:translateY(-8%)}`,
+    // Two gentle bobs that come to rest at the leap.
+    'mc-bob': '0%{transform:translateY(0)}50%{transform:translateY(-4%)}100%{transform:translateY(0)}',
+    'mc-tilt': sleighTilt,
+    // Santa tilts with the sleigh until the leap, where the sleigh is level, and then stays level.
+    'mc-ts': santaTilt,
+    'mc-sj': santaKeyframes,
+    'mc-santa': poseKeyframes,
     'mc-puff': '0%{opacity:0;transform:scale(.2)}18%{opacity:.95}100%{opacity:0;transform:translateY(-40%) scale(1.6)}',
+    out: 'from{opacity:1}to{opacity:0}',
   },
   [
-    ['.mc-px', 'mc-px 2.35s .3s linear'],
-    ['.mc-py', 'mc-py 2.35s .3s ease-in-out'],
-    ['.mc-tilt', 'mc-tilt 2.35s .3s ease-in-out'],
-    ['.mc-sit', 'mc-sit 2.35s .3s linear'],
+    ['.mc-px', `mc-px ${SLEIGH_SECONDS}s ${SLEIGH_START}s linear`],
+    ['.mc-py', `mc-py ${SLEIGH_SECONDS}s ${SLEIGH_START}s ease-in-out`],
+    ['.mc-sl', `mc-bob ${+bob.toFixed(5)}s ${SLEIGH_START}s ease-in-out 2`],
+    ['.mc-tilt', `mc-tilt ${SLEIGH_SECONDS}s ${SLEIGH_START}s linear`],
+    ['.mc-ts', `mc-ts ${+(TURN * SLEIGH_SECONDS).toFixed(5)}s ${SLEIGH_START}s linear`],
     ...trail.flatMap((k): Step[] => {
       const delay = +(0.3 + 0.07 * (k + 1)).toFixed(2);
       return [
@@ -190,25 +305,18 @@ ${sequence(
         [`.mc-tw${k}`, `trail 2.35s ${delay}s linear`],
       ];
     }),
-    ['.mc-jx', `mc-jx .72s ${leap}s linear`],
-    ['.mc-jy', `mc-jy .72s ${leap}s linear`],
-    ['.mc-sj', `mc-sj .72s ${leap}s ease-in-out`],
-    ['.mc-sd', `mc-sd .34s ${drop}s linear`],
-    ['.mc-pf1', `mc-puff .9s ${land - 0.05}s ease-out`],
-    ['.mc-pf2', `mc-puff .8s ${land + 0.03}s ease-out`],
-    ['.mc-g', `squash .65s ${land}s ease-out`],
-    ['.mc-glow', `on .9s ${land + 0.07}s ease-out`],
-    ...lights.map((_, i): Step => [`.mc-l${i}`, `on .6s ${+(land + 0.2 + i * 0.11).toFixed(2)}s ease-out`]),
-    ['.gb-pill', 'pill 4.6s 0s ease-out'],
+    // Santa hides once he is inside the chimney, before GB squashes and could reveal him.
+    ['.mc-sj', `mc-sj ${+(gone - dipStart).toFixed(4)}s ${+dipStart.toFixed(4)}s linear`, `out .01s ${+gone.toFixed(4)}s linear`],
+    ['.mc-santa', `mc-santa ${+(gone - LEAP).toFixed(4)}s ${+LEAP.toFixed(4)}s linear`],
+    ['.mc-pf1', `mc-puff .7s ${+landed.toFixed(3)}s ease-out`],
+    ['.mc-pf2', `mc-puff .9s ${+(gone - 0.04).toFixed(3)}s ease-out`],
+    ['.mc-g', `squash .65s ${+gone.toFixed(3)}s ease-out`],
+    ['.mc-glow', `on .9s ${+(gone + 0.07).toFixed(3)}s ease-out`],
+    ...lights.map((_, i): Step => [`.mc-l${i}`, `on .6s ${+(gone + 0.2 + i * 0.11).toFixed(3)}s ease-out`]),
+    ['.gb-pill', 'pill 4.9s 0s ease-out'],
   ]
 )}`;
-  return {
-    assets: ['backdrop.jpg', 'badge.png', 'glow.png', 'sleigh.png', 'sleigh-front.png', 'santa-sit.png', 'santa-jump.png', 'header.gif'],
-    markup,
-    css,
-    seconds: 4.6,
-    driftStart: 0,
-  };
+  return { assets: ['backdrop.jpg', 'header.gif'], markup, css, seconds: 4.9, driftStart: 0 };
 }
 
 // Dot positions for the fireworks (scene units, centred on each burst).

@@ -124,6 +124,15 @@ test('a holiday look animates its header where CSS runs and falls back to its GI
   const particles = [...christmas.html.matchAll(/<i class="gb-f[^"]*"[^>]*>/g)].map(match => match[0]);
   assert.ok(particles.length > 10);
   for (const particle of particles) assert.match(particle, /style="display: none;"/);
+  // Santa, the sleigh and GB travel inside the email, so the scene never starts with pieces still downloading;
+  // only the backdrop and the Gmail GIF come from the site.
+  assert.ok((christmas.html.match(/src="data:image\/png;base64,/g) ?? []).length >= 5);
+  assert.deepEqual([...new Set(christmas.html.match(/https:\/\/goodbrief\.ro\/email\/[^"' )]+/g))].sort(), [
+    'https://goodbrief.ro/email/themes/holiday/mos-craciun/backdrop.jpg',
+    'https://goodbrief.ro/email/themes/holiday/mos-craciun/header.gif',
+  ]);
+  // Gmail clips emails over 102 KB, hiding the unsubscribe link; editions run up to about 16 KB without a look.
+  assert.ok(christmas.html.length - buildNewsletterEmail(draft).html.length < 72_000);
 
   for (const id of HOLIDAY_SCENE_IDS) {
     const { html } = buildNewsletterEmail({ ...draft, theme: getHolidayTheme(id) });
@@ -137,7 +146,7 @@ test('a holiday look animates its header where CSS runs and falls back to its GI
 
     // Subscribers load the images from the site, so every one the email references must ship in public/.
     const images = [...new Set([...html.matchAll(/https:\/\/goodbrief\.ro\/(email\/[^"' )]+)/g)].map(match => match[1]))];
-    assert.ok(images.length >= 4, id);
+    assert.ok(images.length >= 2, id);
     for (const image of images) assert.ok(existsSync(join(PUBLIC_DIR, image)), `${id} references missing ${image}`);
     // Gmail shows only the GIF, so it keeps the same budget as a weekly theme's header.
     assert.ok(statSync(join(PUBLIC_DIR, 'email/themes/holiday', id, 'header.gif')).size <= 300_000, id);

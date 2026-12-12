@@ -11,6 +11,7 @@
 // opacity only, which the compositor handles without re-laying out the email on
 // every frame.
 
+import { readFileSync } from 'node:fs';
 import type { NewsletterTheme } from '../types.js';
 import { HOLIDAY_SCENES, type HolidayScene } from './holiday-scenes.js';
 
@@ -73,8 +74,16 @@ const DRIFT: Record<HolidaySceneId, Drift> = {
   'new-year': { glyphs: ['▬', '●', '✦'], colors: ['#e2b54a', '#e86a92', '#4cc3d9', '#9b7bea'], count: 18, minSize: 7, maxSize: 13, spin: 720 },
 };
 
+// Sprites a scene embeds as data URIs arrive with the email itself, so the scene never
+// starts with pieces missing while images download. Only clients that run the scene's
+// CSS show them, and those (Apple Mail, iOS Mail, Samsung Email) display data URIs.
+const IMAGE_DIR = new URL('../../public/email/themes/holiday/', import.meta.url);
+const DATA_TYPES: Record<string, string> = { png: 'image/png', jpg: 'image/jpeg' };
+
 function getHolidayScene(scene: HolidaySceneId): HolidayScene {
-  return HOLIDAY_SCENES[scene](`${IMAGE_BASE_URL}/${scene}/`);
+  const inline = (file: string) =>
+    `data:${DATA_TYPES[file.split('.').pop()!]};base64,${readFileSync(new URL(`${scene}/${file}`, IMAGE_DIR)).toString('base64')}`;
+  return HOLIDAY_SCENES[scene](`${IMAGE_BASE_URL}/${scene}/`, inline);
 }
 
 /** Every image a holiday look's email loads, as public URLs and paths under public/. */
