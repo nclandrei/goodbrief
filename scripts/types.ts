@@ -128,8 +128,6 @@ export interface NewsletterTheme {
   palette: { page: string; accent: string; band: string; bandText: string };
   /** Ornament row under the header; holiday scenes have none. */
   garland?: string;
-  /** Footer line; holiday scenes have none, so the edition's sign-off is the only wish. */
-  closing?: string;
   /**
    * A holiday look from scripts/lib/holiday-themes.ts. Its header GIF becomes the
    * fallback for a CSS-animated scene, and snow drifts over the whole email.

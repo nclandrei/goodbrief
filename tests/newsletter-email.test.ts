@@ -89,7 +89,6 @@ const theme = {
   header: { url: 'https://goodbrief.ro/email/themes/2099-W50/roata-de-foc-0123abcd.gif', alt: 'Roata "GB" coboară dealul', width: 600, height: 400, placeholderColor: '#5d4b44' },
   palette: { page: '#f6ecdd', accent: '#9c2f12', band: '#1d1a3a', bandText: '#f8d9a0' },
   garland: '✦ ✧ ✦',
-  closing: 'Plăcintă & vești bune <până luni>',
 };
 
 test('a chosen theme restyles the delivered email and changes its delivery hash', () => {
@@ -101,7 +100,8 @@ test('a chosen theme restyles the delivered email and changes its delivery hash'
   assert.match(themed.html, /<img src="https:\/\/goodbrief\.ro\/email\/themes\/2099-W50\/roata-de-foc-0123abcd\.gif" alt="Roata &quot;GB&quot; coboară dealul" width="600" height="400"/);
   assert.doesNotMatch(themed.html, /logo\.png|#3d5f46|#f5f1eb/);
   assert.match(themed.html, /<h2 style="[^"]*color: #9c2f12;/);
-  assert.match(themed.html, /background-color: #1d1a3a;[^>]*>\s*<p[^>]*color: #f8d9a0;[^>]*>Plăcintă &amp; vești bune &lt;până luni&gt;<\/p>/);
+  // The edition's sign-off is the only wish: the themed footer opens straight on the site link.
+  assert.match(themed.html, /background-color: #1d1a3a; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 8px 0; font-size: 14px; color: #f8d9a0;">\s*Good Brief/);
   assert.match(plain.html, /logo\.png/);
 });
 

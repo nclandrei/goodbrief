@@ -1,19 +1,18 @@
 ---
 name: designing-weekly-themes
-description: "Proposes three distinct visual themes for a Good Brief newsletter edition, each tied to a verified hook from its send week (a date, a person born that week, a tradition, or the edition's own news), with animated header art, palette and closing line, so the editor can choose one. Use in the Saturday editorial review after the editor proof is delivered, or when asked to theme, decorate or restyle a weekly email. Not for choosing stories or editing article copy."
+description: "Proposes three distinct visual themes for a Good Brief newsletter edition, each tied to a verified hook from its send week (a date, a person born that week, a tradition, or the edition's own news), with animated header art and palette, so the editor can choose one. Use in the Saturday editorial review after the editor proof is delivered, or when asked to theme, decorate or restyle a weekly email. Not for choosing stories or editing article copy."
 ---
 
 # Designing weekly themes
 
-Each Monday edition can wear its own look. After the stories are final and before the proof is sent, propose three themes; the editor proof carries buttons that switch between them, and the editor chooses one or none; the standard look stays the default. A theme changes only the header art, colours, ornament row and footer closing line. It never changes the stories, their copy, the subject line or the draft's wrapper copy.
+Each Monday edition can wear its own look. After the stories are final and before the proof is sent, propose three themes; the editor proof carries buttons that switch between them, and the editor chooses one or none; the standard look stays the default. A theme changes only the header art, colours and ornament row. It never changes the stories, their copy, the subject line or the draft's wrapper copy, and it adds no footer line: the edition's sign-off stays the only wish.
 
-## A theme has five parts
+## A theme has four parts
 
 - Hook: one sentence on why this look fits this Monday, such as a birthday, a feast, a custom, or an image from this edition's own stories.
 - Header art: a looping animated GIF about 3:2 wide that replaces the logo header and shows at 600px wide. The Good Brief logo (a dark green rounded square with a cream "GB" and a smile) is a character in the scene.
 - Palette: `page` (email background), `accent` (section headings and links on white), `band` (footer background) and `bandText` (footer text).
 - Garland: a short row of 3–7 glyphs under the header, such as `✦ ❄ ✦`.
-- Closing: one Romanian footer line, calm, warm and slightly witty in the voice of `COPY_GUIDELINES.md`.
 
 ## Find hooks before designing
 
@@ -68,8 +67,7 @@ Write `themes/themes.json` in the run directory, shaped like this example (value
         "alt": "Romanian alt text"
       },
       "palette": { "page": "#e6edf3", "accent": "#1f4e79", "band": "#12324f", "bandText": "#eef4fa" },
-      "garland": "✈ · · · ✈",
-      "closing": "Romanian footer line, at most 120 characters."
+      "garland": "✈ · · · ✈"
     }
   ]
 }
@@ -87,7 +85,7 @@ Make each theme's header with painter as an animated GIF from `scene`, `motion` 
 
 Theme work happens after `assess-news finish` and before `weekly-review deliver`, because the proof email carries the themes. Themes never block the proof: if they fail, or fewer than 25 minutes remain before the worker deadline in `.amp/assessment-worker.json`, deliver the proof without them and report why.
 
-Render the staged edition in each theme with `npx tsx .agents/skills/designing-weekly-themes/scripts/preview-themes.ts <run-directory>`, screenshot each `themes/preview/<id>.html` at 640px wide in Chromium, and publish the three side by side in one visual artifact titled `Teme <weekId>`. Then preview the proof with `npx tsx scripts/send-independent-proof.ts --week <weekId> --run <run-directory> --dry-run --output /tmp/proof.html`: it must print that the proof includes buttons for the three themes. Open it, click each button, and check that exactly one header and one closing line show each time.
+Render the staged edition in each theme with `npx tsx .agents/skills/designing-weekly-themes/scripts/preview-themes.ts <run-directory>`, screenshot each `themes/preview/<id>.html` at 640px wide in Chromium, and publish the three side by side in one visual artifact titled `Teme <weekId>`. Then preview the proof with `npx tsx scripts/send-independent-proof.ts --week <weekId> --run <run-directory> --dry-run --output /tmp/proof.html`: it must print that the proof includes buttons for the three themes. Open it, click each button, and check that exactly one header shows each time.
 
 `weekly-review deliver` then sends the single proof with the theme buttons and the headers attached. There is no separate theme email. The buttons work in Apple Mail on iOS and macOS; Gmail and Outlook show the three headers stacked with their names. In your report, link the artifact, name the three themes with their hooks in one line each, say which you would pick and why, and ask the editor to choose.
 

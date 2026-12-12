@@ -77,8 +77,6 @@ for (const [i, theme] of themes.entries()) {
     errors.push(`${at}.palette.bandText has ${contrast(palette.band, palette.bandText).toFixed(2)}:1 on band; needs 4.5:1`);
   }
   text(theme.garland, 3, `${at}.garland`);
-  text(theme.closing, 15, `${at}.closing`);
-  if ((theme.closing ?? '').length > 120) errors.push(`${at}.closing is over 120 characters`);
 }
 
 const types = new Set(themes.map(theme => theme.hookType));

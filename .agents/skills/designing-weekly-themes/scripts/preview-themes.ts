@@ -28,7 +28,7 @@ for (const { theme, file, height, placeholderColor } of options) {
   const { html } = buildNewsletterEmail({
     ...draft,
     theme: {
-      id: theme.id, name: theme.name, garland: theme.garland, closing: theme.closing, palette: theme.palette,
+      id: theme.id, name: theme.name, garland: theme.garland, palette: theme.palette,
       header: { url, alt: theme.headerArt.alt, width: 600, height, placeholderColor },
     },
   });

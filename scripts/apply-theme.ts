@@ -27,7 +27,6 @@ interface ProposedTheme {
   id: string;
   name: string;
   garland: string;
-  closing: string;
   palette: NewsletterTheme['palette'];
   headerArt: { alt: string };
 }
@@ -91,7 +90,6 @@ function main(): void {
       },
       palette: chosen.palette,
       garland: chosen.garland,
-      closing: chosen.closing,
     };
     validateNewsletterTheme(draft.theme);
     console.log(`Header copied to public/email/themes/${weekId}/${name}`);

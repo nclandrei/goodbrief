@@ -10,7 +10,6 @@ export interface ProposedTheme {
   name: string;
   hook: string;
   garland: string;
-  closing: string;
   palette: { page: string; accent: string; band: string; bandText: string };
   headerArt: { alt: string };
 }
@@ -34,8 +33,8 @@ export function loadThemeOptions(directory: string): ThemeOption[] | undefined {
   if (!Array.isArray(themes) || themes.length < 2 || themes.length > 4) throw new Error('themes.json needs 2–4 themes');
   return themes.map(theme => {
     const { palette } = theme;
-    if (!/^[a-z0-9-]+$/.test(theme.id ?? '') || !theme.name || !theme.garland || !theme.closing || !theme.headerArt?.alt) {
-      throw new Error(`Theme ${theme.id} is missing its id, name, garland, closing or alt text`);
+    if (!/^[a-z0-9-]+$/.test(theme.id ?? '') || !theme.name || !theme.garland || !theme.headerArt?.alt) {
+      throw new Error(`Theme ${theme.id} is missing its id, name, garland or alt text`);
     }
     for (const color of [palette?.page, palette?.accent, palette?.band, palette?.bandText]) {
       if (!HEX.test(color ?? '')) throw new Error(`Theme ${theme.id} has an invalid colour: ${color}`);
@@ -61,7 +60,7 @@ const escape = (value: string) => value.replace(/[&<>"]/g, char => ({ '&': '&amp
 
 /**
  * Adds theme buttons to the editor proof. Hidden radio buttons before the content and
- * labels inside it switch the header, colours and closing line in Apple Mail (iOS and
+ * labels inside it switch the header and colours in Apple Mail (iOS and
  * macOS). Clients that drop the radios or :checked, such as Gmail and Outlook, keep the
  * inline styles: every header stacked with its name, in the first theme's colours.
  * Tapping a button only changes what the reader sees; nothing is sent.
@@ -70,16 +69,13 @@ export function addThemeSwitcher(html: string, options: ThemeOption[], weekId: s
   const [first] = options.map(option => option.theme);
   const on = (i: number) => `#gb-t${i}:checked ~ .gb-mail`;
   const css = options.map(({ theme }, index) => {
-    const i = index + 1, { page, accent, band, bandText } = theme.palette;
+    const i = index + 1, { page, accent } = theme.palette;
     const others = options.map((_, j) => j + 1).filter(j => j !== i);
     return [
       `${on(i)} .gb-tabs{display:block!important;max-height:none!important;overflow:visible!important}`,
-      `${others.map(j => `${on(i)} .gb-h${j},${on(i)} .gb-cl${j}`).join(',')}{display:none!important}`,
+      `${others.map(j => `${on(i)} .gb-h${j}`).join(',')}{display:none!important}`,
       `${on(i)} .gb-page{background-color:${page}!important}`,
       `${on(i)} .gb-acc{color:${accent}!important}`,
-      `${on(i)} .gb-band{background-color:${band}!important}`,
-      `${on(i)} .gb-bt{color:${bandText}!important}`,
-      `${on(i)} .gb-pre{display:none!important}`,
       `${on(i)} .gb-tab${i}{background-color:${accent}!important;border-color:${accent}!important;color:#ffffff!important}`,
     ].join('\n    ');
   }).join('\n    ');
@@ -95,8 +91,6 @@ export function addThemeSwitcher(html: string, options: ThemeOption[], weekId: s
         <p style="margin: 14px 0 0; text-align: center; font-size: 16px; color: ${theme.palette.accent}; letter-spacing: 4px;">${escape(theme.garland)}</p>
       </div>`;
   }).join('\n      ');
-  const closings = options.map(({ theme }, index) =>
-    `<p class="gb-cl gb-cl${index + 1} gb-bt" style="margin: 0 0 8px; font-size: 16px; line-height: 1.5; color: ${first.palette.bandText};"><span class="gb-pre">Tema ${index + 1}: </span>${escape(theme.closing)}</p>`).join('\n      ');
 
   const parts = [
     [/<\/head>/, `<style>\n    ${css}\n  </style></head>`],
@@ -106,10 +100,6 @@ export function addThemeSwitcher(html: string, options: ThemeOption[], weekId: s
         <p style="margin: 0 0 6px; font-size: 13px; color: #6b7280;">Teme propuse pentru ${escape(weekId)}. Apasă ca să le compari:</p>${tabs}
       </div>
       ${headers}`],
-    [/<\/main>/, `<div class="gb-band" style="margin: 24px -24px -32px; padding: 24px; text-align: center; border-radius: 0 0 8px 8px; background-color: ${first.palette.band};">
-      ${closings}
-      </div>
-    </main>`],
     [/<\/body>/, '</div></div>\n  </body>'],
   ] as const;
   let out = html;

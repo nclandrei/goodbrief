@@ -68,8 +68,8 @@ function escapeThemeText(value: string): string {
 
 export function validateNewsletterTheme(theme: NewsletterTheme): void {
   const { header, palette } = theme;
-  if (!theme.id || !theme.name || (!theme.scene && (!theme.garland || !theme.closing)) || !header?.alt) {
-    throw new Error(`Theme ${theme.id || '(no id)'} is missing its name, garland, closing or header alt text`);
+  if (!theme.id || !theme.name || (!theme.scene && !theme.garland) || !header?.alt) {
+    throw new Error(`Theme ${theme.id || '(no id)'} is missing its name, garland or header alt text`);
   }
   if (!THEME_HEADER_URL.test(header.url)) {
     throw new Error(`Theme ${theme.id} header must be hosted under https://goodbrief.ro/email/themes/`);
@@ -226,8 +226,7 @@ export function renderNewsletterHtml(
 
           <!-- Footer -->
           <tr>
-            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">${theme?.closing ? `
-              <p style="margin: 0 0 16px 0; font-size: 16px; color: ${footerText}; line-height: 1.5;">${escapeThemeText(theme.closing)}</p>` : ''}
+            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">
               <p style="margin: 0 0 8px 0; font-size: 14px; color: ${footerText};">
                 Good Brief · <a href="https://goodbrief.ro" style="color: ${footerLink};">goodbrief.ro</a>
               </p>

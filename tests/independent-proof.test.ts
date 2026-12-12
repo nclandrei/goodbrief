@@ -287,7 +287,7 @@ test('weekly editor handoff requires manual review, sends once, and never approv
     mkdirSync(join(directory, 'themes'), { recursive: true });
     const themeIds = ['unu', 'doi', 'trei'];
     writeFileSync(join(directory, 'themes', 'themes.json'), JSON.stringify({ weekId, themes: themeIds.map((id, i) => ({
-      id, name: `Tema ${id}`, hook: `Legătura ${id}.`, garland: '✦ ✦', closing: `Pe luni, ${id}.`, headerArt: { alt: `Antet ${id}` },
+      id, name: `Tema ${id}`, hook: `Legătura ${id}.`, garland: '✦ ✦', headerArt: { alt: `Antet ${id}` },
       palette: { page: '#eeeeee', accent: ['#9c2f12', '#3b2e8f', '#2f5d1e'][i], band: '#1d1a3a', bandText: '#f8d9a0' },
     })) }));
     for (const id of themeIds) {
@@ -325,7 +325,7 @@ test('weekly editor handoff requires manual review, sends once, and never approv
     assert.equal(JSON.parse((await weekly('prepare', threadId, '--week', weekId)).stdout).status, 'editor-ready');
     // The editor's theme choice, like section order, changes the look but not the reviewed edition.
     draft.theme = {
-      id: 'tema', name: 'Tema', garland: '✦ ✦', closing: 'Pe luni.',
+      id: 'tema', name: 'Tema', garland: '✦ ✦',
       header: { url: 'https://goodbrief.ro/email/themes/x/tema.gif', alt: 'Antet', width: 600, height: 400, placeholderColor: '#334455' },
       palette: { page: '#eeeeee', accent: '#9c2f12', band: '#1d1a3a', bandText: '#f8d9a0' },
     };
