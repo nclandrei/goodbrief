@@ -9,8 +9,6 @@ const { class: className = '', showHeading = true } = Astro.props;
 const turnstileSiteKey = '0x4AAAAAAGsXfFYMO8zaDdXa';
 ---
 
-<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-
 <section class={`${showHeading ? 'py-16 px-8' : ''} ${className}`}>
   <div class={`${showHeading ? 'max-w-2xl' : 'max-w-md'} mx-auto text-center`}>
     {showHeading && (
@@ -74,6 +72,12 @@ const turnstileSiteKey = '0x4AAAAAAGsXfFYMO8zaDdXa';
 </section>
 
 <script>
+  // Astro bundles this script once per page, so Turnstile loads once even with two forms.
+  const turnstileScript = document.createElement('script');
+  turnstileScript.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+  turnstileScript.async = true;
+  document.head.appendChild(turnstileScript);
+
   document.querySelectorAll('.subscribe-form').forEach((form) => {
     const emailInput = form.querySelector('.subscribe-email') as HTMLInputElement;
     const consentCheckbox = form.querySelector('.subscribe-consent') as HTMLInputElement;
