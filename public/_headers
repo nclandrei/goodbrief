@@ -1,0 +1,10 @@
+# Weekly theme headers carry a content hash in their file name (apply-theme.ts),
+# so a changed header always gets a new URL and these can be cached forever.
+/email/themes/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Holiday scene assets keep fixed names and are edited in place, so they keep
+# the short revalidating cache. Detach must come after the broader rule.
+/email/themes/holiday/*
+  ! Cache-Control
+  Cache-Control: public, max-age=14400, must-revalidate
