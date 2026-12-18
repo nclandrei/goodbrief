@@ -164,6 +164,13 @@ ${email.text || ""}
 `;
 }
 
+function isForGoodBrief(to: string[]): boolean {
+  return to.some((recipient) => {
+    const address = (/<([^>]+)>/.exec(recipient)?.[1] ?? recipient).trim().toLowerCase();
+    return address.endsWith("@goodbrief.ro") || address.endsWith(".goodbrief.ro");
+  });
+}
+
 function escapeHtml(text: string): string {
   return text
     .replace(/&/g, "&amp;")
@@ -192,6 +199,12 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
     if (event.type !== "email.received") {
       return new Response("Ignored", { status: 200 });
+    }
+
+    // The Resend account also receives mail for other apps' domains (such as Linkpile's), and this
+    // webhook hears all of it; forward only what was sent to goodbrief.ro.
+    if (!isForGoodBrief(event.data.to ?? [])) {
+      return new Response("Ignored: not addressed to goodbrief.ro", { status: 200 });
     }
 
     console.log(`Received email from ${event.data.from}: ${event.data.subject}`);
