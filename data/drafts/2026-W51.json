@@ -183,7 +183,7 @@
     "flagged": [],
     "status": "passed",
     "approvalSource": "editor-review",
-    "checkedAt": "2026-12-19T09:32:00.504Z"
+    "checkedAt": "2026-12-19T12:12:54.477Z"
   },
   "firstSection": "green-stuff",
   "theme": {
@@ -206,7 +206,7 @@
   },
   "deliveryLock": {
     "version": 1,
-    "approvedSha256": "791fa2349dae2c039469df53cf1c3ec2372115e478ec156831c57c27d58ba29f",
-    "approvedAt": "2026-12-19T09:32:00.504Z"
+    "approvedSha256": "1e79612c3415bb10b98aac54a2c554b163457cd2da1b7521630052f655ad2697",
+    "approvedAt": "2026-12-19T12:12:54.477Z"
   }
 }
