@@ -183,14 +183,14 @@
     "flagged": [],
     "status": "passed",
     "approvalSource": "editor-review",
-    "checkedAt": "2026-12-19T09:26:41.315Z"
+    "checkedAt": "2026-12-19T09:32:00.504Z"
   },
   "firstSection": "green-stuff",
   "theme": {
     "id": "satul-de-turta-dulce",
     "name": "Satul de turtă dulce",
     "header": {
-      "url": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-7138a4eb.gif",
+      "url": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-83cda7cb.gif",
       "alt": "Un sat de iarnă din turtă dulce, cu biserică, moară și stație de ambulanță, iar în mijloc logo-ul Good Brief, o turtă dulce verde care țopăie.",
       "width": 600,
       "height": 400,
@@ -206,7 +206,7 @@
   },
   "deliveryLock": {
     "version": 1,
-    "approvedSha256": "9a7b7d31c4d66758b12098bbb77c3d03410bb0a03740b2c889fad047aa97fa71",
-    "approvedAt": "2026-12-19T09:26:41.315Z"
+    "approvedSha256": "791fa2349dae2c039469df53cf1c3ec2372115e478ec156831c57c27d58ba29f",
+    "approvedAt": "2026-12-19T09:32:00.504Z"
   }
 }

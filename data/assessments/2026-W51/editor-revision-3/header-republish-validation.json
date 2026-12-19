@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-19T09:32:06.714Z",
+  "weekId": "2026-W51",
+  "stage": "editor-approved",
+  "reason": "Cloudflare cached the HTML fallback for the first header URL (requested before the deploy finished) with the year-long immutable Cache-Control; the same frames now live at a never-requested URL.",
+  "authorization": "Perfect. Lock it in.",
+  "approvedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "approvedFrom": "[TEST] email 01a28d9b-6d5a-7525-83fa-988524b54f36 of editor-revision-3, sent 2026-12-19T09:21:43.944Z",
+  "staleHeaderUrl": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-7138a4eb.gif",
+  "headerUrl": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-83cda7cb.gif",
+  "headerSha256": "83cda7cb73c1473819956e9aa70cadacebedee132e04cb58bf53f79b081796b4",
+  "testedHeaderSha256": "7138a4ebd3ea44b3554cf020771ec16080f1ba30164e63523c006743df509a6f",
+  "pixelIdenticalToTestedHeader": true,
+  "sameFrameDelays": true,
+  "onlyDifferenceFromTestedEmail": "header image URL",
+  "approvedDraftHash": "591019b6115904ac05ddefe9e3580735b7db135ade9157743667d2d9bc0206ac",
+  "deliverySha256": "791fa2349dae2c039469df53cf1c3ec2372115e478ec156831c57c27d58ba29f",
+  "previousDeliverySha256": "9a7b7d31c4d66758b12098bbb77c3d03410bb0a03740b2c889fad047aa97fa71",
+  "expectedScheduledAt": "2026-12-21T07:00:00.000Z"
+}
