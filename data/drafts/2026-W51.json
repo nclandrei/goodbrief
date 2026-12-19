@@ -207,6 +207,9 @@
   "deliveryLock": {
     "version": 1,
     "approvedSha256": "1e79612c3415bb10b98aac54a2c554b163457cd2da1b7521630052f655ad2697",
-    "approvedAt": "2026-12-19T12:12:54.477Z"
+    "approvedAt": "2026-12-19T12:12:54.477Z",
+    "testedSha256": "1e79612c3415bb10b98aac54a2c554b163457cd2da1b7521630052f655ad2697",
+    "testedAt": "2026-12-19T12:13:11.209Z",
+    "testMessageId": "01a28e38-686d-77ee-9152-6892a61372b7"
   }
 }
