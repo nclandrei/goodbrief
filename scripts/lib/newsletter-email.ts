@@ -176,7 +176,9 @@ export function renderNewsletterHtml(
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Good Brief ${weekId}</title>${scene ? renderHolidayStyle(scene) : ''}
 </head>
-<body style="margin: 0; padding: 0; background-color: ${pageBackground}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">${scene ? renderHolidayStageOpen(scene) : ''}
+<body style="margin: 0; padding: 0; background-color: ${pageBackground}; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <!-- Inbox apps show the first text as the email's description; the filler keeps ornaments and snow out of it. -->
+  <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">${escapeThemeText(copy.shortSummary)}${'&#847;&zwnj;&nbsp;'.repeat(80)}</div>${scene ? renderHolidayStageOpen(scene) : ''}
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: ${pageBackground};">
     <tr>
       <td align="center" style="padding: 32px 16px;">

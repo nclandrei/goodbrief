@@ -158,3 +158,13 @@ test('a holiday look animates its header where CSS runs and falls back to its GI
   // A scene paired with another scene's GIF would show Gmail readers a different look.
   assert.throws(() => buildNewsletterEmail({ ...draft, theme: { ...getHolidayTheme('new-year'), scene: 'first-snow' } }), /scene/);
 });
+
+test('the inbox description is the edition summary, never a theme ornament or falling snow', () => {
+  const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
+  const firstText = (html: string) => html.slice(html.indexOf('<body')).replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ').trim();
+  for (const look of [undefined, theme, getHolidayTheme('mos-craciun')]) {
+    const { html } = buildNewsletterEmail({ ...draft, theme: look });
+    assert.ok(firstText(html).startsWith('Rezumat.'), look?.id ?? 'standard');
+    assert.match(html, /<div style="display: none;[^"]*">Rezumat\./, look?.id ?? 'standard');
+  }
+});
