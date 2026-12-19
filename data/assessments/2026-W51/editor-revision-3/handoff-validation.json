@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-19T09:21:17.366Z",
+  "kind": "editor-requested-restyle",
+  "authorization": "I still see the snowflakes in the email...",
+  "requestedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "basedOn": {
+    "directory": "editor-revision-2",
+    "proofHash": "8aaa1aa25580d3ec0e34d51e821b30fa6e310a2e0a1dc1d85eb099ed889b884f",
+    "testEmailId": "01a28d97-3f51-7928-9394-2af6ab7bafd0"
+  },
+  "changes": [
+    "ornament row ✧ ✦ ✧ ✦ ✧ instead of ❄ ✦ ❄ ✦ ❄"
+  ],
+  "originalProofHash": "d8b007675a21a6b52503f60210ea12d92d0320a45f69adb9c0653a9902407e97",
+  "revisedProofHash": "8aaa1aa25580d3ec0e34d51e821b30fa6e310a2e0a1dc1d85eb099ed889b884f",
+  "draftHash": "abc6ac5f13bc7c8e3803c18b4e409a028d5665f9de035764034a539b9b0a2c60",
+  "firstSection": "green-stuff",
+  "theme": {
+    "id": "satul-de-turta-dulce",
+    "name": "Satul de turtă dulce",
+    "headerUrl": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-7138a4eb.gif",
+    "headerSha256": "7138a4ebd3ea44b3554cf020771ec16080f1ba30164e63523c006743df509a6f",
+    "headerLive": false,
+    "garland": "✧ ✦ ✧ ✦ ✧",
+    "themesPath": "editor-revision-3/themes/themes.json",
+    "headerPath": "editor-revision-3/themes/satul-de-turta-dulce.gif"
+  },
+  "renderedOrder": [
+    "green-stuff | 85/60/60 | Puii de nisetru apar din nou în Dunăre, al treilea an la rând",
+    "green-stuff | 80/60/65 | Brașovul a pornit parcul solar de la Stupini, cel mai mare deținut de un oraș",
+    "green-stuff | 70/50/45 | AFM deschide pe 23 decembrie finanțarea pentru iluminat public cu LED",
+    "local-heroes | 90/45/60 | La Sânmartin, un sat din turtă dulce strânge bani pentru stația de ambulanță",
+    "wins | 80/65/65 | Autostrada Transilvania a primit 57 de kilometri noi într-o singură săptămână",
+    "wins | 80/65/60 | Guvernul a aprobat investiția pentru primul centru de protonoterapie din România",
+    "wins | 75/35/50 | Un start-up românesc care face mâini bionice cu simț tactil a atras până la 250.000 de euro",
+    "quick-hits | 70/45/65 | De duminică, permisul uitat acasă nu mai aduce amendă dacă ai copia buletinului",
+    "quick-hits | 75/40/45 | Turul României revine la categoria UCI 2.1, iar fanii pot propune traseul",
+    "quick-hits | 65/20/55 | Lingvista Rodica Zafiu a ales „ministră” drept cuvântul anului 2026",
+    "quick-hits | 60/15/45 | Muzeul Satului deschide luni expoziția „MĂȘTI”, cu măști tradiționale din colecția sa"
+  ],
+  "storiesAndScoresUnchanged": true,
+  "selected": 11,
+  "categoryCounts": {
+    "local-heroes": 1,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 4
+  },
+  "originalCompletionAndEmailReceiptsRetained": true,
+  "productionDraftAndProofUnchanged": true,
+  "weekId": "2026-W51",
+  "draftApproved": false,
+  "proofPath": "/home/user/workspace/repo/data/assessments/2026-W51/editor-revision-3/editor-proof.html",
+  "newsletterPath": "/home/user/workspace/repo/data/assessments/2026-W51/editor-revision-3/newsletter.html",
+  "deliverySha256": "9a7b7d31c4d66758b12098bbb77c3d03410bb0a03740b2c889fad047aa97fa71",
+  "testEmail": {
+    "kind": "test",
+    "emailId": "01a28d9b-6d5a-7525-83fa-988524b54f36",
+    "recipientCount": 1,
+    "proofHash": "8aaa1aa25580d3ec0e34d51e821b30fa6e310a2e0a1dc1d85eb099ed889b884f",
+    "matchesInspectedNewsletter": true,
+    "headerInline": true
+  }
+}

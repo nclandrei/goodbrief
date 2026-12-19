@@ -1,0 +1,16 @@
+OK   Mediafax: status=200 usable=30 parsed=30 content_type=application/rss+xml; charset=UTF-8
+OK   Biziday: status=200 usable=10 parsed=10 content_type=application/rss+xml; charset=UTF-8
+OK   DW România: status=200 usable=67 parsed=67 content_type=text/xml; charset=UTF-8
+FAIL Europa Liberă: status=200 usable=0 parsed=0 error=Feed returned no usable items with both title and link
+OK   Republica: status=200 usable=50 parsed=50 content_type=application/rss+xml; charset=utf-8
+OK   Știrile ProTV: status=200 usable=298 parsed=298 content_type=application/xml
+OK   Agerpres: status=200 usable=20 parsed=21 content_type=text/xml; charset=UTF-8
+OK   Economedia: status=200 usable=30 parsed=30 content_type=application/rss+xml; charset=UTF-8
+OK   Edupedu: status=200 usable=100 parsed=100 content_type=application/rss+xml; charset=UTF-8
+FAIL start-up.ro: status=n/a usable=0 parsed=0 error=Status code 502
+OK   StartupCafe: status=200 usable=10 parsed=10 content_type=application/rss+xml; charset=UTF-8
+2 feed(s) failed health verification
+
+real	0m3.399s
+user	0m1.559s
+sys	0m0.172s

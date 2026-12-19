@@ -1,0 +1,550 @@
+{
+  "checkedAt": "2026-12-19T09:21:17.245Z",
+  "assessmentHash": "8e9aac49a40ee3f8f6f77eaec686df9276f9f810489a91f865cdd9d9762754b4",
+  "assessed": 1908,
+  "repeatedSixWordPhrases": [
+    {
+      "phrase": "serbia e comentariu politic despre o",
+      "indices": [
+        4,
+        73
+      ]
+    },
+    {
+      "phrase": "e comentariu politic despre o tragedie",
+      "indices": [
+        4,
+        73
+      ]
+    },
+    {
+      "phrase": "houthi e o știre de piață",
+      "indices": [
+        23,
+        153
+      ]
+    },
+    {
+      "phrase": "e o știre de piață legată",
+      "indices": [
+        23,
+        153
+      ]
+    },
+    {
+      "phrase": "o știre de piață legată de",
+      "indices": [
+        23,
+        153
+      ]
+    },
+    {
+      "phrase": "în românia e o știre de",
+      "indices": [
+        115,
+        347
+      ]
+    },
+    {
+      "phrase": "sunt o veste proastă pentru pacienți",
+      "indices": [
+        125,
+        1434
+      ]
+    },
+    {
+      "phrase": "efemeridele astronomice zilnice sunt date de",
+      "indices": [
+        148,
+        663
+      ]
+    },
+    {
+      "phrase": "astronomice zilnice sunt date de calendar",
+      "indices": [
+        148,
+        663
+      ]
+    },
+    {
+      "phrase": "din grupul pnl e conflict intern",
+      "indices": [
+        211,
+        331
+      ]
+    },
+    {
+      "phrase": "grupul pnl e conflict intern de",
+      "indices": [
+        211,
+        331
+      ]
+    },
+    {
+      "phrase": "pnl e conflict intern de partid",
+      "indices": [
+        211,
+        331
+      ]
+    },
+    {
+      "phrase": "al lui călin georgescu e știre",
+      "indices": [
+        231,
+        403
+      ]
+    },
+    {
+      "phrase": "politică fiscală gen pe care editorul",
+      "indices": [
+        235,
+        633
+      ]
+    },
+    {
+      "phrase": "fiscală gen pe care editorul nu",
+      "indices": [
+        235,
+        633
+      ]
+    },
+    {
+      "phrase": "gen pe care editorul nu l",
+      "indices": [
+        235,
+        633
+      ]
+    },
+    {
+      "phrase": "pe care editorul nu l vrea",
+      "indices": [
+        235,
+        315,
+        633
+      ]
+    },
+    {
+      "phrase": "în spania e o știre de",
+      "indices": [
+        291,
+        1021
+      ]
+    },
+    {
+      "phrase": "ducu bertzi e un moment de",
+      "indices": [
+        336,
+        581
+      ]
+    },
+    {
+      "phrase": "bertzi e un moment de doliu",
+      "indices": [
+        336,
+        581
+      ]
+    },
+    {
+      "phrase": "pentru sarmale e un sfat culinar",
+      "indices": [
+        348,
+        840
+      ]
+    },
+    {
+      "phrase": "de 26 35 km din a3",
+      "indices": [
+        412,
+        656
+      ]
+    },
+    {
+      "phrase": "în 2027 e o veste proastă",
+      "indices": [
+        432,
+        550
+      ]
+    },
+    {
+      "phrase": "subiectele simulării la bac din timiș",
+      "indices": [
+        451,
+        721
+      ]
+    },
+    {
+      "phrase": "din timiș sunt informație de examen",
+      "indices": [
+        453,
+        720,
+        722
+      ]
+    },
+    {
+      "phrase": "de 2 pentru farma e o",
+      "indices": [
+        504,
+        683
+      ]
+    },
+    {
+      "phrase": "2 pentru farma e o taxă",
+      "indices": [
+        504,
+        683
+      ]
+    },
+    {
+      "phrase": "reținerea elevei din sibiu pentru tentativă",
+      "indices": [
+        525,
+        719
+      ]
+    },
+    {
+      "phrase": "elevei din sibiu pentru tentativă de",
+      "indices": [
+        525,
+        719
+      ]
+    },
+    {
+      "phrase": "din sibiu pentru tentativă de omor",
+      "indices": [
+        525,
+        719
+      ]
+    },
+    {
+      "phrase": "mită e o știre de corupție",
+      "indices": [
+        527,
+        652
+      ]
+    },
+    {
+      "phrase": "moody s e o veste fiscală",
+      "indices": [
+        558,
+        1561
+      ]
+    },
+    {
+      "phrase": "rusă de recrutare cu ai dezvăluită",
+      "indices": [
+        567,
+        768
+      ]
+    },
+    {
+      "phrase": "de recrutare cu ai dezvăluită de",
+      "indices": [
+        567,
+        768
+      ]
+    },
+    {
+      "phrase": "avionul închiriat de un politician sicilian",
+      "indices": [
+        609,
+        1029
+      ]
+    },
+    {
+      "phrase": "polițiștilor pentru pensiile militare sunt negociere",
+      "indices": [
+        619,
+        693
+      ]
+    },
+    {
+      "phrase": "pentru pensiile militare sunt negociere fiscală",
+      "indices": [
+        619,
+        693
+      ]
+    },
+    {
+      "phrase": "voucherele de vacanță de 1 000",
+      "indices": [
+        681,
+        1435
+      ]
+    },
+    {
+      "phrase": "de vacanță de 1 000 de",
+      "indices": [
+        681,
+        1435
+      ]
+    },
+    {
+      "phrase": "vacanță de 1 000 de lei",
+      "indices": [
+        681,
+        1435
+      ]
+    },
+    {
+      "phrase": "octombrie e o veste economică proastă",
+      "indices": [
+        708,
+        1655
+      ]
+    },
+    {
+      "phrase": "e o veste proastă la pompă",
+      "indices": [
+        735,
+        877
+      ]
+    },
+    {
+      "phrase": "decizia ccr despre pensiile consilierilor de",
+      "indices": [
+        751,
+        905
+      ]
+    },
+    {
+      "phrase": "ccr despre pensiile consilierilor de conturi",
+      "indices": [
+        751,
+        905
+      ]
+    },
+    {
+      "phrase": "721 de milioane de lei pentru",
+      "indices": [
+        753,
+        924
+      ]
+    },
+    {
+      "phrase": "pentru îccj e o veste proastă",
+      "indices": [
+        832,
+        1162
+      ]
+    },
+    {
+      "phrase": "să vândă droguri în timișoara sunt",
+      "indices": [
+        839,
+        891
+      ]
+    },
+    {
+      "phrase": "vândă droguri în timișoara sunt o",
+      "indices": [
+        839,
+        891
+      ]
+    },
+    {
+      "phrase": "droguri în timișoara sunt o știre",
+      "indices": [
+        839,
+        891
+      ]
+    },
+    {
+      "phrase": "în timișoara sunt o știre de",
+      "indices": [
+        839,
+        891
+      ]
+    },
+    {
+      "phrase": "recordul de 900 000 de euro",
+      "indices": [
+        874,
+        1055
+      ]
+    },
+    {
+      "phrase": "de 900 000 de euro pentru",
+      "indices": [
+        874,
+        1055
+      ]
+    },
+    {
+      "phrase": "o veste umană într un război",
+      "indices": [
+        875,
+        1105
+      ]
+    },
+    {
+      "phrase": "în siria sunt o știre de",
+      "indices": [
+        909,
+        1085
+      ]
+    },
+    {
+      "phrase": "siria sunt o știre de război",
+      "indices": [
+        909,
+        1085
+      ]
+    },
+    {
+      "phrase": "minim de 4 600 de lei",
+      "indices": [
+        1019,
+        1381,
+        1650
+      ]
+    },
+    {
+      "phrase": "în fiba europe cup e sport",
+      "indices": [
+        1074,
+        1083
+      ]
+    },
+    {
+      "phrase": "de cărbune e o veste climatică",
+      "indices": [
+        1156,
+        1266
+      ]
+    },
+    {
+      "phrase": "cărbune e o veste climatică proastă",
+      "indices": [
+        1156,
+        1266
+      ]
+    },
+    {
+      "phrase": "pe dosarele epstein e politică americană",
+      "indices": [
+        1157,
+        1325
+      ]
+    },
+    {
+      "phrase": "din crevedia e o știre penală",
+      "indices": [
+        1167,
+        1397
+      ]
+    },
+    {
+      "phrase": "a0 nord între corbeanca și dn7",
+      "indices": [
+        1271,
+        1481
+      ]
+    },
+    {
+      "phrase": "la rezidențiat e un subiect exclus",
+      "indices": [
+        1286,
+        1853
+      ]
+    },
+    {
+      "phrase": "rezidențiat e un subiect exclus de",
+      "indices": [
+        1286,
+        1853
+      ]
+    },
+    {
+      "phrase": "e un subiect exclus de editor",
+      "indices": [
+        1286,
+        1853
+      ]
+    },
+    {
+      "phrase": "de final de an e conținut",
+      "indices": [
+        1307,
+        1474,
+        1918
+      ]
+    },
+    {
+      "phrase": "final de an e conținut pentru",
+      "indices": [
+        1307,
+        1474
+      ]
+    },
+    {
+      "phrase": "de an e conținut pentru firme",
+      "indices": [
+        1307,
+        1474
+      ]
+    },
+    {
+      "phrase": "plecarea lui gică popescu de la",
+      "indices": [
+        1338,
+        1386
+      ]
+    },
+    {
+      "phrase": "incendiul de la depozitul din ghiroda",
+      "indices": [
+        1342,
+        1458
+      ]
+    },
+    {
+      "phrase": "mai scumpe sunt o veste proastă",
+      "indices": [
+        1434,
+        1874
+      ]
+    },
+    {
+      "phrase": "scumpe sunt o veste proastă pentru",
+      "indices": [
+        1434,
+        1874
+      ]
+    },
+    {
+      "phrase": "de ori mai mare decât în",
+      "indices": [
+        1549,
+        1880
+      ]
+    },
+    {
+      "phrase": "ori mai mare decât în finlanda",
+      "indices": [
+        1549,
+        1880
+      ]
+    },
+    {
+      "phrase": "pentru comasare e un pas administrativ",
+      "indices": [
+        1599,
+        1628
+      ]
+    },
+    {
+      "phrase": "reia avizul negativ ces pentru ordonanța",
+      "indices": [
+        1603,
+        1647
+      ]
+    },
+    {
+      "phrase": "avizul negativ ces pentru ordonanța trenuleț",
+      "indices": [
+        1603,
+        1647
+      ]
+    }
+  ]
+}

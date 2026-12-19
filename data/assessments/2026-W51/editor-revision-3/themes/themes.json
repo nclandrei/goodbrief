@@ -1,0 +1,98 @@
+{
+  "weekId": "2026-W51",
+  "sendDate": "2026-12-21",
+  "candidatesConsidered": [
+    "Ediția: satul de turtă dulce din Sânmartin, Harghita, 49 de lucrări licitate pentru stația de ambulanță (ProTV); ales, cea mai caldă poveste din ediție și deja de Crăciun",
+    "26 dec 1890: se naște la București Aurel Persu, autorul automobilului aerodinamic cu toate cele patru roți în caroserie (ro.wikipedia); ales, efect «nu știam asta»",
+    "24 dec: colindatul de ceată bărbătească, în patrimoniul UNESCO din 2013 pentru România și R. Moldova; ales, varianta festivă",
+    "21 dec 2026: solstițiul de iarnă la 20:50 UTC (22:50 în România), chiar în ziua trimiterii (timeanddate); bun, dar un apus și un răsărit seamănă cu ce folosesc toate brandurile",
+    "23 dec 1962: se naște la Arad Stefan Hell, Nobel pentru chimie în 2014 (en.wikipedia); 64 de ani, aniversare nerotundă, iar microscopia e greu de animat clar la 600px",
+    "Ediția: puii de nisetru în Dunăre, al treilea an la rând; poveste puternică, dar mai puțin legată de săptămâna Crăciunului decât satul de turtă dulce",
+    "Ediția: 57 km noi pe Autostrada Transilvania; imagine ușor de animat, dar o autostradă e rece pentru o ediție de Crăciun",
+    "Ediția: parcul solar de la Stupini, Brașov; respins, energia solară a apărut des în ultimele ediții",
+    "Ediția: «ministră», cuvântul anului ales de Rodica Zafiu; respins, prea abstract pentru o animație fără text"
+  ],
+  "themes": [
+    {
+      "id": "satul-de-turta-dulce",
+      "name": "Satul de turtă dulce",
+      "hookType": "news",
+      "hook": "La Sânmartin, în Harghita, localnicii și-au refăcut satul din turtă dulce, în 49 de lucrări, ca să strângă bani pentru stația de ambulanță; e povestea din ediție care miroase deja a Crăciun.",
+      "evidence": [
+        {
+          "claim": "Sânmartin, județul Harghita: satul refăcut în miniatură din turtă dulce, 49 de lucrări, licitate pentru stația de ambulanță, singurul serviciu de urgență pe o rază de 30 km",
+          "url": "https://stirileprotv.ro/stiri/actualitate/in-judetul-harghita-s-a-creat-un-sat-intreg-din-turta-dulce-care-a-fost-scos-la-licitatie-unde-se-vor-duce-banii-obtinuti.html"
+        }
+      ],
+      "concept": "Un sat de iarnă din turtă dulce glazurată, cu biserică, moară și stația de ambulanță, în stil stop-motion din plastilină. Logo-ul GB e cea mai mare turtă din piața satului și țopăie de bucurie. Tema leagă Crăciunul direct de povestea din ediție, fără clișeul bradului cu globuri.",
+      "headerArt": {
+        "style": "stop-motion plasticine claymation",
+        "scene": "Front view at eye level of a tiny winter village made entirely of gingerbread on a cream tabletop: a little church with a steeple, a windmill, a small ambulance station with a red cross and two cottages, all with thick white icing on roofs and windows. In the village square stands the Good Brief logo as a large gingerbread cookie: a dark green iced rounded square with cream icing letters GB and a cream icing smile. Village and logo stay in the middle band of the square frame; the top is a plain still cream wall and the bottom a plain still tabletop.",
+        "motion": "The camera, wall, tabletop and every house stay still. Only the GB cookie moves: it hops up over frames 1-6 with its smile widening into a grin at the top, then lands with a tiny squash and returns to the frame 1 pose by frame 12.",
+        "logoRole": "The GB logo is the biggest gingerbread cookie in the village square and hops happily, its icing smile widening into a grin at the top of each hop.",
+        "alt": "Un sat de iarnă din turtă dulce, cu biserică, moară și stație de ambulanță, iar în mijloc logo-ul Good Brief, o turtă dulce verde care țopăie."
+      },
+      "palette": {
+        "page": "#f6efe4",
+        "accent": "#8a3b12",
+        "band": "#5a2a0c",
+        "bandText": "#fbefdc"
+      },
+      "garland": "✧ ✦ ✧ ✦ ✧"
+    },
+    {
+      "id": "masina-lui-persu",
+      "name": "Mașina lui Persu",
+      "hookType": "person",
+      "hook": "Aurel Persu, născut la București pe 26 decembrie 1890, a construit mașina considerată prima cu toate cele patru roți ascunse în caroseria aerodinamică; a doua zi de Crăciun se fac 136 de ani de la nașterea lui.",
+      "evidence": [
+        {
+          "claim": "Aurel Persu, born 26 December 1890 in Bucharest; his 1920s aerodynamic car is considered the first known car with all four wheels inside the body; German patent filed 13 November 1922",
+          "url": "https://ro.wikipedia.org/wiki/Aurel_Persu"
+        }
+      ],
+      "concept": "Un blueprint cianotip cu linii albe de cotă: mașina-picătură a lui Persu stă pe loc, iar liniile de viteză din spate fug. Logo-ul GB e la volan și zâmbește tot mai larg. Tema «nu știam asta» din săptămână, despre un inventator român pe care puțini cititori îl cunosc.",
+      "headerArt": {
+        "style": "cyanotype blueprint with white technical linework",
+        "scene": "Side view of a long 1920s teardrop-shaped streamlined car whose four wheels are hidden inside its smooth body, drawn in crisp white lines with hatching and dimension arrows on deep blue blueprint paper with a faint grid, no numbers or words. Driving it from a small open cockpit is the Good Brief logo: a dark green rounded square with a cream GB and a cream smile. Three thin white speed lines trail behind. Car and logo stay in the middle band of the square frame; top and bottom are plain still grid.",
+        "motion": "Paper, grid, dimension lines and car body stay still. Only the speed lines slide back and fade while the GB logo leans forward and its smile widens into a grin by frame 6, then leans back so frame 12 matches frame 1.",
+        "logoRole": "The GB logo is the driver of Persu's teardrop car, leaning into the wind as its smile widens into a grin.",
+        "alt": "Desen tehnic albastru cu mașina aerodinamică a lui Aurel Persu, cu roțile ascunse în caroserie, condusă de logo-ul Good Brief."
+      },
+      "palette": {
+        "page": "#e7eef5",
+        "accent": "#1d4f7a",
+        "band": "#0f2c47",
+        "bandText": "#eaf2fa"
+      },
+      "garland": "· ◦ ● ◦ ·"
+    },
+    {
+      "id": "colindatul-cu-steaua",
+      "name": "Steaua sus răsare",
+      "hookType": "tradition",
+      "hook": "În Ajunul Crăciunului, cetele de colindători merg din casă în casă; colindatul de ceată bărbătească din România și Republica Moldova e în patrimoniul UNESCO din 2013.",
+      "evidence": [
+        {
+          "claim": "UNESCO inscribed Men's group Colindat, Christmas-time ritual (Romania and Republic of Moldova) in 2013; on Christmas Eve the groups go from house to house singing",
+          "url": "https://ich.unesco.org/en/RL/men-s-group-colindat-christmas-time-ritual-00865"
+        }
+      ],
+      "concept": "Pictură naivă românească: o noapte cu zăpadă, o poartă maramureșeană și trei colindători care țin Steaua, cu logo-ul GB în centru. Doar steaua se rotește și panglicile ei se mișcă. E varianta cea mai festivă, legată de un obicei recunoscut de UNESCO.",
+      "headerArt": {
+        "style": "Romanian naive painting",
+        "scene": "A snowy Romanian village at night in naive painting style: a carved wooden Maramureș gate, a house with one lit window, a deep blue sky with tiny stars. In front of the gate three young carollers in white wool coats with red embroidery and black lambswool caps hold up a pole with a big eight-pointed paper star and colourful ribbons; the Good Brief logo, a dark green rounded square with a cream GB and a cream smile, sits at the centre of the star. Carollers and star stay in the middle band of the square frame; top is still sky, bottom still snow.",
+        "motion": "Village, gate, sky, snow and carollers stay still. Only the paper star turns one eighth of a turn around the upright GB logo and its ribbons sway, while the logo's smile widens mid-loop; by frame 12 the points line up with frame 1.",
+        "logoRole": "The GB logo is the heart of the carollers' star, staying upright and smiling wider while the star turns around it.",
+        "alt": "Pictură naivă cu trei colindători în fața unei porți maramureșene, care țin Steaua cu logo-ul Good Brief în mijloc."
+      },
+      "palette": {
+        "page": "#e9edf6",
+        "accent": "#7a1f2b",
+        "band": "#1b2a4a",
+        "bandText": "#f2e9d8"
+      },
+      "garland": "✶ · ✦ · ✶"
+    }
+  ]
+}

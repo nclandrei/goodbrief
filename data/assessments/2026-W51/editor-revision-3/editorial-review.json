@@ -1,0 +1,80 @@
+{
+  "selectionReasoning": "Am evaluat toate cele 1.908 articole eligibile (1.920 în pool, 12 excluse automat ca mai vechi de 14 zile); 118 au rămas candidate, multe fiind aceeași știre preluată de mai multe publicații. Proof-ul independent avea 10 știri. La revizia cerută de editor pe 19 decembrie au ieșit Marius Stratulat și adeverința de asigurat și au intrat trei știri verificate în sursa completă: Origin BCI (Wins), Turul României și expoziția „MĂȘTI” de la Muzeul Satului (Quick Hits). Ediția revizuită are 11 știri (1 Local Hero, 3 Wins, 3 Green Stuff, 4 Quick Hits). Nucleul verde rămâne neschimbat: puii de nisetru revin în Dunăre al treilea an la rând, parcul solar al Brașovului e în rețea din 15 decembrie, iar sesiunea AFM pentru iluminat public cu LED se deschide pe 23 decembrie. Wins: 57 km de A3 deschiși în două zile, investiția aprobată pentru protonoterapie la Cluj (descrisă ca aprobare de indicatori, nu ca centru construit) și finanțarea pentru proteza bionică cu feedback tactil a Origin BCI (descrisă ca finanțare, produsul nu e încă pe piață). Local Hero: satul din turtă dulce din Sânmartin pentru singura ambulanță pe 30 km. Quick Hits: permisul uitat acasă nu mai aduce amendă din 20 decembrie, Turul României revine la UCI 2.1 și strânge propuneri de traseu până pe 31 decembrie, „ministră” e cuvântul anului, iar „MĂȘTI” se deschide luni. La cererea editorului, ordinea urmează importanța, adică pozitivitatea și impactul: Green Stuff deschide ediția cu nisetrul (85/60) și Stupini (80/60), urmat de Sânmartin (90/45), apoi de Wins, unde A3 și protonoterapia (80/65) trec înaintea Origin BCI (75/35), și de Quick Hits; în fiecare secțiune, știrile sunt sortate după pozitivitate plus impact, cu relevanța pentru cititori ca departajare. Editorul a ales tema „Satul de turtă dulce”. Am verificat după selecția independentă suprapunerile cu W46–W50: am tăiat „Fjord” (apărut în W50), datele INS despre solar (W50 avea vârful de producție din 9 decembrie) și bateria Electrica (bateriile au apărut des); cele trei știri adăugate nu apar în edițiile W40–W50.",
+  "alternativesAndCuts": [
+    "Tăiate de editor la revizie: 109 Marius Stratulat (Local Heroes) și 1201 adeverința de asigurat (Wins).",
+    "Propuse editorului ca înlocuiri sau știri în plus și refuzate de el: 1623 portarul Nelu Mahalu de la Colegiul „Emil Racoviță” din Iași, 75 concertul Salvați Copiii de la Iași, 1176 superluna din 24 decembrie, 1622 salamul Poiana Mărului (al 19-lea produs IGP, protejat din 20 decembrie, dar înregistrat pe 30 noiembrie), 624/696 trenul metropolitan Mureș (finanțarea de 160 de milioane de euro vine doar din declarația primarului), 1671 pasajul Tetarom III (gata cu 16 luni înainte de termen, dar a doua știre din Cluj și al doilea drum) și 1861 A0 Nord (10 km deschiși luni, dar a doua autostradă după A3).",
+    "698 Linia de 400 kV Gutinaș–Smârdan, pusă sub tensiune de probă pe 15 decembrie, și 259 conducta de irigații de la Galați: candidați verzi verificați, dar tehnici.",
+    "1808 Pasajul Solventul din Timișoara e gata, dar abia urmează recepția, deci nu e clar când se deschide. 1326 Școala din spital: programul există deja, iar știrea e o vizită ministerială plus selecția a peste 300 de profesori.",
+    "1126 (și preluările) Amenda-record de 1,91 miliarde de euro pentru TikTok: relevantă, dar e o sancțiune europeană pentru o platformă, iar ediția are deja o schimbare de reguli.",
+    "561 „Fjord” pe lista scurtă la Oscar, 510 recordul de 900.000 de euro pentru „Pădurea de fagi” de Andreescu, 1365 bucătăria românească pe locul 24 în TasteAtlas: Quick Hits posibile; Fjord a fost tăiat pentru că a apărut în W50.",
+    "713/729/853/857 Dreptul la deconectare și interdicția concedierii de către algoritmi: doar propunere a Comisiei Europene și temă legislativă de muncă, nu vibe-ul cerut de editor.",
+    "Teme excluse după preferințele editorului: salariul minim de 4.600 de lei, indexarea pensiilor și alocațiilor și ordonanța „trenuleț” (fiscal/austeritate), rezidențiatul (953, 1286, 1853) și influencerii."
+  ],
+  "sourceLimitations": "Toate cele 11 știri au verificare pe sursa completă, nu doar pe RSS. Limitele care contează: (1) La verificarea feedurilor, Europa Liberă a dat 0 articole utilizabile, iar start-up.ro a răspuns cu 502; articolul start-up.ro despre Origin BCI a fost totuși citit direct. (2) AFM: datele vin din informarea AFM preluată de presă, ghidul nu a fost citit direct. (3) Brașov: „cel mai mare parc solar deținut de o municipalitate” e afirmația primăriei. (4) Sturionii: datele despre reproducere sunt declarații ale cercetătorilor, nu un studiu publicat, iar sursa nu spune că toți cei 25.000 de puieți vin de la stația plutitoare. (5) Legea 230/2026 e confirmată de Digi24 și alte publicații cu număr de decret și de Monitor, dar PDF-ul Monitorului nu a fost descărcat direct. (6) Origin BCI: finanțarea și descrierea protezei vin din comunicatul firmei; timpul de reparație de zece minute e afirmația ei, iar produsul nu are încă certificările pentru piață. (7) Turul României: categoria UCI 2.1 permite echipe WorldTour, dar participarea lor nu e confirmată. (8) „MĂȘTI”: datele vin din comunicatul Muzeului Satului preluat de Agerpres; programul de vizitare din comunicat e ambiguu, așa că nu apare în copy.",
+  "spotChecks": [
+    {
+      "index": 12,
+      "notes": "Respins corect: pana Facebook/Instagram/WhatsApp e o defecțiune trecătoare, relevantă pe moment, dar fără nimic pozitiv sau durabil pentru cititori."
+    },
+    {
+      "index": 150,
+      "notes": "Respins corect: inflația coborâtă ușor la 6,7% rămâne cea mai mare din UE; scorul de impact 45 e corect, dar e o cifră macro care nu schimbă nimic concret pentru cititor săptămâna asta."
+    },
+    {
+      "index": 196,
+      "notes": "Candidat păstrat, dar tăiat la selecție: datele INS cu producție solară în creștere sunt reale, însă W50 a avut deja știrea vârfului de producție regenerabilă; Brașovul oferă un exemplu concret în locul unei statistici."
+    },
+    {
+      "index": 300,
+      "notes": "Respins corect: primarul din Miercurea Nirajului arestat pentru ultraj e o știre penală, blocată oricum de regula editorială pentru crime."
+    },
+    {
+      "index": 454,
+      "notes": "Respins corect: cei 50.000 de profesori fără prima de carieră activată sunt o problemă administrativă negativă, nu o veste bună."
+    },
+    {
+      "index": 491,
+      "notes": "Candidat păstrat, nefolosit: recuperarea telefoanelor vechi și a bateriilor uzate pentru materii prime critice e o propunere a Comisiei, utilă pentru economia circulară, dar încă la stadiu de propunere."
+    },
+    {
+      "index": 561,
+      "notes": "Candidat cu scor mare (80/30/60), tăiat după verificarea istoricului: „Fjord” a apărut în W50 cu nominalizările la Globurile de Aur, deci a doua săptămână la rând ar fi repetitivă."
+    },
+    {
+      "index": 700,
+      "notes": "Candidat corect ca știre, tăiat: bateria Electrica de 69,93 MWh de la Fântânele e utilă rețelei, dar bateriile au apărut în patru din ultimele șase ediții."
+    },
+    {
+      "index": 730,
+      "notes": "Candidat cu scoruri modeste (60/20/35), nefolosit: primul loc european al unui elev din Sascut e o reușită școlară punctuală, tipul de știre pe care editorul a cerut să o evităm."
+    },
+    {
+      "index": 853,
+      "notes": "Candidat păstrat pentru relevanță (65/55/70), tăiat: dreptul la deconectare e doar propus de Comisie și ține de legislația muncii, deci nu are stadiul și tonul potrivite."
+    },
+    {
+      "index": 938,
+      "notes": "Respins corect: testele turbinei pe gaz de la Mintia aduc capacitate, dar sunt infrastructură fosilă și nu au loc în Green Stuff."
+    },
+    {
+      "index": 1138,
+      "notes": "Respins corect: repornirea minelor de cărbune e prezentată ca „victorie”, dar contrazice tranziția energetică; scor de pozitivitate scăzut justificat."
+    },
+    {
+      "index": 1224,
+      "notes": "Respins corect: cele 17.300 de deșeuri găsite pe plajele de la litoral descriu o problemă, nu o soluție, chiar dacă monitorizarea ecologiștilor e utilă."
+    },
+    {
+      "index": 1286,
+      "notes": "Respins corect: repartiția pe locuri suplimentare la rezidențiat e exact subiectul pe care editorul l-a exclus în W49."
+    },
+    {
+      "index": 1601,
+      "notes": "Candidat duplicat al 1673: ProTV și Economedia descriu aceeași lege; am ales Economedia, cu citatul Agerpres, plus confirmarea Digi24 cu numărul legii și al Monitorului."
+    },
+    {
+      "index": 1832,
+      "notes": "Candidat ușor (70/10/40), nefolosit: herghelia de cai liberi de pe DN57B e un moment frumos de natură, dar fără context verificat despre statutul cailor; nu înlocuiește o știre verde concretă."
+    }
+  ]
+}

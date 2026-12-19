@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-19T09:26:47.433Z",
+  "weekId": "2026-W51",
+  "stage": "editor-approved",
+  "authorization": "Perfect. Lock it in.",
+  "approvedBy": "user_01KAR8T4PDCMSD831TGZX0PZHP",
+  "approvedFrom": "[TEST] email 01a28d9b-6d5a-7525-83fa-988524b54f36 of editor-revision-3, sent 2026-12-19T09:21:43.944Z",
+  "proofHash": "8aaa1aa25580d3ec0e34d51e821b30fa6e310a2e0a1dc1d85eb099ed889b884f",
+  "approvedDraftHash": "50c50659cf03aa8019900f1178d8e3658c3f8407a3b047a440c2f38b64d47649",
+  "deliverySha256": "9a7b7d31c4d66758b12098bbb77c3d03410bb0a03740b2c889fad047aa97fa71",
+  "firstSection": "green-stuff",
+  "selected": 11,
+  "categoryCounts": {
+    "local-heroes": 1,
+    "wins": 3,
+    "green-stuff": 3,
+    "quick-hits": 4
+  },
+  "theme": {
+    "id": "satul-de-turta-dulce",
+    "name": "Satul de turtă dulce",
+    "headerUrl": "https://goodbrief.ro/email/themes/2026-W51/satul-de-turta-dulce-7138a4eb.gif",
+    "garland": "✧ ✦ ✧ ✦ ✧",
+    "publicHeader": "public/email/themes/2026-W51/satul-de-turta-dulce-7138a4eb.gif"
+  },
+  "expectedScheduledAt": "2026-12-21T07:00:00.000Z",
+  "subscriberHtmlMatchesTestedNewsletter": true,
+  "subscriberCopyMatchesTestedProof": true,
+  "originalAssessmentAndEmailReceiptsPreserved": true
+}

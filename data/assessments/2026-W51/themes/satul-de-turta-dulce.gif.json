@@ -1,0 +1,19 @@
+{
+  "output": "data/assessments/2026-W51/themes/satul-de-turta-dulce.gif",
+  "width": 512,
+  "height": 341,
+  "frames": 12,
+  "sourceFrames": 12,
+  "top": 88,
+  "colours": 128,
+  "lossy": 30,
+  "posterColor": "#c9a37b",
+  "movingShare": 0.306,
+  "bytes": 163230,
+  "firstFrameBytes": 33736,
+  "budget": {
+    "maxBytes": 300000,
+    "maxFirstBytes": 100000
+  },
+  "withinBudget": true
+}

@@ -1,0 +1,84 @@
+{
+  "assessments": [
+    {
+      "index": 1912,
+      "positivity": 10,
+      "impact": 2,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Procesul Oklahomei pentru dosarele Epstein e politică americană.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "6c81af6be718d47acfcd20a297cf4a3deac8c563ea013fb7ce157dad5263a0a9"
+    },
+    {
+      "index": 1913,
+      "positivity": 0,
+      "impact": 10,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Bilanțul de 16 morți din Serbia e o tragedie.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "a33e660897b08567dc2c1b92a53d6f3d19309f79fff3498f79758a43377db0b8"
+    },
+    {
+      "index": 1914,
+      "positivity": 40,
+      "impact": 2,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Comutarea posibilă a pedepselor în California e justiție străină.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "005ec6141e724836a6d01fa472806a01b463f6a1ecf6c764e31dc759f34b3d02"
+    },
+    {
+      "index": 1915,
+      "positivity": 0,
+      "impact": 2,
+      "audienceRelevance": 10,
+      "decision": "reject",
+      "judgment": "Condamnarea lui Luigi Mangione e o crimă americană.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "b8f663a98de731b90685c16ab53367e2b455e1008748f9230b9f6518852d94ae"
+    },
+    {
+      "index": 1916,
+      "positivity": 20,
+      "impact": 10,
+      "audienceRelevance": 5,
+      "decision": "reject",
+      "judgment": "Ultimul buget al erei Macron e politică franceză.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "8214cdf668ccc06b16fe4dfdfabc861163f918ef0dfa074dc7753fd83cdc474a"
+    },
+    {
+      "index": 1917,
+      "positivity": 45,
+      "impact": 2,
+      "audienceRelevance": 20,
+      "decision": "reject",
+      "judgment": "Câștigătoarea Vocea României 2026 e divertisment TV.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "469030ebb52aa5fe546fb3e8166d60af967dd692115455b3a456cf8adce62cb2"
+    },
+    {
+      "index": 1918,
+      "positivity": 30,
+      "impact": 5,
+      "audienceRelevance": 25,
+      "decision": "reject",
+      "judgment": "Materialul despre deciziile financiare de final de an e conținut promoțional.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "1c2921ffa24efceef63334e0722fa355febd19240c4f3a1ecc9b5200516b55f8"
+    },
+    {
+      "index": 1919,
+      "positivity": 35,
+      "impact": 10,
+      "audienceRelevance": 30,
+      "decision": "reject",
+      "judgment": "Articolul despre datele personale online e explicativ generic.",
+      "assessedAt": "2026-12-19T06:27:20.200Z",
+      "fingerprint": "f1e5b1a21b4e141c4d1f1c9d20cb67474c73d0e96597dbda7c8b3c73636ad7e9"
+    }
+  ]
+}
