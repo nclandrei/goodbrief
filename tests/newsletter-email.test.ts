@@ -100,8 +100,8 @@ test('a chosen theme restyles the delivered email and changes its delivery hash'
   assert.match(themed.html, /<img src="https:\/\/goodbrief\.ro\/email\/themes\/2099-W50\/roata-de-foc-0123abcd\.gif" alt="Roata &quot;GB&quot; coboară dealul" width="600" height="400"/);
   assert.doesNotMatch(themed.html, /logo\.png|#3d5f46|#f5f1eb/);
   assert.match(themed.html, /<h2 style="[^"]*color: #9c2f12;/);
-  // The edition's sign-off is the only wish: the themed footer opens straight on the site link.
-  assert.match(themed.html, /background-color: #1d1a3a; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 8px 0; font-size: 14px; color: #f8d9a0;">\s*Good Brief/);
+  // The edition's sign-off is the only wish: the themed footer opens straight on the subscribe link.
+  assert.match(themed.html, /background-color: #1d1a3a; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 6px 0; font-size: 13px; color: #f8d9a0;[^"]*">\s*Primit de la un prieten\?/);
   assert.match(plain.html, /logo\.png/);
 });
 
@@ -115,8 +115,8 @@ test('a holiday look animates its header where CSS runs and falls back to its GI
   const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
   const christmas = buildNewsletterEmail({ ...draft, theme: getHolidayTheme('mos-craciun') });
   assert.doesNotMatch(christmas.html, /logo\.png/);
-  // The edition's sign-off is the only wish: the footer band opens straight on the site link.
-  assert.match(christmas.html, /background-color: #22306e; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 8px 0; font-size: 14px;/);
+  // The edition's sign-off is the only wish: the footer band opens straight on the subscribe link.
+  assert.match(christmas.html, /background-color: #22306e; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 6px 0; font-size: 13px;[^"]*">\s*Primit de la un prieten\?/);
 
   // Gmail and Outlook drop the @supports block: the GIF must show and the scene and particles must stay hidden.
   assert.match(christmas.html, /<img class="gb-gif" src="https:\/\/goodbrief\.ro\/email\/themes\/holiday\/mos-craciun\/header\.gif"/);

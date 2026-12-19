@@ -6,7 +6,7 @@
 export const SITE_URL = 'https://goodbrief.ro';
 
 /** Links placed in the email itself. */
-export const EMAIL_CHANNELS = ['top', 'end', 'forward'] as const;
+export const EMAIL_CHANNELS = ['middle', 'end', 'forward'] as const;
 /** Links a reader sends to someone else from the share page. */
 export const SHARE_CHANNELS = ['link', 'whatsapp', 'facebook', 'telegram', 'linkedin', 'x', 'email', 'app'] as const;
 

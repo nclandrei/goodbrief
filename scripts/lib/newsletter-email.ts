@@ -110,12 +110,27 @@ export function renderNewsletterHtml(
   // A holiday scene plays in CSS where it can; its header GIF, lazy so iOS Mail never
   // fetches it while hidden, stands in for Gmail and Outlook.
   const scene = theme?.scene as HolidaySceneId | undefined;
-  // A pale tint of the accent (12% over white) for the top Share pill, so it follows the theme.
-  // The pill and the story count share one fixed 32px line, so their texts share a baseline
-  // and the pill text sits centred whatever font the mail app uses.
-  const pillColor = '#' + [1, 3, 5]
-    .map((i) => Math.round(parseInt(brandGreen.slice(i, i + 2), 16) * 0.12 + 255 * 0.88).toString(16).padStart(2, '0'))
+  // The share card is a pale tint of the accent (10% over white), so it follows the theme.
+  const cardColor = '#' + [1, 3, 5]
+    .map((i) => Math.round(parseInt(brandGreen.slice(i, i + 2), 16) * 0.1 + 255 * 0.9).toString(16).padStart(2, '0'))
     .join('');
+  // One card, shown between the stories and again after the sign-off. The button keeps a
+  // fixed 44px line so its text sits centred whatever font the mail app uses.
+  const shareCard = (question: string, channel: 'middle' | 'end') => `
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" bgcolor="${cardColor}" style="padding: 22px 20px; border-radius: 12px; background-color: ${cardColor};">
+                    <p style="margin: 0 0 14px 0; font-size: 16px; font-weight: 600; color: ${darkText}; line-height: 1.4;">${question}</p>
+                    <table role="presentation" cellpadding="0" cellspacing="0" align="center">
+                      <tr>
+                        <td height="44" bgcolor="${brandGreen}" style="height: 44px; padding: 0 26px; border-radius: 22px; background-color: ${brandGreen}; white-space: nowrap;">
+                          <a href="${trackedLink(weekId, channel)}" style="display: block; color: #ffffff; font-size: 15px; line-height: 42px; font-weight: 600; text-decoration: none;">Trimite-l unui prieten</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>`;
 
   const sectionConfig: Record<
     ArticleCategory,
@@ -168,6 +183,73 @@ export function renderNewsletterHtml(
     grouped['green-stuff'].length +
     grouped['quick-hits'].length;
 
+  const sections = getNewsletterSectionOrder(firstSection).map(category => renderSection(category, grouped[category]));
+  if (sharing) {
+    // The middle card goes after the section break nearest the middle story, never inside a section.
+    const order = getNewsletterSectionOrder(firstSection);
+    let seen = 0;
+    let best: { index: number; distance: number } | undefined;
+    order.forEach((category, index) => {
+      seen += grouped[category].length;
+      const distance = Math.abs(seen - articleCount / 2);
+      if (grouped[category].length > 0 && seen < articleCount && (!best || distance < best.distance)) best = { index, distance };
+    });
+    if (best) {
+      sections[best.index] += `
+      <tr>
+        <td style="padding: 20px 0 8px 0;">${shareCard('Îți place ce citești?', 'middle')}
+        </td>
+      </tr>`;
+    }
+  }
+
+  const ending = sharing ? `
+          <!-- Sign-off -->
+          <tr>
+            <td style="padding: 24px 24px 32px 24px;">
+              <hr style="border: none; border-top: 1px solid ${lightGray}; margin: 0 0 24px 0;">
+              <p style="margin: 0 0 24px 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
+                ${copy.signOff}
+              </p>${shareCard('Ți-a plăcut ediția?', 'end')}
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" style="padding: 20px 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">
+              <p style="margin: 0 0 6px 0; font-size: 13px; color: ${footerText}; line-height: 1.5;">
+                Primit de la un prieten? <a href="${trackedLink(weekId, 'forward')}" style="color: ${footerLink}; font-weight: 600;">Abonează-te gratuit</a>
+              </p>
+              <p style="margin: 0; font-size: 12px; color: ${footerText}; line-height: 1.5;">
+                <a href="https://goodbrief.ro" style="color: ${footerText};">goodbrief.ro</a> · <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: ${footerText};">Dezabonare</a>
+              </p>
+            </td>
+          </tr>` : /* Editions before sharing keep the ending their editor approved. */ `
+          <!-- Sign-off -->
+          <tr>
+            <td style="padding: 24px;">
+              <hr style="border: none; border-top: 1px solid ${lightGray}; margin: 0 0 24px 0;">
+              <p style="margin: 0 0 16px 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
+                ${copy.signOff}
+              </p>
+              <p style="margin: 0; font-size: 14px; color: ${grayText}; line-height: 1.6;">
+                Ai o poveste bună? Reply la acest email sau scrie-ne la <a href="mailto:hello@goodbrief.ro" style="color: ${brandGreen};">hello@goodbrief.ro</a>.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">
+              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${footerText};">
+                Good Brief · <a href="https://goodbrief.ro" style="color: ${footerLink};">goodbrief.ro</a>
+              </p>
+              <p style="margin: 0; font-size: 12px; color: ${footerText};">
+                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: ${footerText};">Unsubscribe</a>
+              </p>
+            </td>
+          </tr>`;
+
   return `
 <!DOCTYPE html>
 <html lang="ro">
@@ -208,24 +290,10 @@ export function renderNewsletterHtml(
               </p>
               <p style="margin: 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
                 ${copy.intro}
-              </p>${sharing ? `
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top: 12px;">
-                <tr>
-                  <td valign="middle" style="padding-top: 3px; font-size: 14px; line-height: 29px; color: ${grayText};">${articleCount} știri, sub 5 minute.</td>
-                  <td valign="middle" align="right">
-                    <table role="presentation" cellpadding="0" cellspacing="0" align="right">
-                      <tr>
-                        <td height="32" bgcolor="${pillColor}" style="height: 32px; padding: 0 16px; border-radius: 16px; background-color: ${pillColor}; white-space: nowrap;">
-                          <a href="${trackedLink(weekId, 'top')}" style="display: block; padding-top: 3px; color: ${brandGreen}; font-size: 14px; line-height: 29px; font-weight: 600; text-decoration: none;">Distribuie</a>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>` : `
+              </p>
               <p style="margin: 12px 0 0 0; font-size: 14px; color: ${grayText};">
                 ${articleCount} știri, sub 5 minute.
-              </p>`}
+              </p>
             </td>
           </tr>
 
@@ -233,52 +301,11 @@ export function renderNewsletterHtml(
           <tr>
             <td style="padding: 0 24px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-                ${getNewsletterSectionOrder(firstSection).map(category => renderSection(category, grouped[category])).join('\n                ')}
+                ${sections.join('\n                ')}
               </table>
             </td>
           </tr>
-
-          <!-- Sign-off -->
-          <tr>
-            <td style="padding: 24px;">
-              <hr style="border: none; border-top: 1px solid ${lightGray}; margin: 0 0 24px 0;">
-              <p style="margin: 0 0 16px 0; font-size: 16px; color: ${darkText}; line-height: 1.6;">
-                ${copy.signOff}
-              </p>${sharing ? `
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin: 8px 0 24px 0;">
-                <tr>
-                  <td align="center" style="padding: 24px 16px; background-color: ${pageBackground}; border-radius: 8px;">
-                    <p style="margin: 0 0 14px 0; font-size: 16px; font-weight: 600; color: ${darkText}; line-height: 1.5;">Știi pe cineva căruia i-ar plăcea Good Brief?</p>
-                    <table role="presentation" cellpadding="0" cellspacing="0" align="center">
-                      <tr>
-                        <td align="center" bgcolor="${brandGreen}" style="border-radius: 6px;">
-                          <a href="${trackedLink(weekId, 'end')}" style="display: inline-block; padding: 12px 28px; border-radius: 6px; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none;">Distribuie Good Brief</a>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${grayText}; line-height: 1.6;">
-                Ai primit acest email de la un prieten? <a href="${trackedLink(weekId, 'forward')}" style="color: ${brandGreen}; font-weight: 600;">Abonează-te gratuit</a>
-              </p>` : ''}
-              <p style="margin: 0; font-size: 14px; color: ${grayText}; line-height: 1.6;">
-                Ai o poveste bună? Reply la acest email sau scrie-ne la <a href="mailto:hello@goodbrief.ro" style="color: ${brandGreen};">hello@goodbrief.ro</a>.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Footer -->
-          <tr>
-            <td align="center" style="padding: 24px; background-color: ${theme?.palette.band ?? '#f9fafb'}; border-radius: 0 0 8px 8px;">
-              <p style="margin: 0 0 8px 0; font-size: 14px; color: ${footerText};">
-                Good Brief · <a href="https://goodbrief.ro" style="color: ${footerLink};">goodbrief.ro</a>
-              </p>
-              <p style="margin: 0; font-size: 12px; color: ${footerText};">
-                <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color: ${footerText};">Unsubscribe</a>
-              </p>
-            </td>
-          </tr>
+${ending}
         </table>
       </td>
     </tr>

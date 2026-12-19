@@ -28,17 +28,28 @@ const theme: NewsletterTheme = {
   palette: { page: '#fafafa', accent: '#b22234', band: '#eeeeee', bandText: '#333333' },
 } as NewsletterTheme;
 
-test('editions from W51 carry the three sharing links in the theme accent; earlier ones carry none', () => {
-  const html = buildNewsletterEmail(draft('2026-W51', theme)).html;
-  for (const channel of ['top', 'forward']) {
-    assert.match(html, new RegExp(`href="https://goodbrief\\.ro/r/2026-W51/${channel}" style="[^"]*#b22234`));
-  }
-  assert.match(html, /bgcolor="#b22234"[^>]*>\s*<a href="https:\/\/goodbrief\.ro\/r\/2026-W51\/end"/);
-  assert.doesNotMatch(html, /#3d5f46/, 'a themed edition must not fall back to the default green');
-  assert.match(html, /Distribuie Good Brief/);
-  assert.match(html, /Ai primit acest email de la un prieten\?/);
+test('editions from W51 put one tinted share card between the stories and one after the sign-off; earlier ones carry none', () => {
+  // 1 local hero, 4 wins, 3 green, 2 quick hits: the break nearest the middle (story 5 of 10) is after Wins.
+  const counts = { 'local-heroes': 1, wins: 4, 'green-stuff': 3, 'quick-hits': 2 };
+  const selected = Object.entries(counts).flatMap(([category, count]) =>
+    Array.from({ length: count }, (_, i) => ({ id: `${category}-${i}`, sourceName: 'Sursă', title: `${category} ${i}`, url: 'https://example.com/a', summary: 'Rezumat.', category }))
+  );
+  const html = buildNewsletterEmail({ ...draft('2026-W51', theme), selected } as NewsletterDraft).html;
 
-  assert.doesNotMatch(buildNewsletterEmail(draft('2026-W50')).html, /\/r\/|Distribuie/);
+  const middle = html.indexOf('/r/2026-W51/middle');
+  assert.ok(html.lastIndexOf('wins 3') < middle && middle < html.indexOf('GREEN STUFF'), 'the middle card sits between Wins and Green Stuff');
+  const ending = html.slice(html.indexOf('<!-- Sign-off -->'));
+  assert.match(ending, /^[\s\S]*Pe curând\.[\s\S]*\/r\/2026-W51\/end[\s\S]*\/r\/2026-W51\/forward[\s\S]*Dezabonare</);
+  for (const channel of ['middle', 'end']) {
+    assert.equal(html.split(`/r/2026-W51/${channel}"`).length - 1, 1, channel);
+    assert.match(html, new RegExp(`bgcolor="#b22234"[^>]*>\\s*<a href="https://goodbrief\\.ro/r/2026-W51/${channel}"[^>]*>Trimite-l unui prieten<`));
+  }
+  assert.doesNotMatch(html, /#3d5f46/, 'a themed edition must not fall back to the default green');
+  assert.doesNotMatch(html, /Distribuie|poveste bună|hello@goodbrief\.ro|Unsubscribe/);
+
+  // A one-section edition has no break to put a card in, so only the closing card remains.
+  assert.doesNotMatch(buildNewsletterEmail(draft('2026-W51', theme)).html, /\/middle"/);
+  assert.doesNotMatch(buildNewsletterEmail(draft('2026-W50')).html, /\/r\/|Trimite-l/);
 });
 
 test('a shared link points at the archive page publish-issue writes for that week', () => {

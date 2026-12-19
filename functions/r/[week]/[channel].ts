@@ -28,7 +28,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env, params }) =>
   }
 
   let target: URL;
-  if (channel === 'top' || channel === 'end') {
+  if (channel === 'middle' || channel === 'end') {
     target = new URL(`/distribuie?editia=${week}`, origin);
   } else if (channel === 'forward') {
     target = new URL(`/?utm_source=forward&utm_medium=email&utm_campaign=${week}#subscribe`, origin);
