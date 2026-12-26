@@ -73,7 +73,7 @@ export function Newsletter({
       <Preview>{previewText}</Preview>
       <Body style={styles.body}>
         <Container style={styles.container}>
-          <Header />
+          <Header showTagline={false} />
           <Intro greeting={greeting} introText={introText} />
 
           {sections.map(

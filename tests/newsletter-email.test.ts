@@ -97,12 +97,23 @@ test('a chosen theme restyles the delivered email and changes its delivery hash'
   const themed = buildNewsletterEmail({ ...draft, theme });
   assert.notEqual(themed.deliverySha256, plain.deliverySha256);
   assert.equal(buildNewsletterEmail({ ...draft, theme }).deliverySha256, themed.deliverySha256);
+  assert.match(themed.html, /✦ ✧ ✦[\s\S]*Bună dimineața!/);
   assert.match(themed.html, /<img src="https:\/\/goodbrief\.ro\/email\/themes\/2099-W50\/roata-de-foc-0123abcd\.gif" alt="Roata &quot;GB&quot; coboară dealul" width="600" height="400"/);
   assert.doesNotMatch(themed.html, /logo\.png|#3d5f46|#f5f1eb/);
   assert.match(themed.html, /<h2 style="[^"]*color: #9c2f12;/);
   // The edition's sign-off is the only wish: the themed footer opens straight on the subscribe link.
   assert.match(themed.html, /background-color: #1d1a3a; border-radius: 0 0 8px 8px;">\s*<p style="margin: 0 0 6px 0; font-size: 13px; color: #f8d9a0;[^"]*">\s*Primit de la un prieten\?/);
   assert.match(plain.html, /logo\.png/);
+});
+
+test('from W52 the newsletter goes straight from the artwork or logo to the greeting', () => {
+  const draft = makeDraft(TARGET_SELECTED_ARTICLE_COUNT);
+  for (const look of [undefined, theme, getHolidayTheme('new-year')]) {
+    const render = (weekId: string) => buildNewsletterEmail({ ...draft, weekId, theme: look }).html;
+    assert.match(render('2026-W51'), /Vești bune din România/);
+    assert.doesNotMatch(render('2026-W52'), /Vești bune din România/);
+    assert.doesNotMatch(render('2027-W01'), /Vești bune din România/);
+  }
 });
 
 test('a theme must use an image hosted on goodbrief.ro and valid colours', () => {

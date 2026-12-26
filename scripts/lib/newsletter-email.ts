@@ -107,6 +107,9 @@ export function renderNewsletterHtml(
   const pageBackground = theme?.palette.page ?? '#f5f1eb';
   const footerText = theme?.palette.bandText ?? grayText;
   const footerLink = theme?.palette.bandText ?? brandGreen;
+  // Keep previously delivered HTML byte-for-byte intact for its approval lock.
+  const legacyTagline = compareWeekIds(weekId, '2026-W52') < 0 ? `
+              <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>` : '';
   // A holiday scene plays in CSS where it can; its header GIF, lazy so iOS Mail never
   // fetches it while hidden, stands in for Gmail and Outlook.
   const scene = theme?.scene as HolidaySceneId | undefined;
@@ -269,16 +272,14 @@ export function renderNewsletterHtml(
           <tr>${theme ? `
             <td align="center" style="padding: 0; background-color: ${theme.header.placeholderColor}; border-radius: 8px 8px 0 0;">
               <img ${scene ? 'class="gb-gif" ' : ''}src="${theme.header.url}" alt="${escapeThemeText(theme.header.alt)}" width="${theme.header.width}" height="${theme.header.height}" ${scene ? 'loading="lazy" ' : ''}style="display: block; width: 100%; max-width: ${theme.header.width}px; height: auto; border: 0; border-radius: 8px 8px 0 0; background-color: ${theme.header.placeholderColor};">${scene ? renderHolidayHero(scene, escapeThemeText(theme.header.alt)) : ''}
-            </td>
+            </td>${theme.garland || legacyTagline ? `
           </tr>
           <tr>
             <td align="center" style="padding: 18px 24px 8px 24px;">${theme.garland ? `
-              <p style="margin: 0 0 12px 0; font-size: 16px; color: ${brandGreen}; letter-spacing: 4px;">${escapeThemeText(theme.garland)}</p>` : ''}
-              <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>
-            </td>` : `
+              <p style="margin: ${legacyTagline ? '0 0 12px 0' : '0'}; font-size: 16px; color: ${brandGreen}; letter-spacing: 4px;">${escapeThemeText(theme.garland)}</p>` : ''}${legacyTagline}
+            </td>` : ''}` : `
             <td align="center" style="padding: 32px 24px 16px 24px;">
-              <img src="https://goodbrief.ro/logo.png" alt="Good Brief" width="120" style="display: block; margin-bottom: 8px;">
-              <p style="margin: 0; font-size: 16px; color: ${grayText};">Vești bune din România</p>
+              <img src="https://goodbrief.ro/logo.png" alt="Good Brief" width="120" style="display: block;${legacyTagline ? ' margin-bottom: 8px;' : ''}">${legacyTagline}
             </td>`}
           </tr>
 

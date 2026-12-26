@@ -18,7 +18,7 @@ const styles = {
   },
 };
 
-export function Header() {
+export function Header({ showTagline = true }: { showTagline?: boolean }) {
   return (
     <Section style={styles.section}>
       <Img
@@ -28,7 +28,7 @@ export function Header() {
         height={120}
         style={styles.logo}
       />
-      <Text style={styles.tagline}>Vești bune din România</Text>
+      {showTagline && <Text style={styles.tagline}>Vești bune din România</Text>}
     </Section>
   );
 }
