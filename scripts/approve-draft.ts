@@ -10,6 +10,9 @@
 
 import { existsSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
+import { isDeepStrictEqual } from 'node:util';
+import { readJson } from './lib/assessment-files.js';
+import { materializeIndependentDraft, type IndependentProof } from './send-independent-proof.js';
 import { lockDraftForDelivery } from './lib/draft-delivery.js';
 import { resolveProjectRoot } from './lib/project-root.js';
 import { MIN_SENDABLE_ARTICLE_COUNT } from './lib/newsletter-policy.js';
@@ -40,6 +43,23 @@ function main(): void {
     throw new Error(
       `Draft has only ${draft.selected.length} selected articles (minimum ${MIN_SENDABLE_ARTICLE_COUNT}). Add more articles before approving.`
     );
+  }
+
+  // Editorial revisions may change order or theme. Factual copy still needs a
+  // matching review, even when someone edited the draft after the Saturday proof.
+  const directory = join(rootDir, 'data', 'assessments', weekId);
+  const manifest = join(directory, 'input-manifest.json');
+  const proofPath = join(rootDir, 'data', 'orb-proofs', `${weekId}.json`);
+  const proof = existsSync(proofPath) ? readJson<IndependentProof>(proofPath) : undefined;
+  if (proof?.assessment?.version === 2 || (existsSync(manifest) && readJson<{ version?: number }>(manifest).version === 2)) {
+    if (proof?.assessment?.version !== 2) throw new Error('Missing independently reviewed proof');
+    const reviewed = materializeIndependentDraft(proof, readJson(join(directory, 'input.json')));
+    const stories = (edition: NewsletterDraft) => edition.selected.map(({ id, title, summary, url }) =>
+      ({ id, title, summary, url })).sort((a, b) => a.id.localeCompare(b.id));
+    if (reviewed.weekId !== weekId || !isDeepStrictEqual(stories(reviewed), stories(draft)) ||
+        !isDeepStrictEqual(reviewed.wrapperCopy, draft.wrapperCopy)) {
+      throw new Error('Draft differs from independent claim review; review the revised copy before approval');
+    }
   }
 
   const now = new Date().toISOString();

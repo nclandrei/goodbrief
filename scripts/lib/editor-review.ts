@@ -55,6 +55,11 @@ export function validateEditorialReview(directory: string, run: AssessmentRun): 
       decisions.reject < Math.min(3, run.assessments.filter(item => item.decision === 'reject').length)) {
     throw new Error('Manually spot-check at least 12 distinct assessments, including candidates and rejects');
   }
+  for (const row of run.review?.secondLook?.rows ?? []) {
+    if (row.verdict === 'reconsider' && !indices.has(row.index)) {
+      throw new Error(`Address independent reviewer suggestion in editorial spot checks: ${row.index}`);
+    }
+  }
   return review;
 }
 

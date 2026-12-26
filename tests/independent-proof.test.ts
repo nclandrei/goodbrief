@@ -8,13 +8,14 @@ import { join } from 'node:path';
 import { promisify } from 'node:util';
 import type { RawArticle, WeeklyBuffer } from '../scripts/types.js';
 import {
+  claimPacket,
   materializeIndependentDraft,
   renderIndependentProof,
   validateIndependentProof,
   type IndependentProof,
 } from '../scripts/send-independent-proof.js';
 import { WORKSPACE_ROOT } from './helpers.js';
-import { fingerprint, hash, startAssessment } from '../scripts/lib/amp-assessment.js';
+import { fingerprint, hash, rejectPacket, startAssessment } from '../scripts/lib/amp-assessment.js';
 import { armAssessment, continueAssessment, inspectAssessment, wakeAssessment } from '../scripts/lib/assessment-worker.js';
 
 const execFileAsync = promisify(execFile);
@@ -74,6 +75,63 @@ test('editor proof only accepts unique sourced stories from the specified raw we
   draft.selected[0].id = rawArticles[0].id;
   draft.selected[1] = { ...draft.selected[0] };
   assert.throws(() => validateIndependentProof(draft, raw), /Duplicate story/);
+});
+
+test('independent review binds the publisher capture, second look and final copy through approval', async () => {
+  const p = proof();
+  const run = p.assessment;
+  run.version = 2;
+  run.assessments[3].decision = 'reject';
+  const reviewerThread = 'T-00000000-0000-0000-0000-000000000002';
+  run.review = {
+    curatorThread: 'T-00000000-0000-0000-0000-000000000001',
+    supplements: Object.fromEntries(rawArticles.map((_, i) => [i, { error: 'Publisher unavailable at grading' }])),
+    captures: Object.fromEntries(run.sourceChecks.map(c => [c.index, { url: c.url, sourceHash: c.sourceHash, fetchedAt: c.checkedAt }])),
+  };
+  run.review.secondLook = {
+    reviewerThread, packetHash: rejectPacket(run, raw).packetHash,
+    rows: [{ index: 3, verdict: 'reconsider', notes: 'This public service opened to all residents last week.' }],
+  };
+  assert.throws(() => renderIndependentProof(p, raw), /claim review required/);
+  const packet = claimPacket(p, raw);
+  assert.doesNotMatch(JSON.stringify(packet), /positivity|judgment|caveats/);
+  run.review.facts = { reviewerThread, packetHash: packet.packetHash,
+    rows: packet.articles.map(({ index }) => ({ index, verdict: 'supported', notes: `Independent fixture check for story ${index}.`,
+      quotes: [`Synthetic full source fixture ${index}.`] })),
+    wrapper: { verdict: 'supported', notes: 'The introduction contains no unsupported claims.' } };
+  for (const mutate of [
+    (b: IndependentProof) => { b.assessment.sourceChecks[1].url = rawArticles[0].url; },
+    (b: IndependentProof) => { const c = b.assessment.sourceChecks[1]; c.sourceText = b.assessment.sourceChecks[0].sourceText; c.sourceHash = hash(c.sourceText); },
+    (b: IndependentProof) => { delete b.assessment.review!.captures[1]; },
+    (b: IndependentProof) => { b.assessment.review!.facts!.reviewerThread = 'T-00000000-0000-0000-0000-000000000003'; },
+    (b: IndependentProof) => { b.assessment.review!.facts!.rows.pop(); },
+    (b: IndependentProof) => { b.assessment.review!.facts!.rows[3].verdict = 'revise'; },
+    (b: IndependentProof) => { b.assessment.review!.facts!.rows[0].quotes = ['Synthetic full source fixture 2.']; },
+    (b: IndependentProof) => { b.selected[1].summary += ' Already delivered.'; },
+    (b: IndependentProof) => { b.wrapperCopy.intro += ' Already delivered.'; },
+  ]) {
+    const bad = structuredClone(p);
+    mutate(bad);
+    assert.throws(() => materializeIndependentDraft(bad, raw));
+  }
+  const root = mkdtempSync(join(tmpdir(), 'reviewed-copy-'));
+  const draft = materializeIndependentDraft(p, raw);
+  const approve = () => execFileAsync(process.execPath, ['--import', 'tsx', join(WORKSPACE_ROOT, 'scripts/approve-draft.ts'), '--week', weekId],
+    { env: { ...process.env, GOODBRIEF_ROOT_DIR: root } });
+  try {
+    for (const folder of ['drafts', 'orb-proofs', `assessments/${weekId}`]) mkdirSync(join(root, 'data', folder), { recursive: true });
+    writeFileSync(join(root, 'data', 'assessments', weekId, 'input.json'), JSON.stringify(raw));
+    writeFileSync(join(root, 'data', 'orb-proofs', `${weekId}.json`), JSON.stringify(p));
+    const path = join(root, 'data', 'drafts', `${weekId}.json`);
+    draft.selected.reverse();
+    writeFileSync(path, JSON.stringify(draft));
+    await approve();
+    assert.ok(JSON.parse(readFileSync(path, 'utf8')).deliveryLock);
+    draft.selected[0].title += ' Unchecked claim';
+    writeFileSync(path, JSON.stringify(draft));
+    await assert.rejects(approve(), /differs from independent claim review/);
+    assert.equal(JSON.parse(readFileSync(path, 'utf8')).deliveryLock, undefined);
+  } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
 test('proof renders scores and escapes untrusted news copy', () => {

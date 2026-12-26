@@ -30,11 +30,11 @@ GitHub fetches the configured RSS feeds every six hours. Amp starts Saturday at
 verify finalists, select a varied edition and send the editor one scored proof.
 The goal is review by Saturday lunch. No separate `[TEST]` email is automatic.
 
-Amp authors every eligible article's three scores, decision and Romanian
-judgment. Code only checks coverage, fingerprints, explicit exclusions,
-full-source evidence, archive freshness and the editor handoff. It never invents
-missing judgments or calls another assessment model. These guards detect missing
-or inconsistent work; they cannot prove that a factual judgment is true.
+The curator authors every eligible article's three scores, decision and Romanian
+judgment. A separate Astra 6.3 High orb reviews a blind sample of rejects and
+checks the proposed reader copy against the publisher texts. Code retrieves
+evidence and checks coverage and consistency. It never assigns grades. Thread IDs
+and matching quotes are audit records, not proof of authorship or factual truth.
 
 Each edition lives in `data/assessments/YYYY-WXX/`. The same orb resumes that
 checkpoint after an interruption, rather than starting over or consulting a
@@ -73,16 +73,17 @@ for Monday 09:00 Europe/Bucharest; website publication waits for confirmed deliv
 For a standalone experiment, initialize a new run from raw JSON:
 
 ```bash
-npm run assess-news -- init /tmp/assessment data/raw/2026-W43.json
+npm run assess-news -- init /tmp/assessment data/raw/2026-W43.json T-<curator-thread-uuid>
 npm run assess-news -- page /tmp/assessment
 ```
 
 `init` freezes the snapshot, its SHA-256 fingerprint, per-row fingerprints and a
 UTC cutoff. Only malformed required fields/dates, repeated IDs, future timestamps
 and publication older than the rolling 14-day ingestion window are explicitly
-excluded. Negative stories are assessed, not filtered out. Empty excerpts remain
-eligible, with that evidence limitation noted. Record acquisition and setup time
-separately from assessment time when benchmarking.
+excluded. New runs supplement eligible excerpts under 60 characters or identical
+to the title with up to 800 characters of publisher text. `page` includes the
+supplement or an `excerptError` without changing raw data or dropping rows.
+`check` reports the count and failed indices. Existing v1 proofs remain readable.
 
 Batch JSON has `assessments` and/or `sourceChecks` arrays, defined in
 `scripts/lib/amp-assessment.ts`. Each assessment contains its raw `index`,
@@ -91,11 +92,21 @@ Batch JSON has `assessments` and/or `sourceChecks` arrays, defined in
 next 25 missing rows; an optional offset is within the remaining rows. Invalid
 imports preserve the previous checkpoint. There is one writer per run.
 
-Persist finalist full sources and retrieval metadata, then record the source URL,
-full `sourceText`, `sourceHash` (`hash(sourceText)`), UTC `checkedAt`, claims,
-caveats and `verified`/`unverified` verdict. The latest check controls eligibility.
-An RSS excerpt is not full-source verification. Follow `AGENTS.md` for primary
-sources, event dates, laws and publisher-access fallbacks.
+After coverage, `rejects <run>` writes `rejects.json` in input order without
+scores or judgments. It samples up to 24 high-scoring rejects by sum of the three
+scores, reserving up to eight slots for weak RSS excerpts. Follow `AGENTS.md`
+for the reviewer transfer and response formats. A `reconsider` verdict allows
+source checking and selection without rewriting the original decision.
+
+`source <run> <index> ...` captures the original publisher text in
+`sources/<index>.json`. Read it before importing `sourceChecks` with that index,
+URL, `sourceText`, `sourceHash`, UTC `checkedAt`, claims, caveats and a
+`verified`/`unverified` verdict. The latest check controls eligibility.
+`claims <run>` exports `claims.json` from `proposal.json` and the checked
+sources. Import each response with `rejects|claims <run> <file> <reviewer-thread-id>`.
+Missing, stale or unsupported reviews block staging and completion. Approval
+checks the draft's copy and URLs against the reviewed proof, allowing reordering
+and theme changes. Keep the original run and receipts intact on revisions.
 
 `check` exits nonzero with exact missing indices for incomplete coverage.
 `audit` flags repeated six-word phrases; manually examine them and varied

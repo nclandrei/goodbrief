@@ -13,7 +13,7 @@ import {
 } from './lib/resend-email.js';
 import { buildNewsletterEmail } from './lib/newsletter-email.js';
 import { getNewsletterSectionOrder, MAX_SENDABLE_ARTICLE_COUNT, MIN_SENDABLE_ARTICLE_COUNT } from './lib/newsletter-policy.js';
-import { hash, validateAssessedSelection, type AssessmentRun } from './lib/amp-assessment.js';
+import { hash, validateAssessedSelection, validateReviewRows, type AssessmentRun } from './lib/amp-assessment.js';
 import { readJson, saveAssessmentJson } from './lib/assessment-files.js';
 import type { EditorEmailReceipt } from './lib/editor-review.js';
 import { addThemeSwitcher, hashThemeOptions, loadThemeOptions, type ThemeOption } from './lib/theme-switcher.js';
@@ -74,7 +74,9 @@ function escapeHtml(value: string): string {
   })[char]!);
 }
 
-export function validateIndependentProof(proof: IndependentProof, raw: WeeklyBuffer): void {
+// The reviewer sees the exact reader copy and publisher evidence, never the curator's
+// scores, source verdicts or rationale. Rebuild this packet at every proof gate.
+export function claimPacket(proof: IndependentProof, raw: WeeklyBuffer) {
   if (proof.weekId !== raw.weekId || !/^\d{4}-W\d{2}$/.test(proof.weekId)) {
     throw new Error('Proof and raw news must have the same valid week ID');
   }
@@ -117,11 +119,34 @@ export function validateIndependentProof(proof: IndependentProof, raw: WeeklyBuf
   if (!proof.generatedAt?.endsWith('Z') || !Number.isFinite(Date.parse(proof.generatedAt)) || Date.parse(proof.generatedAt) < latestEvidence || Date.parse(proof.generatedAt) > Date.now()) {
     throw new Error('Proof timestamp must follow assessment and source checks');
   }
-  for (const article of proof.selected) {
+  const articles = proof.selected.map(article => {
     const index = raw.articles.findIndex(source => source.id === article.id);
     const assessment = proof.assessment.assessments.find(item => item.index === index)!;
     if ((['positivity', 'impact', 'audienceRelevance'] as const).some(key => article[key] !== assessment[key])) {
       throw new Error(`Proof scores differ from assessment: ${article.id}`);
+    }
+    const { url, sourceText } = proof.assessment.sourceChecks.filter(c => c.index === index).at(-1)!;
+    return { index, title: article.title, summary: article.summary, url, sourceText };
+  });
+  const packet = { weekId: proof.weekId, wrapperCopy: proof.wrapperCopy, articles };
+  return { ...packet, packetHash: hash(packet) };
+}
+
+export function validateIndependentProof(proof: IndependentProof, raw: WeeklyBuffer): void {
+  const packet = claimPacket(proof, raw);
+  const review = proof.assessment.review;
+  if (!review) return; // Historical, already frozen v1 assessments.
+  if (!review.facts) throw new Error('Independent claim review required');
+  validateReviewRows(packet, review.facts);
+  const { rows, wrapper } = review.facts;
+  if (wrapper?.verdict !== 'supported' || typeof wrapper.notes !== 'string' || wrapper.notes.trim().length < 30) {
+    throw new Error('Independent review must support the wrapper copy');
+  }
+  for (const row of rows) {
+    const article = packet.articles.find(a => a.index === row.index)!;
+    if (row.verdict !== 'supported' || !Array.isArray(row.quotes) || !row.quotes.length ||
+        row.quotes.some(q => typeof q !== 'string' || q.trim().length < 20 || !article.sourceText.includes(q))) {
+      throw new Error(`Unsupported claim or missing publisher quote: ${row.index}`);
     }
   }
 }

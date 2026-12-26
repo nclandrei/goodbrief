@@ -3,14 +3,15 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { auditJudgments, fingerprint, hash, startAssessment, validateAssessment, type AssessmentRun } from './lib/amp-assessment.js';
+import { auditJudgments, fingerprint, gradingArticle, hash, isCandidate, rejectPacket, startAssessment, validateAssessment, type AssessmentRun, type ClaimReview, type SecondLook } from './lib/amp-assessment.js';
+import { fillExcerpts, publisherBody } from './lib/publisher.js';
 import { armAssessment, finishAssessment, inspectAssessment, readJson as load, saveAssessmentJson as save, wakeAssessment } from './lib/assessment-worker.js';
-import type { IndependentProof } from './send-independent-proof.js';
+import { claimPacket, validateIndependentProof, type IndependentProof } from './send-independent-proof.js';
 import type { WeeklyBuffer } from './types.js';
 
 const [command, directory, argument] = process.argv.slice(2);
 try {
-  if (!directory) throw new Error('Use assess-news.ts init|page|import|check|audit|finish|arm|wake|status <run-directory> [raw-file|offset|batch-file|proof-file|thread-id]');
+  if (!directory) throw new Error('Use assess-news.ts init|page|import|check|audit|rejects|source|claims|finish|arm|wake|status <run-directory> [arguments]');
   const inputPath = join(directory, 'input.json');
   const runPath = join(directory, 'assessment.json');
   if (command === 'init') {
@@ -21,8 +22,14 @@ try {
     const asOf = new Date(process.env.GOODBRIEF_REVIEW_NOW || Date.now());
     if (!Number.isFinite(asOf.getTime())) throw new Error('Invalid GOODBRIEF_REVIEW_NOW review clock');
     const run = startAssessment(raw, asOf.toISOString());
+    const curatorThread = process.argv[5] ?? process.env.AMP_THREAD_ID;
+    if (!curatorThread) throw new Error('Provide the curator thread ID after the raw file');
     save(inputPath, raw);
-    save(join(directory, 'input-manifest.json'), { acquiredAt: run.startedAt, weekId: raw.weekId, inputHash: run.inputHash,
+    const eligible = validateAssessment(run, raw).missingIndices;
+    run.version = 2;
+    run.review = { curatorThread, supplements: await fillExcerpts(raw.articles, eligible), captures: {} };
+    validateAssessment(run, raw);
+    save(join(directory, 'input-manifest.json'), { version: run.version, curatorThread, acquiredAt: run.startedAt, weekId: raw.weekId, inputHash: run.inputHash,
       rows: raw.articles.map((a, index) => ({ index, id: a?.id, fingerprint: fingerprint(raw, index) })) });
     save(runPath, run);
   } else if (command === 'arm') {
@@ -35,13 +42,49 @@ try {
     console.log(JSON.stringify({ ...coverage, complete }, null, 2));
     if (!complete) process.exitCode = 1;
   } else {
-    const raw = load(inputPath) as WeeklyBuffer;
-    const run = load(runPath) as AssessmentRun;
-    const coverage = validateAssessment(run, raw);
+    const { raw, run, coverage, proof } = inspectAssessment(directory);
+    if (proof && ['import', 'rejects', 'source', 'claims'].includes(command)) throw new Error('Cannot modify a finished assessment');
     if (command === 'page') {
       const offset = Number(argument ?? 0);
       if (!Number.isInteger(offset) || offset < 0) throw new Error('Offset must be a nonnegative integer');
-      console.log(JSON.stringify(coverage.missingIndices.slice(offset, offset + 25).map(index => ({ index, ...raw.articles[index] })), null, 2));
+      console.log(JSON.stringify(coverage.missingIndices.slice(offset, offset + 25).map(index => gradingArticle(run, raw, index)), null, 2));
+    } else if (command === 'source') {
+      if (!run.review || !argument || coverage.missing) throw new Error('Use source <run> <index> ... after grading');
+      for (const value of process.argv.slice(4)) {
+        const index = Number(value);
+        if (!Number.isInteger(index) || !isCandidate(run, index)) throw new Error(`Not a candidate: ${value}`);
+        const path = join(directory, 'sources', `${index}.json`);
+        if (!run.review.captures[index]) {
+          const article = raw.articles[index];
+          const sourceText = await publisherBody(article);
+          if (sourceText.length < 500 || sourceText === article.summary.trim()) throw new Error(`Insufficient publisher text: ${index}`);
+          const receipt = { url: article.url, fetchedAt: new Date().toISOString(), sourceHash: hash(sourceText) };
+          save(path, { index, ...receipt, sourceText });
+          run.review.captures[index] = receipt;
+          save(runPath, run);
+        }
+        console.log(path);
+      }
+    } else if (command === 'rejects' || command === 'claims') {
+      if (!run.review || coverage.missing) throw new Error('Complete grading before independent review');
+      const proposal = command === 'claims' ? { ...load<IndependentProof>(join(directory, 'proposal.json')), assessment: run } : undefined;
+      if (!argument) {
+        const path = join(directory, `${command}.json`);
+        save(path, proposal ? claimPacket(proposal, raw) : rejectPacket(run, raw));
+        console.log(path);
+      } else {
+        const response = load<SecondLook | ClaimReview>(argument);
+        if (!process.argv[5] || response.reviewerThread !== process.argv[5]) throw new Error('Reviewer must match the source thread ID');
+        if (proposal) {
+          run.review.facts = response as ClaimReview;
+          validateIndependentProof(proposal, raw);
+        } else {
+          if (run.review.secondLook) throw new Error('Second look already recorded');
+          run.review.secondLook = response as SecondLook;
+          validateAssessment(run, raw, true);
+        }
+        save(runPath, run);
+      }
     } else if (command === 'import') {
       const batch = load<{ assessments?: AssessmentRun['assessments']; sourceChecks?: AssessmentRun['sourceChecks'] }>(argument);
       if (!Array.isArray(batch.assessments ?? []) || !Array.isArray(batch.sourceChecks ?? [])) throw new Error('Invalid batch');

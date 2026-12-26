@@ -12,6 +12,13 @@ export { readJson, saveAssessmentJson } from './assessment-files.js';
 export function inspectAssessment(directory: string) {
   const raw = readJson<WeeklyBuffer>(join(directory, 'input.json'));
   const run = readJson<AssessmentRun>(join(directory, 'assessment.json'));
+  const manifest = join(directory, 'input-manifest.json');
+  if (existsSync(manifest)) {
+    const frozen = readJson<{ version?: number; curatorThread?: string; inputHash: string }>(manifest);
+    if ((frozen.version ?? 1) !== run.version || frozen.curatorThread !== run.review?.curatorThread || frozen.inputHash !== run.inputHash) {
+      throw new Error('Assessment differs from frozen input manifest');
+    }
+  }
   const coverage = validateAssessment(run, raw);
   const output = join(directory, 'finished-proof.json');
   const receipt = join(directory, 'completion.json');
@@ -137,8 +144,9 @@ export function assessmentWorkerContext(root: string, threadId: string): string 
   return `Checkpoint-driven Good Brief assessment is armed until ${worker.deadlineAt}. ` +
     `Use the existing run at ${JSON.stringify(worker.directory)}. Assess every missing title and complete RSS excerpt yourself; ` +
     'never generate scores or judgments from rules, templates, another model API, or previous editorial artifacts. ' +
-    'Persist small authored batches. After full coverage, verify finalist full sources, choose a varied 7–12-story edition, ' +
-    'write proposal.json. Coverage alone is not completion. ' +
+    'Persist small authored batches. For v2 follow the independent review steps in AGENTS.md: after coverage run rejects for a blind Astra 6.3 High reviewer orb, ' +
+    'use source to retrieve finalists, verify them yourself and choose a varied 7–12-story edition. Write proposal.json and run claims with the same reviewer before staging or finishing. ' +
+    'Resume that reviewer on recovery. Coverage alone is not completion. ' +
     (worker.goal === 'editor-review'
       ? 'Write editorial-review.json with selectionReasoning, alternativesAndCuts, sourceLimitations and at least 12 distinct spotChecks {index, notes}, including candidates and rejects across the pool. ' +
         'Run weekly-review.ts stage before assess-news.ts finish, so freshness failures can still change the proposal. Inspect the staged proof and newsletter in the browser. ' +

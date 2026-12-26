@@ -4,7 +4,8 @@ import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { auditJudgments, fingerprint, startAssessment, validateAssessment } from '../scripts/lib/amp-assessment.js';
+import { auditJudgments, fingerprint, gradingArticle, rejectPacket, startAssessment, validateAssessment } from '../scripts/lib/amp-assessment.js';
+import { fillExcerpts, publisherBody } from '../scripts/lib/publisher.js';
 import { armAssessment, continueAssessment, wakeAssessment } from '../scripts/lib/assessment-worker.js';
 import type { WeeklyBuffer } from '../scripts/types.js';
 import { WORKSPACE_ROOT } from './helpers.js';
@@ -63,6 +64,44 @@ test('eligibility records malformed, repeated, future and stale inputs, includin
   assert.ok(auditJudgments(run).repeatedSixWordPhrases.some(p => p.indices.join(',') === '0,1'));
 });
 
+test('weak excerpts use publisher text, not menus or copyright; failures stay visible and eligible', async t => {
+  const pool = structuredClone(raw);
+  const article = pool.articles[0];
+  article.url = 'https://agerpres.ro/story';
+  article.sourceId = 'agerpres';
+  const text = 'Un parc accesibil pentru locuitorii cartierului și o pistă de biciclete s-au deschis astăzi lângă gară.';
+  let html = `<div class="mx-auto pt-3"><p>${text}</p></div><div><p>${'Copyright '.repeat(80)}</p></div>`;
+  t.mock.method(globalThis, 'fetch', async () => new Response(html));
+  const run = startAssessment(pool, now, now);
+  const supplements = await fillExcerpts(pool.articles, validateAssessment(run, pool).missingIndices);
+  run.version = 2;
+  run.review = { curatorThread: threadId, supplements, captures: {} };
+  assert.equal(gradingArticle(run, pool, 0).summary, `Accessible park\n${text}`);
+  assert.equal(article.summary, 'Accessible park');
+  assert.deepEqual(validateAssessment(run, pool).excerptFailures, [1]);
+  assert.equal(supplements[2], undefined);
+  delete supplements[1];
+  assert.throws(() => validateAssessment(run, pool), /excerpt/);
+  html = `<ul><li>${'Menu '.repeat(100)}</li></ul><div class="article-content__lead">Titlu.</div>` +
+    `<div class="article-text"><div class="ai-summary">AI</div><p>${text}</p></div>`;
+  const tv = { ...article, sourceId: 'stirileprotv', url: 'https://stirileprotv.ro/park' };
+  assert.equal(await publisherBody(tv), `Titlu. ${text}`);
+  html = `<link rel="canonical" href="/different">${html}`;
+  await assert.rejects(publisherBody(tv), /canonical/);
+  await assert.rejects(publisherBody({ ...tv, url: 'https://stirileprotv.ro.example.org/park' }), /Unrecognized/);
+});
+
+test('blind second look reserves space for weak excerpts without revealing rank or grades', () => {
+  const pool = structuredClone(raw);
+  pool.articles = Array.from({ length: 35 }, (_, i) => ({ ...raw.articles[0], id: String(i),
+    summary: i < 10 ? '' : 'An extensive description of the new public park and the surrounding streets.' }));
+  const run = startAssessment(pool, now, now);
+  run.assessments = pool.articles.map((_, i) => ({ ...item(1), index: i, impact: i }));
+  const packet = rejectPacket(run, pool);
+  assert.deepEqual(packet.articles.map(a => a.index), [2,3,4,5,6,7,8,9,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34]);
+  assert.doesNotMatch(JSON.stringify(packet), /judgment|positivity|impact|audienceRelevance|decision/);
+});
+
 test('CLI survives interruption, rejects a bad batch atomically, resumes and blocks unfinished proof', () => {
   const dir = mkdtempSync(join(tmpdir(), 'amp-assessment-'));
   // Pin the review clock: the fixture's stories must stay inside the 14-day window.
@@ -72,7 +111,9 @@ test('CLI survives interruption, rejects a bad batch atomically, resumes and blo
     const path = join(dir, 'raw.json'); writeFileSync(path, JSON.stringify(raw));
     // Simulate death during init after snapshot persistence, before ledger persistence.
     writeFileSync(join(dir, 'input.json'), JSON.stringify(raw));
-    cli('init', dir, path);
+    cli('init', dir, path, threadId);
+    assert.match(JSON.parse(cli('page', dir))[0].excerptError, /Unrecognized publisher/);
+    assert.throws(() => cli('rejects', dir), /Complete grading/);
     const checkpoint = join(dir, 'assessment.json');
     const batch = join(dir, 'batch.json');
     const imported = { ...item(0), assessedAt: new Date().toISOString() };
@@ -91,6 +132,17 @@ test('CLI survives interruption, rejects a bad batch atomically, resumes and blo
     writeFileSync(batch, JSON.stringify({ assessments: [{ ...item(1), assessedAt: new Date().toISOString() }] }));
     cli('import', dir, batch);
     assert.equal(JSON.parse(cli('check', dir)).missing, 0);
+    const packet = JSON.parse(readFileSync(cli('rejects', dir).trim(), 'utf8'));
+    const review = { packetHash: packet.packetHash, reviewerThread: threadId,
+      rows: [{ index: 1, verdict: 'pass', notes: 'Reduced transport access is bad news for commuters.' }] };
+    writeFileSync(batch, JSON.stringify(review));
+    assert.throws(() => cli('rejects', dir, batch, threadId), /separate Amp thread/);
+    review.reviewerThread = 'T-00000000-0000-0000-0000-000000000002';
+    writeFileSync(batch, JSON.stringify({ ...review, rows: [] }));
+    assert.throws(() => cli('rejects', dir, batch, review.reviewerThread), /Incomplete independent/);
+    writeFileSync(batch, JSON.stringify(review));
+    cli('rejects', dir, batch, review.reviewerThread);
+    assert.equal(JSON.parse(cli('check', dir)).reviewerThread, review.reviewerThread);
     assert.throws(() => cli('init', dir, path));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });

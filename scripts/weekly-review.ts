@@ -54,10 +54,11 @@ function prepare(threadId: string, requestedWeek?: string) {
         (!existsSync(inputPath) && (clock.now.getTime() - Date.parse(raw.lastUpdated) > 86400000 || Date.parse(raw.lastUpdated) > clock.now.getTime()))) {
       throw new Error('Current-week raw pool is missing, stale, future-dated or malformed; ingest or hydrate it before starting');
     }
-    cli('assess-news.ts', 'init', directory, sourcePath);
+    cli('assess-news.ts', 'init', directory, sourcePath, threadId);
   }
   const state = inspectAssessment(directory);
   if (state.raw.weekId !== weekId) throw new Error('Existing snapshot belongs to another week');
+  if (state.run.review && state.run.review.curatorThread !== threadId) throw new Error('Another worker owns this checkpoint; do not reset it');
   if (state.complete && editorReviewReady(root, directory, state.proof!, state.raw)) {
     return { weekId, directory, proceed: false, status: 'editor-ready' };
   }
