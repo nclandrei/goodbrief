@@ -1,0 +1,504 @@
+{
+  "assessments": [
+    {
+      "index": 206,
+      "fingerprint": "933c41332d16a9ec8057b178a5ac3ff4da3f7787c096dae76e957e736bf900f7",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 18,
+      "audienceRelevance": 31,
+      "judgment": "Bugetul Hidroelectrica finanțează promovarea, nu energie nouă."
+    },
+    {
+      "index": 207,
+      "fingerprint": "49c331625ea86ee6117fc4a1c9369ff7ce751dfebdb26712b84b23a8c169ffa9",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 27,
+      "audienceRelevance": 21,
+      "judgment": "Creditul Teilor vizează expansiunea bijuteriilor."
+    },
+    {
+      "index": 208,
+      "fingerprint": "2a5383b47d684ba9cefe3e6d6d24ca10af88f0ba99d27939a0257f60bf74d529",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 18,
+      "audienceRelevance": 40,
+      "judgment": "Sondajul despre cadouri fotografiază consumul trecut."
+    },
+    {
+      "index": 209,
+      "fingerprint": "5ec9121551a9d4df8380f1f1d6b4265c624eb09669290e5173a2fcda17a075eb",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 68,
+      "audienceRelevance": 57,
+      "judgment": "Saltul datoriei publice amplifică presiunea fiscală."
+    },
+    {
+      "index": 210,
+      "fingerprint": "2946ba0252f967876cf111e237e2c949092fe4c70c635e25ada7b2be9578d1be",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 28,
+      "audienceRelevance": 19,
+      "judgment": "Bateriile bulgare schimbă proprietarul, nu capacitatea."
+    },
+    {
+      "index": 211,
+      "fingerprint": "8d8a3f8fa64cf3c3fb9e38ced1e98a794b879a15d827b4110694d7bc5a07faa8",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 23,
+      "audienceRelevance": 24,
+      "judgment": "Limita de tonaj DN7 încetează înainte de luni."
+    },
+    {
+      "index": 212,
+      "fingerprint": "2e6824fa32c02b76811db87b357b602bac3e9b9a015ee7ffa67e09e5b0bc64f6",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 32,
+      "audienceRelevance": 52,
+      "judgment": "Convergența angro dintr-o zi nu reduce automat factura."
+    },
+    {
+      "index": 213,
+      "fingerprint": "aaab9bd5b5f5241332e0f8e965b872470695caee76ca71afd403b08919948f40",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 59,
+      "audienceRelevance": 44,
+      "judgment": "Eșalonarea plăților nu rezolvă dificultatea deficitului."
+    },
+    {
+      "index": 214,
+      "fingerprint": "0be5bb1a831cfefe91dc1c557d35211d955b19315d397db4939b519a89a64457",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 38,
+      "audienceRelevance": 46,
+      "judgment": "Eliminarea tarifelor pentru electricieni este abia în consultare."
+    },
+    {
+      "index": 215,
+      "fingerprint": "9a3bc06e80f2c85c3816792246023e919fdd735e09a58142561ec4abc6b4169f",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 43,
+      "audienceRelevance": 45,
+      "judgment": "Procedura de asumare nu confirmă promisiunea fiscală."
+    },
+    {
+      "index": 216,
+      "fingerprint": "f33a98410bc231a1c50ca0c6f077f84a212375e2c881c79fd577cef04ceb4cbd",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 45,
+      "audienceRelevance": 40,
+      "judgment": "Critica dotării armatei repetă conflictul bugetar."
+    },
+    {
+      "index": 217,
+      "fingerprint": "7f98e655b9778d2f92321116604c5f61df1a3bed39404cbef72e48b60ecff4a9",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 19,
+      "audienceRelevance": 39,
+      "judgment": "Depozitul combinat cu fonduri e ofertă Raiffeisen."
+    },
+    {
+      "index": 218,
+      "fingerprint": "118c79715d4b10d056c9aa650734db268d2ac491747dfc85ae1eb4d834725303",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 18,
+      "audienceRelevance": 27,
+      "judgment": "Vânzarea autogării Beta nu aduce curse suplimentare."
+    },
+    {
+      "index": 219,
+      "fingerprint": "3986216115272a2248fd763f072c4c1b3e0b30f4ee987d77d67377472a1242e1",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 43,
+      "audienceRelevance": 27,
+      "judgment": "Exporturile UE din 2025 nu izolează efectul românesc."
+    },
+    {
+      "index": 220,
+      "fingerprint": "da4a6905c4a0b57a65e2c0a88f8ad2c5e4ccf843216779ecec7a75f6d1bd292f",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "candidate",
+      "positivity": 88,
+      "impact": 82,
+      "audienceRelevance": 83,
+      "judgment": "Pragul oficial al prosumatorilor arată amploarea producției distribuite; disting firmele de gospodării."
+    },
+    {
+      "index": 221,
+      "fingerprint": "b78ece774aac12237035375494bf0098b1d788b33e2620ad3c538d0674544002",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 36,
+      "audienceRelevance": 59,
+      "judgment": "Extremele din anunțuri nu descriu tranzacțiile reale."
+    },
+    {
+      "index": 222,
+      "fingerprint": "c1fd2cc0584c01722ba9fa69f185d1a335c5199411f1fcae68601d9fb40cc93e",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 47,
+      "audienceRelevance": 49,
+      "judgment": "Redresarea consumului e ipoteză de buget."
+    },
+    {
+      "index": 223,
+      "fingerprint": "4eb6c2eaca1ea18b5ffb417eab2e1fa3560caf6a759c1f5fa2fc1feb8a8b52df",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 47,
+      "audienceRelevance": 42,
+      "judgment": "Caravana a avut acoperire bună, dar lipsesc efectele ideilor premiate."
+    },
+    {
+      "index": 224,
+      "fingerprint": "3281ae16c136f92cf7b97fad7f43572c801a607d4293ee64339c048fa9b4734d",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 71,
+      "audienceRelevance": 60,
+      "judgment": "Reducerea investițiilor publice domină alocarea multianuală."
+    },
+    {
+      "index": 225,
+      "fingerprint": "67df7e28115e66d3731fa8c858b818e64bd147d3d4550bd407bd863081d064b2",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 65,
+      "audienceRelevance": 52,
+      "judgment": "Costul datoriei repetă comparația cu educația."
+    },
+    {
+      "index": 226,
+      "fingerprint": "05abf5d6a320c7a6dc2a51fd971759dc4f5aac18774c79c8df15e82c6908085e",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 44,
+      "audienceRelevance": 49,
+      "judgment": "Programele industriei nu deschid încă apeluri concrete."
+    },
+    {
+      "index": 227,
+      "fingerprint": "101fba6fd1b1b7a9df0e0d228e7f404c1198441ecc0276065814cc97f3ddad8d",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 59,
+      "audienceRelevance": 63,
+      "judgment": "Raportul arată lacune civice, fără remediu implementat."
+    },
+    {
+      "index": 228,
+      "fingerprint": "b4579eb130147fe7062a66fd52457c56e3b5ac1c6b5a4b246ab32668015ffa81",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 32,
+      "audienceRelevance": 41,
+      "judgment": "Alocarea pentru AOSR e subiect de controversă."
+    },
+    {
+      "index": 229,
+      "fingerprint": "73e4f33bc5cc215a3b64e8bbeb856f7f04e111ae16549f512479a13abce3f335",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 47,
+      "audienceRelevance": 48,
+      "judgment": "Consultarea accelerată restrânge participarea publică."
+    },
+    {
+      "index": 230,
+      "fingerprint": "bb83bba271ae0cc55a840de6efeb6c711563348d004300b8884d5dee5af3cb22",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 53,
+      "audienceRelevance": 52,
+      "judgment": "Norma didactică generează amenințări cu proteste."
+    },
+    {
+      "index": 231,
+      "fingerprint": "97bf678cf5d19b56e16327dbf06f3addaf22d9406ed91bacde232d53946bab06",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 26,
+      "audienceRelevance": 37,
+      "judgment": "Votul profesorilor clujeni contestă o numire punctuală."
+    },
+    {
+      "index": 232,
+      "fingerprint": "a9a726e292fe695317b38f4ed668455b1838d20dd9710790ac5f14f5ad58584d",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 46,
+      "audienceRelevance": 45,
+      "judgment": "Pragul concursului ridică întrebări de transparență."
+    },
+    {
+      "index": 233,
+      "fingerprint": "21e7b74b4335f6efe0186299c5d0bf9d7f97633690739746279987bf7c2c5cf6",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 39,
+      "audienceRelevance": 41,
+      "judgment": "Purcaru anticipează conflicte sindicale mai dure."
+    },
+    {
+      "index": 234,
+      "fingerprint": "d2e056a91090d6b14556b5986a01421b09ad7e9e2ba4898bcc73000a1df97d0a",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 69,
+      "audienceRelevance": 65,
+      "judgment": "Înghețarea granturilor însoțește tăierea cercetării."
+    },
+    {
+      "index": 235,
+      "fingerprint": "6f4ae40bda0e1976baede903fa1512638ff3286d97ae8dce01baff107edb86ae",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 73,
+      "audienceRelevance": 62,
+      "judgment": "Tăierile salariale propuse afectează personalul școlilor."
+    },
+    {
+      "index": 236,
+      "fingerprint": "4dfe76dc679eddf7dc319f366cca2ba4f31f513ba6d1c5f5f6bdc23e6da00556",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 56,
+      "audienceRelevance": 48,
+      "judgment": "Comparația dobânzilor scoate în relief declinul finanțării MEC."
+    },
+    {
+      "index": 237,
+      "fingerprint": "cf195fd4915b79f3d447f6dd120d0249917287a59a4cbd67eff55841f5e03b27",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 14,
+      "audienceRelevance": 21,
+      "judgment": "Sacrificarea porcului eclipsează utilitatea laboratorului."
+    },
+    {
+      "index": 238,
+      "fingerprint": "ddf289656ae0dc0de17364dee1ea2e78171d670557d4f94f251e7059b0b8b22a",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 21,
+      "audienceRelevance": 50,
+      "judgment": "Verificarea surselor rămâne deziderat în discursul ministrului."
+    },
+    {
+      "index": 239,
+      "fingerprint": "bdfd4cfa66f0fa96be315f55502f9faf2d2e94690643a0b5192a0173f93fe65c",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 15,
+      "audienceRelevance": 19,
+      "judgment": "Baremul de matematică folosește unui grup restrâns."
+    },
+    {
+      "index": 240,
+      "fingerprint": "0ab5e60055f4e17935b1d49caf5a128ba9b56fad02f04422c6690d6b1a8bb3d5",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 39,
+      "audienceRelevance": 55,
+      "judgment": "Punțile recuperabile nu aduc concediu suplimentar net."
+    },
+    {
+      "index": 241,
+      "fingerprint": "cfeb59c2cfee08ca4088dbc7ea9ffd1747aed7aae1b310c3e4228a2d3d8d099e",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 13,
+      "audienceRelevance": 20,
+      "judgment": "Subiectul uniformelor ține de o simulare județeană."
+    },
+    {
+      "index": 242,
+      "fingerprint": "aefb2397c525638bf6f0958f2789441a5d3169e999174e6c8c80c710f87f368a",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 18,
+      "audienceRelevance": 35,
+      "judgment": "Îndemnul civic adresat tinerilor dublează mesajul aniversar."
+    },
+    {
+      "index": 243,
+      "fingerprint": "8d2a59ca5379667c319ea77295089d4e126c009915ed7d59aa25f691b8347626",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 28,
+      "audienceRelevance": 37,
+      "judgment": "Calendarul vacanței e informație școlară recurentă."
+    },
+    {
+      "index": 244,
+      "fingerprint": "183a9ab17956730512863957bcbf9efa52a348fbdaab025e9b9f647a0273bc6b",
+      "assessedAt": "2026-12-26T06:30:24.360Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 23,
+      "audienceRelevance": 31,
+      "judgment": "Cifra de afaceri OVES este o țintă internă."
+    },
+    {
+      "index": 245,
+      "fingerprint": "4308f17ab641ee7a6f56d260c9d2067eae5c5c3b8e87b60067a9cee1e64614a4",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 32,
+      "audienceRelevance": 49,
+      "judgment": "Sirius a atras capital, dar lansarea locală urmează."
+    },
+    {
+      "index": 246,
+      "fingerprint": "cf4f03ce1f9f8f892a2493e3c7b10c745563941bfc03f65863abf3098a6af176",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 49,
+      "audienceRelevance": 76,
+      "judgment": "Dispozitivul timișorean pentru salivă merită verificat ca prototip, fără promisiuni de diagnostic."
+    },
+    {
+      "index": 247,
+      "fingerprint": "8229f4e955c8c94b8bd7e2b90366f51b89ce2e04ecc8c1f759ca3a560a0b15c4",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 23,
+      "audienceRelevance": 41,
+      "judgment": "Stride rezolvă prospectarea comercială pentru firme."
+    },
+    {
+      "index": 248,
+      "fingerprint": "c838fb21f36ece14b565478eae68066c448620169b2c508920730a72ec474058",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 20,
+      "audienceRelevance": 32,
+      "judgment": "Tranzacția canadiană avantajează mai ales fondatoarea."
+    },
+    {
+      "index": 249,
+      "fingerprint": "bb481309c8ee2895d1f8fba8c0609a38585ac819869d03d81e0a3f32f23c8057",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 49,
+      "audienceRelevance": 59,
+      "judgment": "Soluția radar britanică nu deblochează parcurile românești."
+    },
+    {
+      "index": 250,
+      "fingerprint": "b311e0daff570b74040f533fb1071d91647914dc6bc18ce39d2d8aaea4a5e516",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 69,
+      "impact": 65,
+      "audienceRelevance": 42,
+      "judgment": "Plăți agricole consistente, dar din ciclul obișnuit de subvenții."
+    },
+    {
+      "index": 251,
+      "fingerprint": "f534a568ba444859fd84c56bad34d47e4b2092dcd424b56befcf966e8d2a26b1",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 29,
+      "audienceRelevance": 36,
+      "judgment": "Formularul fiscal pentru închirieri e în revizuire."
+    },
+    {
+      "index": 252,
+      "fingerprint": "117ab290c51300e1b38e444a2f566abdf758c8ea06be1e0818b0cc424a05e5c1",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "candidate",
+      "positivity": 73,
+      "impact": 43,
+      "audienceRelevance": 68,
+      "judgment": "Închirierea și revânzarea prin Pièss pot prelungi folosirea hainelor; verific accesul și costurile."
+    },
+    {
+      "index": 253,
+      "fingerprint": "d64bb2174391e3e06e15dcbe8c268b066baf634ff3feeef69d843d9511215539",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 19,
+      "audienceRelevance": 36,
+      "judgment": "Lecțiile brokerului rezumă volatilitatea bursieră."
+    },
+    {
+      "index": 254,
+      "fingerprint": "1265840c23f30b889eec7b31fcac67c433829a27b28e70b2cb0c608181dd302b",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 26,
+      "audienceRelevance": 31,
+      "judgment": "Ținta de cluburi repetă tranzacția Urban Fitness."
+    },
+    {
+      "index": 255,
+      "fingerprint": "93f0deb259a1511954943be0b4e66ea13c912ee66eeeae4730281cca80030357",
+      "assessedAt": "2026-12-26T06:30:24.365Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 25,
+      "audienceRelevance": 48,
+      "judgment": "Rambursarea facturilor promovează oferta unei bănci."
+    }
+  ]
+}

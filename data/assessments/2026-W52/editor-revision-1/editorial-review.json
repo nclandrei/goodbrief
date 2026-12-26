@@ -1,0 +1,31 @@
+{
+  "selectionReasoning": "Deschid cu cele două familii din Iași pentru că ambele mame au ales, independent, același detaliu al vieții de acasă: masa încăpătoare. La Sighet schimb perspectiva de la locuințe noi la patrimoniu salvat prin colaborare cu vecinii din Ucraina. La Wins trec de la doi frați care operează împreună din săli diferite la o scurtătură deja deschisă în Timișoara și apoi la o funcție ușor de înțeles a portofelului digital. Cele trei materiale verzi au mize diferite: păduri, navetă și stocarea energiei solare. Închei cu o carte de bucate pe care o poți răsfoi azi și cu o casă în miniatură din Brașov. Am verificat ritmul după selecție față de W46 și W48: zece subiecte, dintre care două comunitare, trei reușite, trei de mediu și două scurte. Nicio formulare comună de șase cuvinte semnalată de audit.",
+  "alternativesAndCuts": [
+    "A7 între Bacău și Roman Sud (925 și 1026) este rezerva cea mai utilă: 30,3 km deschiși pe 23 decembrie. Prefer Solventul pentru că îi ajută și pe cei care merg pe jos sau cu bicicleta, iar ediția precedentă a avut deja două tronsoane de autostradă.",
+    "Pompierii din Alba (159) au folosit inclusiv banii primiți la donarea de sânge pentru alimente în Apuseni. Ar putea înlocui Sighetul, dar ar pune două campanii de sărbători una lângă alta.",
+    "Cele două transplanturi renale de Crăciun la Parhon (1680) sunt o alternativă puternică la Oradea. Aleg o singură știre medicală și păstrez noutatea tehnică ilustrată prin colaborarea celor doi frați.",
+    "Parcul solar de pe halda din Arad (919) are un scor foarte bun, dar articolul din 23 decembrie precizează recepția din mai și notificarea de funcționare din octombrie. Pe Olt avem o hotărâre nouă a acționarilor, verificată la bursă.",
+    "Mozaicul din Grecia (750) ar fi o încheiere interesantă. Atlasul din Mureș câștigă pentru că cititorul poate chiar deschide colecția și încerca o rețetă."
+  ],
+  "sourceLimitations": "Am citit cele zece articole integrale. Europa Liberă a răspuns cu HTTP 200, dar fără intrări utilizabile la verificarea fluxului. Șase articole din lot depășeau fereastra de 14 zile. Relatările din Oradea diferă la vârste, așa că nu le public. La Sighet avem bilanțul proiectului, nu date individuale de restaurare. La Ilfov am comparat cele două documente ale ministerului, nu presupun adoptarea. Calendarul MAI prezintă 14 ianuarie ca dată planificată. La Cluj avem o comandă, iar pe Olt o investiție aprobată. La Brașov este confirmată o singură căsuță montată.",
+  "spotChecks": [
+    {"index":0,"notes":"Verdictul de fraudă rămâne subiectul central chiar dacă juriul a respins alte acuzații. Mențin respingerea."},
+    {"index":159,"notes":"Reportajul explică de unde au venit alimentele pentru cătunele din Apuseni. Merită rezerva, fără a generaliza efectul unei vizite."},
+    {"index":281,"notes":"Comparația între mașini de brodat și de surfilat are marcaj publicitar explicit și recomandă achiziții. O exclud."},
+    {"index":326,"notes":"A doua relatare locală confirmă cine era lângă pacientă și cine opera de la distanță. Nu preiau promisiuni de acces național."},
+    {"index":440,"notes":"Recomandările despre globuri și beteală nu descriu o inițiativă nouă și își pierd utilitatea până la 28 decembrie."},
+    {"index":660,"notes":"Am separat versiunea pentru testeri cu carte electronică de lansarea publică și de documentele care ar putea fi adăugate mai târziu."},
+    {"index":684,"notes":"Hotărârea AGEA confirmă 200 MW putere și 800 MWh stocare. Cele patru ore sunt echivalentul nominal, distinct de durata de realizare."},
+    {"index":904,"notes":"În ciuda extrasului gol, articolul și atlasul duc la rețeta de pâinici cu hamei. Anul 1772 privește manuscrisul copiat."},
+    {"index":919,"notes":"Am păstrat evaluarea favorabilă a reconversiei industriale, dar cronologia din corpul articolului infirmă o deschidere săptămâna aceasta."},
+    {"index":1077,"notes":"Solventul are trotuare și piste funcționale. Șinele montate nu înseamnă că circulă deja tramvaie."},
+    {"index":1079,"notes":"Cele cinci trenuri ferme sunt pentru naveta metropolitană, diferite de cursele PESA spre Galați din arhivă. Două rămân opționale."},
+    {"index":1166,"notes":"Articolul 90 figura la punctul 10 în forma inițială. Versiunea de după dezbatere trece de la articolul 72 la 110, iar punctul 10 privește anexa."},
+    {"index":1302,"notes":"Sighetul anunță trei restaurări încheiate. Expoziția de măști din ediția precedentă era la alt muzeu și în alt oraș."},
+    {"index":1352,"notes":"Am confruntat cu arhiva despre sectorul 3. Brașovul are propriul proiect, iar prima căsuță este în cartierul Astra."},
+    {"index":1391,"notes":"Șase copii la Vlădeni și cinci la Cârniceni. Am verificat separat declarațiile celor două mame despre locul la masă."},
+    {"index":1501,"notes":"Extinderea interdicțiilor de călătorie ține de conflict diplomatic. Nu există un beneficiu pentru cititori în extras."},
+    {"index":1680,"notes":"Textul integral AGERPRES confirmă două intervenții pe 25 decembrie. Este o rezervă reală, deși extrasul RSS lipsește."},
+    {"index":1718,"notes":"Creșterea pe decenii a puterii de cumpărare nu face din vacanța de 4.000 de euro o experiență reprezentativă sau o noutate a săptămânii."}
+  ]
+}

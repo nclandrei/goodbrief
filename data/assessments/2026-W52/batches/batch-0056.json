@@ -1,0 +1,504 @@
+{
+  "assessments": [
+    {
+      "index": 56,
+      "fingerprint": "6e2ea30d55ab5a8840f8747450cf4cc7154f73ccc50c9b4070a6a062cf660fe7",
+      "assessedAt": "2026-12-26T06:28:58.903Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 9,
+      "audienceRelevance": 16,
+      "judgment": "Oferta Ferrari pentru Rivola rămâne zvon."
+    },
+    {
+      "index": 57,
+      "fingerprint": "9acb6abdc579f0b44b390ebd34aeee598e306d0aa8e3af603723de7e3ce6f11f",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 19,
+      "audienceRelevance": 36,
+      "judgment": "Acuzațiile despre anularea votului reaprind conflictul politic."
+    },
+    {
+      "index": 58,
+      "fingerprint": "c1cebef1bb84a71474d3044fdec4c1440b3efe9fe3c651c1623e6b11c4efd98d",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 26,
+      "audienceRelevance": 39,
+      "judgment": "Comparația cu Bansko servește unei critici partizane."
+    },
+    {
+      "index": 59,
+      "fingerprint": "a9242bb366ff335f3359d4077da0d22a0b1e5327b7b95f700775fbbcb309a751",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 13,
+      "audienceRelevance": 28,
+      "judgment": "Cascadoria pe tramvai a provocat intervenția poliției."
+    },
+    {
+      "index": 60,
+      "fingerprint": "023e3bf9e89612dbb766e8803b40102ddefe61f443f1153d481ee5dad12fb540",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 51,
+      "audienceRelevance": 33,
+      "judgment": "Excedentul din tutun vine ambalat în promovarea BAT."
+    },
+    {
+      "index": 61,
+      "fingerprint": "f3bf2a26913d114ffc9757f6aca71f92e0e65cddd9eca8a889ebb603db019a42",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 22,
+      "audienceRelevance": 48,
+      "judgment": "Prognoza de sărbători se învechește înainte de distribuție."
+    },
+    {
+      "index": 62,
+      "fingerprint": "165c5c47d63f323081a92e61a469e392a1edff54713ed9093b4838943c8135af",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "candidate",
+      "positivity": 65,
+      "impact": 36,
+      "audienceRelevance": 61,
+      "judgment": "Scăderea proteinei tau merită urmărită separat de efectul încă necunoscut asupra memoriei."
+    },
+    {
+      "index": 63,
+      "fingerprint": "4832a9461b25b0ab06eaf80a7e7e649f625adc8c5752c7726c359f1645210468",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 35,
+      "audienceRelevance": 23,
+      "judgment": "Incendierea dejucată la Gdańsk rămâne subiect de război."
+    },
+    {
+      "index": 64,
+      "fingerprint": "6123db0d4651debe33041b03321f625a84149ad6b881db126e46c39ca5362fd9",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 39,
+      "audienceRelevance": 35,
+      "judgment": "Breșa Eurostar expune călătorii la fraude."
+    },
+    {
+      "index": 65,
+      "fingerprint": "09870fdfa17b8f4b99d1ed1dc0921f39df458f71f58782b172fa20cdcaf4cc32",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 48,
+      "audienceRelevance": 42,
+      "judgment": "Miruță critică banii propuși pentru înzestrare."
+    },
+    {
+      "index": 66,
+      "fingerprint": "c759b5d06f8b6af4a5c450cd5166aaff3e74246bdbd06163818a506e381c18ea",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 57,
+      "audienceRelevance": 56,
+      "judgment": "Calendarul politic al bugetului nu garantează majorările."
+    },
+    {
+      "index": 67,
+      "fingerprint": "4245f331e50001d8eb1792e84c833a4fb0ae173ea8e238dd86bf22474b715b56",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 26,
+      "audienceRelevance": 51,
+      "judgment": "Povestea nunții virtuale ascunde o eroare de configurare."
+    },
+    {
+      "index": 68,
+      "fingerprint": "d95c21daf43081d34b9f56e75f6a23e6c257c8534c8f828df8c6a54ccd92e84c",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 13,
+      "audienceRelevance": 38,
+      "judgment": "Huiduielile eclipsează comemorarea Revoluției."
+    },
+    {
+      "index": 69,
+      "fingerprint": "9d61bbf23683ec6e8bd758ab20c92aaddddeb6b8eecada175cd66bca5756ce8e",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 47,
+      "audienceRelevance": 36,
+      "judgment": "Ancheta Nvidia descrie contrabandă și control lax."
+    },
+    {
+      "index": 70,
+      "fingerprint": "b503ea4b05de15ef856f524c4f82ef9ab42452303f0300934d9ac56a61273a25",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 73,
+      "audienceRelevance": 64,
+      "judgment": "Estimările macroeconomice vin cu povara dobânzilor."
+    },
+    {
+      "index": 71,
+      "fingerprint": "08f75168c0761e01189e4aa98c91ad304f58133376978cdfca46bd4ba4559beb",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 52,
+      "audienceRelevance": 59,
+      "judgment": "Analiza NATO insistă pe vulnerabilitatea gurilor Dunării."
+    },
+    {
+      "index": 72,
+      "fingerprint": "62aefaabe64cec3804337f593a81ca499d94792eadf32c8ab3bef981127ecae1",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 48,
+      "audienceRelevance": 67,
+      "judgment": "Legătura zahăr–cancer cere prudență cauzală; lipsesc datele studiului."
+    },
+    {
+      "index": 73,
+      "fingerprint": "63f02f8807d8b2fc1ff445243a8dd32a20b75e5e228f3e99ff28d84703edf479",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 54,
+      "audienceRelevance": 37,
+      "judgment": "Compensațiile însoțesc pierderea slujbelor auto germane."
+    },
+    {
+      "index": 74,
+      "fingerprint": "2d4eb69eee4154584da555d90eea17c1a6ea413fb852a0095679cd9892617db0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 15,
+      "audienceRelevance": 43,
+      "judgment": "Indicele comercial Workation nu schimbă condițiile din Capitală."
+    },
+    {
+      "index": 75,
+      "fingerprint": "9f21761b31269f3ebce384ca5ae0f458080247524ff2d58e45e7c91196a113a0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 17,
+      "audienceRelevance": 42,
+      "judgment": "Interviu literar interesant, miză restrânsă la romanul Lica."
+    },
+    {
+      "index": 76,
+      "fingerprint": "99170fc7e1957d1956ce056b524de0f8051ec73aa45ca41674ecad62ed6f19f7",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 16,
+      "audienceRelevance": 42,
+      "judgment": "Amintirile lui Liiceanu privesc nostalgia comunistă."
+    },
+    {
+      "index": 77,
+      "fingerprint": "2ec83cbd50dd3d95accb2db153ddc5859b600599fe4a9f15e83d2d9522e4c648",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 21,
+      "audienceRelevance": 60,
+      "judgment": "Agentul fiecărui elev e o previziune despre școală."
+    },
+    {
+      "index": 78,
+      "fingerprint": "3315b0991939be912cd66877cb229eb56d6d6a08bdeab7a595f5dbd0a2505b49",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "candidate",
+      "positivity": 68,
+      "impact": 34,
+      "audienceRelevance": 62,
+      "judgment": "Perspectiva mamei poate oferi sprijin real altor familii; verific inițiativa."
+    },
+    {
+      "index": 79,
+      "fingerprint": "705c55372ccbc3f2809f6bc674530b18edbfc84a76a3b2fab85be7df86a537f4",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 31,
+      "audienceRelevance": 38,
+      "judgment": "Alergiile la brad sunt un avertisment sezonier."
+    },
+    {
+      "index": 80,
+      "fingerprint": "dc344c268997f32956c9c6bd21e5b55f56c3c30fc4869ce35de26080759090a0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 53,
+      "audienceRelevance": 58,
+      "judgment": "Expunerea datelor IKEA e o problemă de confidențialitate."
+    },
+    {
+      "index": 81,
+      "fingerprint": "e54d40d87c2c0a6000924e309d95c407298bec4493d3f00d9fa54dbb9cb45669",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 45,
+      "audienceRelevance": 29,
+      "judgment": "Posibila interdicție auto americană amplifică tensiunile comerciale."
+    },
+    {
+      "index": 82,
+      "fingerprint": "b49429e8c2991b287c7efe62eb9dac66ec8c281c505a710471a83fcc44f460e9",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 7,
+      "audienceRelevance": 16,
+      "judgment": "Mourinho contestă arbitrajul chiar după victorie."
+    },
+    {
+      "index": 83,
+      "fingerprint": "8104b4a5c7891b950142e0b3012c3cd5fa6413c6c5a40b8031a6d1737d640ecc",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 21,
+      "audienceRelevance": 57,
+      "judgment": "Reducerea TVA depinde de condiții nespecificate."
+    },
+    {
+      "index": 84,
+      "fingerprint": "6c36af9202afde0aa73d8dc64daaa779effff438f4d0d4bd4c9c226607fa7729",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 6,
+      "audienceRelevance": 26,
+      "judgment": "Norocul colecționarului britanic nu indică progres în reutilizare."
+    },
+    {
+      "index": 85,
+      "fingerprint": "d151a6fd0b26e4298f496c1eb5bc643592c084195116182430f75cf22732b026",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 24,
+      "audienceRelevance": 27,
+      "judgment": "Afirmația despre AirTag a declanșat o anchetă navală."
+    },
+    {
+      "index": 86,
+      "fingerprint": "a79f270c3bddc57cd8bf3b363e303bb397c9f47cbca7e200e601b08a116a8fa0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 62,
+      "audienceRelevance": 69,
+      "judgment": "Aceeași deschidere A0, cu economii încă ipotetice."
+    },
+    {
+      "index": 87,
+      "fingerprint": "db17d3fe09413ceb00d8c53de862c56297ce126a11c82cca6598a25c262e2fb0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 22,
+      "audienceRelevance": 25,
+      "judgment": "Crima din Franța nu permite un unghi pozitiv."
+    },
+    {
+      "index": 88,
+      "fingerprint": "3c0b1c06bc9ad527270207960a607c4eca34ccd0b6e1c399aae65495f176796a",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 36,
+      "audienceRelevance": 40,
+      "judgment": "Tratamentul contra ploșnițelor așteaptă votul municipal."
+    },
+    {
+      "index": 89,
+      "fingerprint": "3e64a0d3230986ace3718ff5811038994a718cf7c28f1c478fb9149471cb3f58",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 8,
+      "audienceRelevance": 12,
+      "judgment": "Reporturile promovează jocurile de noroc deja încheiate."
+    },
+    {
+      "index": 90,
+      "fingerprint": "9cf03d914b56bc343475c5a6e1a1ead7216e42b33e1eef58c57f3daae3acf625",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "candidate",
+      "positivity": 77,
+      "impact": 57,
+      "audienceRelevance": 76,
+      "judgment": "Ghidul CNAS poate orienta pacienții către investigații decontate."
+    },
+    {
+      "index": 91,
+      "fingerprint": "bbe27c6104085af4ac8029f63d58080d0ec1452024b4834c6d0cf442caa94e47",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 54,
+      "audienceRelevance": 62,
+      "judgment": "Fizioterapeuții avertizează că accesul riscă să scadă."
+    },
+    {
+      "index": 92,
+      "fingerprint": "d135836dd4ae73f18c82a9959a74e22c46e9d3496d012bd3cf6defa93a50ad75",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "candidate",
+      "positivity": 74,
+      "impact": 40,
+      "audienceRelevance": 51,
+      "judgment": "Două persoane din Alba au obținut recunoașterea identității în acte."
+    },
+    {
+      "index": 93,
+      "fingerprint": "14a7d94af511960764a2189f1b51a233452c59458ee295379b8bfe8c90ed31e4",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 51,
+      "audienceRelevance": 29,
+      "judgment": "Fortificarea frontierei finlandeze reflectă amenințarea militară."
+    },
+    {
+      "index": 94,
+      "fingerprint": "bbbeed98b3ea016a778ab911900b8a11b765c391bf4ddf3bca9f56e2559d8710",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 39,
+      "audienceRelevance": 24,
+      "judgment": "Cerințele poloneze de securitate vizează firmele de stat de acolo."
+    },
+    {
+      "index": 95,
+      "fingerprint": "61e6d6f19562523e0aa9f3ce104da69852eb44261fb062a682a85a3ca2a61cbb",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 17,
+      "audienceRelevance": 22,
+      "judgment": "Negocierile pentru comisiile Senatului sunt joc politic."
+    },
+    {
+      "index": 96,
+      "fingerprint": "854d9f8a66fc90cde7faecd21d762915bde02745c5957ae7c6af4a18670ec6a0",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 43,
+      "audienceRelevance": 28,
+      "judgment": "Deportările în Rwanda rămân un proiect controversat."
+    },
+    {
+      "index": 97,
+      "fingerprint": "8e3d3f5de3743bb17124390be284f3759468108b1d2f2fc8eeaa9ec64b1a7127",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 23,
+      "audienceRelevance": 19,
+      "judgment": "Demisia ambasadorului ucrainean schimbă personalul diplomatic."
+    },
+    {
+      "index": 98,
+      "fingerprint": "200e5479471a7d16dc3e2402b27401c6087fc94bd9e5a1e8cba8d66f14de444d",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 28,
+      "audienceRelevance": 53,
+      "judgment": "Grindeanu nu promite înghețarea impozitelor locale."
+    },
+    {
+      "index": 99,
+      "fingerprint": "96f703c2852b0c2ee2e255d6c072ff8f429deabf54d7e534c0ec15cf322a7ceb",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 26,
+      "audienceRelevance": 29,
+      "judgment": "Interdicțiile de Crăciun pe DN7 privesc camioanele."
+    },
+    {
+      "index": 100,
+      "fingerprint": "c9d86ce2e854ff625bc32152ad4f8cc86450aef280810619db6d9d7768177b13",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 22,
+      "audienceRelevance": 18,
+      "judgment": "Rusia cere acces la ancheta exploziilor sârbești."
+    },
+    {
+      "index": 101,
+      "fingerprint": "5d58bf266f117b84eb24909209541627f263b2da087a572dd270f6aad2dec445",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 23,
+      "audienceRelevance": 29,
+      "judgment": "Revocarea cerută de PNL alimentează disputa parlamentară."
+    },
+    {
+      "index": 102,
+      "fingerprint": "889156e7dc8dcc18e5d8ce66e03b17181c83dbc8cc551afeebd87f8baf6af950",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 55,
+      "audienceRelevance": 52,
+      "judgment": "Avertismentul fiscal temperează bilanțul corecțiilor."
+    },
+    {
+      "index": 103,
+      "fingerprint": "0bc22a494bbe7355bc4cc57d54f9e11d925e2e3b0f0e817b50b49a42c2d5a068",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 8,
+      "audienceRelevance": 29,
+      "judgment": "Istoria becurilor de brad nu are un episod nou."
+    },
+    {
+      "index": 104,
+      "fingerprint": "5124d15c40b2488f9ad18f20029256bf6919643f7ad526988d33333a47dad3bc",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 62,
+      "audienceRelevance": 58,
+      "judgment": "Reducerea fondurilor școlii amenință cu proteste."
+    },
+    {
+      "index": 105,
+      "fingerprint": "fedc6396f6781569eb5e12880337064d1ae04711c22d0c664d4a0449def3bcf2",
+      "assessedAt": "2026-12-26T06:28:58.904Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 18,
+      "audienceRelevance": 19,
+      "judgment": "Incendiul din garsonieră trimite familia la spital."
+    }
+  ]
+}

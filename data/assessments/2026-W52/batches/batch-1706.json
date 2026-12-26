@@ -1,0 +1,134 @@
+{
+  "assessments": [
+    {
+      "index": 1706,
+      "fingerprint": "e7fb439ef4f569bd64192d8d1fe173b4cf0e02fd80395603f1478f71dd572fdd",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 29,
+      "audienceRelevance": 35,
+      "judgment": "Avancronică pentru partida de sâmbătă, depășită luni."
+    },
+    {
+      "index": 1707,
+      "fingerprint": "7a847a2b06fac99ddb4cd9ec79ecd569c7bb3e235b7a6783348b336f1198d69c",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 77,
+      "impact": 23,
+      "audienceRelevance": 29,
+      "judgment": "Record festiv indian cu flori, fără beneficiu colectiv distinct."
+    },
+    {
+      "index": 1708,
+      "fingerprint": "66384bcaea27917880eae23b7c408600463dfc348b33258389e7fd6bcb071028",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 41,
+      "audienceRelevance": 30,
+      "judgment": "Investigație finlandeză despre o nouă posibilă incursiune."
+    },
+    {
+      "index": 1709,
+      "fingerprint": "47743536e8dad33de5dcfaa3ca02d5f0dee00250938c10df1654d3d38d8b8ab1",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 19,
+      "audienceRelevance": 36,
+      "judgment": "Memorie culinară personală cu final nostalgic."
+    },
+    {
+      "index": 1710,
+      "fingerprint": "bf9940951ea0fd262f7a8a43712815ab2ecfc00ec4962ccb6f4b0487b2f94e99",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 36,
+      "audienceRelevance": 55,
+      "judgment": "Instalațiile rămân vizitabile, dar extrasul nu precizează locul sau autorii."
+    },
+    {
+      "index": 1711,
+      "fingerprint": "cdfcc2d00cde4dbfb405214b85a3f629d7f4e52b27d568c0d43826a5fb2a55e2",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 22,
+      "audienceRelevance": 39,
+      "judgment": "Dilema unui părinte despre magia Moșului."
+    },
+    {
+      "index": 1712,
+      "fingerprint": "41d49e38e6cbbe54a7d1f76b3f778595030b3a2509867dc25480b63d7ade7460",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 51,
+      "audienceRelevance": 42,
+      "judgment": "Confirmă încetarea armistițiului scurt și acuzațiile reciproce."
+    },
+    {
+      "index": 1713,
+      "fingerprint": "e45fd1b95152e6a641b66e5f491a1dd232130e86f7ecad3057e2d59efa71702d",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 43,
+      "audienceRelevance": 28,
+      "judgment": "Furtuni americane cu pene de curent și zboruri perturbate."
+    },
+    {
+      "index": 1714,
+      "fingerprint": "b7c81cc0bdfeda43f7763ecb46aab657506f597202ceb33a270b7f1f41012303",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 41,
+      "audienceRelevance": 30,
+      "judgment": "Record termic de Crăciun la São Paulo."
+    },
+    {
+      "index": 1715,
+      "fingerprint": "c77a7493eb1e218bcfbd4a34e7f1125d84ae1648001ba60bcd3b90796825ac0a",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 64,
+      "audienceRelevance": 44,
+      "judgment": "Decret de înrolare masivă în armata rusă."
+    },
+    {
+      "index": 1716,
+      "fingerprint": "a9c0489591d095bf04068da54d417a4f641f4a004323be2a3cfd8264a6aefede",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 11,
+      "audienceRelevance": 18,
+      "judgment": "Eveniment privat din familia actriței americane."
+    },
+    {
+      "index": 1717,
+      "fingerprint": "1c1cc22678171c152f6e8daf510772edcb53ff457ecea19e798de0dda193110e",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 58,
+      "audienceRelevance": 67,
+      "judgment": "Redeschideri feroviare anterioare încadrate într-un bilanț modest."
+    },
+    {
+      "index": 1718,
+      "fingerprint": "a14ce001064c5499216885d0f7f302d25b5b55f1553209fffb9788b9a4380598",
+      "assessedAt": "2026-12-26T06:44:57.337Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 53,
+      "audienceRelevance": 63,
+      "judgment": "Comparație economică pe decenii cu exemple de consum extreme."
+    }
+  ]
+}

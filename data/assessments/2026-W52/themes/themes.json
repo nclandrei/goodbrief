@@ -1,0 +1,60 @@
+{
+  "weekId":"2026-W52",
+  "sendDate":"2026-12-28",
+  "candidatesConsidered":[
+    "31 decembrie: Henri Matisse și decupajele sale în guașă",
+    "31 decembrie: Plugul mare cu ștergare și colaci",
+    "31 decembrie: căiuții cu panglici din nordul Moldovei",
+    "31 decembrie spre 1 ianuarie: ceasul de la miezul nopții",
+    "1 ianuarie: florile de hârtie ale Sorcovei",
+    "1 ianuarie: Semănatul cu boabe de grâu",
+    "1 ianuarie: 20 de ani de la aderarea României la UE",
+    "3 ianuarie: aniversarea lui J.R.R. Tolkien și lumea hărților imaginare",
+    "Din ediție: pâinicile cu hamei din atlasul culinar al orașului Târgu Mureș",
+    "Din ediție: cele trei case restaurate la Sighetu Marmației"
+  ],
+  "themes":[
+    {
+      "id":"la-miezul-noptii","name":"La miezul nopții","hookType":"date",
+      "hook":"În noaptea de 31 decembrie spre 1 ianuarie, ceasul bate miezul nopții peste acoperișurile cu ochi ale Sibiului.",
+      "evidence":[{"claim":"Revelionul marchează trecerea dintre ani la miezul nopții, din 31 decembrie spre 1 ianuarie.","url":"https://agerpres.ro/documentare/2017/12/07/documentar-anul-nou-traditii-si-obiceiuri--28980"},{"claim":"Lucarnele în formă de ochi sunt specifice acoperișurilor din Sibiu.","url":"https://en.wikipedia.org/wiki/Eyes_of_Sibiu"}],
+      "concept":"Un ceas de perete plutește deasupra Sibiului ca o lună de alamă. Pendulul verde face numărătoarea în locul nostru.",
+      "headerArt":{
+        "style":"Afiș nocturn Art Deco în serigrafie cu cerneală aurie",
+        "scene":"Cer albastru închis, lucarnele cu ochi ale Sibiului, un ceas auriu cu limbile la miezul nopții. Fundal fix; cadranul și pendulul GB sunt în banda centrală a pătratului.",
+        "motion":"Doar pendulul GB se leagănă în banda centrală, de la stânga la dreapta și înapoi, pe fundal nemișcat.",
+        "logoRole":"Pătratul verde GB zâmbitor este greutatea pendulului de alamă.",
+        "alt":"Un pendul verde GB se leagănă peste acoperișurile Sibiului la miezul nopții."
+      },
+      "palette":{"page":"#e9edf7","accent":"#234372","band":"#102444","bandText":"#ffe7af"},"garland":"✦ · ◆ · ✦"
+    },
+    {
+      "id":"sorcova","name":"Sorcova","hookType":"tradition",
+      "hook":"În dimineața de 1 ianuarie, copiii merg cu Sorcova, o crenguță împodobită cu flori de hârtie, să le ureze gazdelor sănătate.",
+      "evidence":[{"claim":"Copiii merg cu Sorcova în dimineața Anului Nou, pe 1 ianuarie.","url":"https://agerpres.ro/documentare/2024/12/30/traditii-de-anul-nou--1408976"},{"claim":"Florile de hârtie colorată și înclinarea ritmică a sorcovei.","url":"https://agerpres.ro/documentare/2017/12/07/documentar-anul-nou-traditii-si-obiceiuri--28980"}],
+      "concept":"Flori pliate din hârtie creponată și o panglică roșie pe fundal de in. În loc de artificii, o urare de dimineață.",
+      "headerArt":{
+        "style":"Colaj tactil din hârtie creponată și carton decupat",
+        "scene":"Pe in roz pal, o sorcovă cu flori de hârtie corai, galbene și roz stă oblic, cu GB în mijlocul florii mari. Toată acțiunea se află în banda centrală a pătratului, cu fundal fix.",
+        "motion":"Floarea GB se apleacă de două ori ca o urare și revine în banda centrală. Fundalul și celelalte flori rămân fixe.",
+        "logoRole":"GB zâmbește din mijlocul celei mai mari flori de pe sorcovă.",
+        "alt":"Floarea cu sigla GB dintr-o sorcovă de hârtie se înclină în semn de salut."
+      },
+      "palette":{"page":"#fcedea","accent":"#92284a","band":"#70203e","bandText":"#fff4eb"},"garland":"❀ · ✿ · ❀"
+    },
+    {
+      "id":"paine-cu-hamei","name":"Pâine cu hamei","hookType":"news",
+      "hook":"În atlasul culinar din Târgu Mureș am găsit o rețetă de pâinici cu maia și hamei într-un manuscris copiat în 1772.",
+      "evidence":[{"claim":"Atlasul prezintă o rețetă de pâine cu hamei și maia din manuscrisul din 1772.","url":"https://agerpres.ro/cultura-media/2026/12/23/mures-aproape-patru-secole-de-traditii-alimentare-si-istorie-locala-documentate-intr-o-platforma-onl--1625119"},{"claim":"Cartea copiată în 1772 include rețeta Pâinici cu maia și hamei.","url":"https://atlas.ultrasalix.com/"}],
+      "concept":"O gravură de carte de bucate în ocru și verde, cu hamei în loc de ramă. Pâinica din mijloc crește sub ochii cititorului și leagă atlasul de masa din deschiderea ediției.",
+      "headerArt":{
+        "style":"Linogravură de carte de bucate în trei cerneluri pe hârtie crem",
+        "scene":"O pâinică rumenă pe o lopată de brutărie, încadrată de conuri de hamei și spice gravate pe fond crem. Sigla GB este în centrul pâinii în banda mediană a pătratului, fundalul rămâne fix.",
+        "motion":"Numai pâinica GB crește rotundă, lasă să iasă doi aburi și se așază la loc în banda centrală, pe fundal nemișcat.",
+        "logoRole":"GB este emblema verde zâmbitoare de pe pâinica ce crește în cuptor.",
+        "alt":"O pâinică rumenă cu sigla GB crește între frunze de hamei și spice de grâu."
+      },
+      "palette":{"page":"#f7efdc","accent":"#66501c","band":"#37462a","bandText":"#fff4ce"},"garland":"❧ · ◆ · ☙"
+    }
+  ]
+}

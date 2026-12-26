@@ -1,0 +1,19 @@
+{
+  "output": "data/assessments/2026-W52/themes/paine-cu-hamei.gif",
+  "width": 512,
+  "height": 341,
+  "frames": 12,
+  "sourceFrames": 12,
+  "top": 10,
+  "colours": 128,
+  "lossy": 30,
+  "posterColor": "#ddc7a6",
+  "movingShare": 0.388,
+  "bytes": 227710,
+  "firstFrameBytes": 20236,
+  "budget": {
+    "maxBytes": 300000,
+    "maxFirstBytes": 100000
+  },
+  "withinBudget": true
+}

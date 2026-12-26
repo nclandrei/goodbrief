@@ -1,0 +1,504 @@
+{
+  "assessments": [
+    {
+      "index": 506,
+      "fingerprint": "a1a1cadd6bc68285d79f408f4cf55e5254363e7de1a6ca80b42b7568d8955803",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 37,
+      "audienceRelevance": 52,
+      "judgment": "Reconstituirea fricii din decembrie 1989 e istorie tragică."
+    },
+    {
+      "index": 507,
+      "fingerprint": "893290dea13692025890058d101086c425f53200ab6849ceb86ffb667cfb47f7",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 13,
+      "audienceRelevance": 16,
+      "judgment": "Răsturnarea din Berceni s-a soldat cu spitalizare."
+    },
+    {
+      "index": 508,
+      "fingerprint": "14daea881927b36469fe318de82818713623c24a9941a2f8b12e76034a74bd0e",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "candidate",
+      "positivity": 87,
+      "impact": 72,
+      "audienceRelevance": 67,
+      "judgment": "Lecțiile video gratuite din Cluj pot reduce costul pregătirii pentru Bac oriunde în țară."
+    },
+    {
+      "index": 509,
+      "fingerprint": "ecc6d7ee7a819afb61d873b4c5418beff123330ee6a0f387b32bfe71f30c87b7",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 15,
+      "audienceRelevance": 18,
+      "judgment": "Imagini cu impactul asupra pietonului din Filipești."
+    },
+    {
+      "index": 510,
+      "fingerprint": "71e523bf28719d30a1a34c4f72f2b4d5a61662e32e647e709a4f37d77d89ea92",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "candidate",
+      "positivity": 84,
+      "impact": 52,
+      "audienceRelevance": 47,
+      "judgment": "Cadouri deja primite de 800 de copii ieșeni; verific suprapunerea cu alte caravane."
+    },
+    {
+      "index": 511,
+      "fingerprint": "c15adb0ab59c95021bb811cff0649b6771e74defe47968e12d73e1347003c628",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 48,
+      "audienceRelevance": 17,
+      "judgment": "Furtuna americană a întrerupt alimentarea electrică."
+    },
+    {
+      "index": 512,
+      "fingerprint": "c4c3ebd9b30014c1f3c29574a4676d1a6808b75c6b25fa8298d8a004f16f387a",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 20,
+      "audienceRelevance": 22,
+      "judgment": "Atacul câinilor a ucis animale la fermă."
+    },
+    {
+      "index": 513,
+      "fingerprint": "caa2c604ecafc4eb8fa0f02dfccd6473fbd478ed8412fd7823480ddd9c1af8c3",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 12,
+      "audienceRelevance": 20,
+      "judgment": "Hainele termice ascund dificultățile materiale ale familiei."
+    },
+    {
+      "index": 514,
+      "fingerprint": "c7d537612aff53ea312637c0d4fd9ab8a7dbc848ade09ba4d8f791cf3e7d27c8",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 11,
+      "audienceRelevance": 20,
+      "judgment": "Aglomerația de dinaintea Crăciunului a trecut."
+    },
+    {
+      "index": 515,
+      "fingerprint": "2809c71a940ce53e126521f613e909e3b8a56743ebd42df326e860c050024923",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 5,
+      "audienceRelevance": 13,
+      "judgment": "Bilanțul nașterilor la Hollywood e monden."
+    },
+    {
+      "index": 516,
+      "fingerprint": "22b5a7baac13a8b2d1a7f303869509bf21a5335ed03f129f35238f54819d127d",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 25,
+      "audienceRelevance": 34,
+      "judgment": "Agenda consiliului precedă hotărârea fiscală deja relatată."
+    },
+    {
+      "index": 517,
+      "fingerprint": "51f198f13983c9515bb22365b077048e8db486fb5a7b20729f6a656c4d831a0d",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 55,
+      "audienceRelevance": 51,
+      "judgment": "Deficitul de peste 120 de miliarde revine în rezumat."
+    },
+    {
+      "index": 518,
+      "fingerprint": "4aede1418648301418f54789df80383707b46ba84ff665524264f278e0003507",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 32,
+      "audienceRelevance": 32,
+      "judgment": "Demisia ministrului moldovean vine după scandal."
+    },
+    {
+      "index": 519,
+      "fingerprint": "03b977168b8b6c8c4f1568946de44696d1887ee9054956f0d0aa61a0968307ce",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 56,
+      "audienceRelevance": 58,
+      "judgment": "Declarația despre incursiunile rusești amplifică îngrijorarea."
+    },
+    {
+      "index": 520,
+      "fingerprint": "f8f16a4ce18e6f94630a7fd1bcca08f9c87a9b4c623b2722bbb7928b0edaaa8d",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 34,
+      "audienceRelevance": 32,
+      "judgment": "Legăturile oligarhilor sunt subiect de investigație politică."
+    },
+    {
+      "index": 521,
+      "fingerprint": "2d73ff81e93b10007f057cd14141df4d3eb755f1d8791e2a83889c8dbe9fd582",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 48,
+      "audienceRelevance": 33,
+      "judgment": "Alertele aeriene anunță noi riscuri în Ucraina."
+    },
+    {
+      "index": 522,
+      "fingerprint": "ad83c07be6c48249a33b1126b31aa8f3decd6bc2fec2b36b0e113b14fd5dbc9e",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 8,
+      "audienceRelevance": 12,
+      "judgment": "Titlul fără extras privește investiția lui Courtois în padel."
+    },
+    {
+      "index": 523,
+      "fingerprint": "cbcb00bb611acd3a13ff71489efa6169ff40a43094f57f25d1d5e469cedee898",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 6,
+      "audienceRelevance": 11,
+      "judgment": "Critică sportivă despre Donnarumma, fără rezumat."
+    },
+    {
+      "index": 524,
+      "fingerprint": "009dd8fcd7f1e36d05c586c50937773625f3447a0f6c875fbf36192ded89f4f4",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 31,
+      "audienceRelevance": 19,
+      "judgment": "Blocaj diplomatic OSCE anunțat fără explicații."
+    },
+    {
+      "index": 525,
+      "fingerprint": "ad41dae9f35947cb88e230b15d143070e36bbe95c96fb20c0acf3a9df39fd5c0",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 22,
+      "audienceRelevance": 30,
+      "judgment": "Sprijinul IMM pentru taxare apare doar ca poziție în titlu."
+    },
+    {
+      "index": 526,
+      "fingerprint": "359094a4109100598aa5a8223db1f019417ddbfab27835bf6250f902ddfdee20",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 33,
+      "audienceRelevance": 37,
+      "judgment": "Amendamente deja relatate, lipsesc detalii despre acceptare."
+    },
+    {
+      "index": 527,
+      "fingerprint": "cc71e1c10e8582092cb279425d254207ac7dc0e5e7e14a22f40025d41230cf1d",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 19,
+      "audienceRelevance": 30,
+      "judgment": "Bilanț bursier ambivalent, cu titlu incomplet și fără extras."
+    },
+    {
+      "index": 528,
+      "fingerprint": "bbd4145bac28514f46c553ae331fc3eeff04b3bed203ef79e80ecfc15b469ce2",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 47,
+      "audienceRelevance": 51,
+      "judgment": "Pregătirile de securitate maritimă nu au rezultate descrise în flux."
+    },
+    {
+      "index": 529,
+      "fingerprint": "279fd502bd878ff0db915b624e00bada27065f844127d577b88a7e94d5832e61",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 20,
+      "audienceRelevance": 11,
+      "judgment": "Întrebarea despre bombardarea Erevanului vine fără context."
+    },
+    {
+      "index": 530,
+      "fingerprint": "cc8221e1fe5b42f1d0294aaa6c579ad4b9eee6c2d1204d0cd698cefbc48e9480",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 33,
+      "audienceRelevance": 35,
+      "judgment": "Titlul naval nu oferă un bilanț al misiunii."
+    },
+    {
+      "index": 531,
+      "fingerprint": "6e3b77b3270c4176b6025f504a91f8c8b41945e61d5a013db3ff8c87a5e23a60",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 33,
+      "audienceRelevance": 23,
+      "judgment": "Atac asupra podului din Herson, fără detalii în știre."
+    },
+    {
+      "index": 532,
+      "fingerprint": "259cc3d5b44e8976ece9b8ab22bec3ae3057841b8bb427d33234ac5286a956ce",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 8,
+      "audienceRelevance": 15,
+      "judgment": "Doar anunț de cantonament pentru echipa craioveană."
+    },
+    {
+      "index": 533,
+      "fingerprint": "5c263869f1c33e4c3022430dd24e942aa0ceccbf1024831dba43716bbf6011b8",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 4,
+      "audienceRelevance": 10,
+      "judgment": "Titlu despre viața personală a Svitolinei, extras gol."
+    },
+    {
+      "index": 534,
+      "fingerprint": "302156aea677c7e57fba56195c588695ceea561b3554830959c24e9ad6265ab6",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 31,
+      "audienceRelevance": 49,
+      "judgment": "Curs specializat UMFST, fără informații despre acces în RSS."
+    },
+    {
+      "index": 535,
+      "fingerprint": "2d46471fb73c6fe249e1c40f537e14ac135f58b1c40281e2ddaaaee644b71704",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 35,
+      "audienceRelevance": 35,
+      "judgment": "Promisiune de indexare încă neîncasată conform titlului."
+    },
+    {
+      "index": 536,
+      "fingerprint": "f378a68b8fb82743abf699406103c90b0b63b43e25570bc1fdb1f27649ff2067",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 53,
+      "audienceRelevance": 31,
+      "judgment": "Aprobarea nucleară cehă e externă și nedetaliată."
+    },
+    {
+      "index": 537,
+      "fingerprint": "d80de1751f0d808996ed03d4f5c35e6f8552fc97434543f8dfdfdcb57db41010",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 35,
+      "audienceRelevance": 40,
+      "judgment": "Studiul apare fără extras și repetă reducerea cheltuielilor."
+    },
+    {
+      "index": 538,
+      "fingerprint": "1c13e50e6e8fbc38b8c38151a86855a8a5b5ccce9014ec4b10cedbd0d90a3ca3",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 6,
+      "audienceRelevance": 8,
+      "judgment": "Titlul indică doar înfrângerea echipei NHL."
+    },
+    {
+      "index": 539,
+      "fingerprint": "ec5928a805497d4b0f6a85b66b4a9a53b20b3ffa1a34c848c4b8f9768a3772ae",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 13,
+      "audienceRelevance": 20,
+      "judgment": "Locul zece în liga secundă nu are context în extras."
+    },
+    {
+      "index": 540,
+      "fingerprint": "0895790696fd9cda83e427771e4ffdebf0f78ab90787d6466efe65b090265aeb",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 26,
+      "audienceRelevance": 24,
+      "judgment": "Verdictul Rubiales privește abuzul, fără alte detalii."
+    },
+    {
+      "index": 541,
+      "fingerprint": "f1ea89b880a04ca620476b49b3c4cfc8415519e057e84c617280c968f336eabb",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 71,
+      "audienceRelevance": 37,
+      "judgment": "Transfer european semnificativ, dar titlul nu explică destinația banilor."
+    },
+    {
+      "index": 542,
+      "fingerprint": "b3b75eddbff8b29c35d9f6c0e088f59b6f2c72e63321f00c6c656a87573605b5",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 37,
+      "audienceRelevance": 41,
+      "judgment": "Solicitările PNL și USR nu au efect confirmat."
+    },
+    {
+      "index": 543,
+      "fingerprint": "542085f16e9f71622cacf3857eab6c6ea5646184002a3dc5dc10f15dc2342ece",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 50,
+      "audienceRelevance": 48,
+      "judgment": "Lista AMOFM expiră curând și nu indică noi angajări."
+    },
+    {
+      "index": 544,
+      "fingerprint": "cac859b164d488fa1537b054b8f3d7bc5205693bf66251a3911c67642a688418",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 40,
+      "audienceRelevance": 46,
+      "judgment": "Bugetul cultural crește pe fondul unui boicot posibil."
+    },
+    {
+      "index": 545,
+      "fingerprint": "9d722162a5f9fd8f7cf19bba3ac0ea77bf3728dae678d2a0a9ede29ba9e25117",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 54,
+      "audienceRelevance": 47,
+      "judgment": "Ultimatumul Washingtonului repetă condiționarea garanțiilor."
+    },
+    {
+      "index": 546,
+      "fingerprint": "673bf8d6b4a1be9b057e1201f89cb9e0385be42a700de4a157f8a91cf33f427d",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 39,
+      "audienceRelevance": 62,
+      "judgment": "Disparitățile imobiliare nu indică acces mai bun la locuințe."
+    },
+    {
+      "index": 547,
+      "fingerprint": "9af5288628b5b70ed622c7d4a7c01504547edb85ebb0cf189880531bfd13327a",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 15,
+      "audienceRelevance": 22,
+      "judgment": "Vânzările YZZY sunt promovate de fondator."
+    },
+    {
+      "index": 548,
+      "fingerprint": "88750468aa4df5fccaa4cbba0b1ca3bc70dba1c84468514207e49f71e6388793",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 24,
+      "audienceRelevance": 20,
+      "judgment": "Acord de carieră pentru Lagarde fără impact public direct."
+    },
+    {
+      "index": 549,
+      "fingerprint": "f8feaacb438c8e52ccea2c3268ab8c109baacc0deb212a255c2cc8908ea11e75",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 11,
+      "audienceRelevance": 14,
+      "judgment": "Anunț de recrutare pentru conducerea Romtehnica."
+    },
+    {
+      "index": 550,
+      "fingerprint": "05dcb9c6889b2f1903610ef6df42f8a1c6357b561c9131f32dfe9da665dca00e",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 62,
+      "audienceRelevance": 69,
+      "judgment": "Creșterea incidentelor informatice semnalează vulnerabilitate."
+    },
+    {
+      "index": 551,
+      "fingerprint": "48b372ffef8cb746b235457e36bf78bfff61bfd7180d82d5ecbf1123635972f9",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 28,
+      "audienceRelevance": 44,
+      "judgment": "Alinierea cotațiilor electrice este explicit conjuncturală."
+    },
+    {
+      "index": 552,
+      "fingerprint": "a13bd2e7458a201b9871fece30fa2f1504eea66a4e0c5328f8d217872f5cc3d4",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 18,
+      "audienceRelevance": 24,
+      "judgment": "Lansare de consultanță pentru tranzacții între firme."
+    },
+    {
+      "index": 553,
+      "fingerprint": "df058caea56af6654050d5b84157fc4003b1bba26af093ca238973e9913d9bf9",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 27,
+      "audienceRelevance": 27,
+      "judgment": "Graficul despre mită reambalează cazul Cugir."
+    },
+    {
+      "index": 554,
+      "fingerprint": "be53ba131402dbd6d2a95b95165a29d6ebcf1042bbf5fa41322dbca32fe62fab",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 55,
+      "audienceRelevance": 73,
+      "judgment": "Ghidul vine după compromiterea datelor din retail."
+    },
+    {
+      "index": 555,
+      "fingerprint": "8936dab2b56442973bf683ad2c80f1d46b1e7afeeb1dc6afb92d03dacb133fd3",
+      "assessedAt": "2026-12-26T06:33:28.797Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 39,
+      "audienceRelevance": 46,
+      "judgment": "Indexarea guvernamentală complică vestea taxelor plafonate."
+    }
+  ]
+}

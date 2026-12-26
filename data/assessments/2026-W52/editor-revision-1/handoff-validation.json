@@ -1,0 +1,17 @@
+{
+  "weekId": "2026-W52",
+  "originalProofHash": "4ce47983e1be4d2be1ac462fb482c1ff61a3a88caf0cfb5cf445f3e57baed601",
+  "revisedProofHash": "2d4376f53615f522e4962fe00ae3a083499c349897f97aa5fec1086798b75e34",
+  "draftHash": "102efa7b6a7e9ea89bac057ce5a2f8cd1279ccb18dc71bf7c5c75429ee0f6537",
+  "headerSha256": "ddb1a02e4c67d75546565577e67fd6df36a5404a69a9dbdfce0e8edc3d8405af",
+  "deliverySha256": "f7b9f6f09a2fe8adc39eeea10d917514b58288e8289270014a4216e4e0587552",
+  "draftApproved": false,
+  "storiesAndScoresUnchanged": true,
+  "selected": 10,
+  "testEmail": {
+    "emailId": "01a2b162-8a4c-790c-bc68-24aac48f3a2f",
+    "recipientCount": 1,
+    "matchesInspectedNewsletter": true,
+    "headerInline": true
+  }
+}
