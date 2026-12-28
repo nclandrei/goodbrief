@@ -6,7 +6,8 @@
   "deliverySha256": "48065a2f30404ca2298dc8fe0ba298833101f3d44ea81f20bd3b7bacd0eb2bbd",
   "segmentId": "849b57ed-492d-447e-8c06-d2d86a7c8468",
   "scheduledAt": "2026-12-28T07:00:00.000Z",
-  "remoteStatus": "scheduled",
+  "remoteStatus": "sent",
   "createdAt": "2026-12-27 22:24:22.404877+00",
-  "reconciledAt": "2026-12-28T01:03:36.710Z"
+  "reconciledAt": "2026-12-28T13:13:56.260Z",
+  "sentAt": "2026-12-28T07:00:57.787Z"
 }
