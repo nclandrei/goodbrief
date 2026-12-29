@@ -9,6 +9,14 @@ Romanian positive news newsletter web app (goodbrief.ro). Core audience: educate
 - **Content:** Markdown files in `content/issues/`
 - **Hosting:** Cloudflare Pages
 
+## Safe development and proof
+
+- Work directly on `main` only; no feature branches or PRs. Production is read-only for debugging. Require explicit authorization for pushes (Pages deploys automatically), deployments, shared writes, workflow dispatch, schedule changes and actual sends including tests. The operational recipes below are not authorization. Keep recipient data and credentials out of recordings and logs.
+- Match CI with Node 20 and `npm ci`. Check that `data/raw` inputs are JSON, not Git LFS pointers. Use disposable copies for scripts that mutate drafts, ledgers or receipts; don't run weekly preparation, ingest, alerts, approval or delivery as smoke tests. Astro dev serves the site, not the Cloudflare subscription backend.
+- Use `proving-changes` when available. Reproduce on unchanged code, then replay the same fixture, week, clock and viewport. For UI record before/after video: navigate `/issues` → a published issue, reload with `?utm_medium=share`, then without. Verify `#shared-banner` only shows on the shared visit and the article still matches the Markdown. Block analytics and stub `/api/subscribe`; inspect the request and exercise an error without adding a subscriber.
+- For email, render a local fixture with `node --import tsx --test tests/newsletter-email.test.ts tests/sharing.test.ts`. Check rendered HTML against draft story order, inbox summary, share destinations and the absence of the retired subtitle. For timing changes report median render ms and HTML bytes over repeated identical renders, with sample count.
+- For delivery, run `node --import tsx --test tests/newsletter-delivery.test.ts tests/newsletter-schedule.test.ts tests/send-readiness.test.ts tests/publish-issue.test.ts`. Check mocked calls and manifest state: exact approved week schedules once across retries, changed or wrong-week content must not send, scheduled is not delivered. Distinguish local evidence from an actual provider receipt and report unverified paths.
+
 ## Commands
 
 ```bash
@@ -19,7 +27,7 @@ npm run preview     # Preview production build
 npm run check       # TypeScript check
 npm run test        # Run Node.js test suite (tests/*.test.ts)
 
-# Email Development & Testing (requires RESEND_API_KEY, TEST_EMAIL env vars)
+# Email development (actual test sends require RESEND_API_KEY, TEST_EMAIL and authorization)
 npm run email:dev                           # React Email dev server (localhost:3001)
 npm run email:preview -- --week 2026-W02    # Preview newsletter HTML in browser
 npm run email:test -- --week 2026-W02       # Send test newsletter to TEST_EMAIL
@@ -78,9 +86,6 @@ docs/               # Optional plans/specs only when a task explicitly asks for 
 
 public/             # Static assets
 ```
-
-## Git Workflow
-We use trunk-based development: always commit and merge straight to `main`. Never open pull requests or create feature branches, and don't ask about PRs.
 
 ## Documentation
 
