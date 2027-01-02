@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 466,
+      "fingerprint": "b885d0b61ecf3f0eec3e729a49505d633cc3d69feff072f9bb98f4262f53e08b",
+      "assessedAt": "2027-01-02T06:08:06.847Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 26,
+      "audienceRelevance": 26,
+      "judgment": "Emigrarea șoferului ceh sfârșește pe front."
+    },
+    {
+      "index": 467,
+      "fingerprint": "49b1e69dbc7a36f3ad4fd2463fb29016988c39a0cd3307c2ba25273e4106cb8c",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 43,
+      "audienceRelevance": 38,
+      "judgment": "Suspiciune de omor urmat de sinucidere în Capitală."
+    },
+    {
+      "index": 468,
+      "fingerprint": "24b2d856d1ec46497bb60a78f71e50ef2b52704c3041bae2693bcdf689fb9cda",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 84,
+      "audienceRelevance": 85,
+      "judgment": "Două decenii în UE se pot vedea în kilometrii de drum rapid, verific definițiile."
+    },
+    {
+      "index": 469,
+      "fingerprint": "71a0075b36dae87e1bfacff5e9a2c42a8b529a908258d8a2396c1a36bdab1992",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 38,
+      "audienceRelevance": 22,
+      "judgment": "Reia convocarea urgentă a Consiliului de Securitate."
+    },
+    {
+      "index": 470,
+      "fingerprint": "9fefb9f3384e8932b2cc3131eb68c20cb6116df4c7cb660220673436b19c901b",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 62,
+      "audienceRelevance": 57,
+      "judgment": "Mesaje de pericol aerian în două județe estice."
+    },
+    {
+      "index": 471,
+      "fingerprint": "0f598a91ff2770aae06d64dc90e74e380e20ee594196d493ea35fef2cf7a8e3c",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 45,
+      "audienceRelevance": 31,
+      "judgment": "Coliziune mortală pe șoseaua din Bălești."
+    },
+    {
+      "index": 472,
+      "fingerprint": "5e3fa58ce78bf204491d798587a378696e1e7e198ba7e8a5276133f972398008",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 56,
+      "audienceRelevance": 52,
+      "judgment": "Validarea procedurii bugetului nu atestă rezultate sociale."
+    },
+    {
+      "index": 473,
+      "fingerprint": "433d1f15fc76fee6821128a51206e94888331c226d26d3061b1936e71d4b74cf",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 17,
+      "audienceRelevance": 16,
+      "judgment": "Problemele fizice ale lui Alaba limitează minutele de joc."
+    },
+    {
+      "index": 474,
+      "fingerprint": "13624fc253d200bf45a7e55e8e20b6c4ee93d7978856fb81d365555616872c1d",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 61,
+      "audienceRelevance": 55,
+      "judgment": "Comunicat politic despre majorări, fără verificarea plăților."
+    },
+    {
+      "index": 475,
+      "fingerprint": "f195fc9ac4c0832ee1d730108b75cda00e487da10497894d78f926dde73201a5",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 69,
+      "impact": 22,
+      "audienceRelevance": 41,
+      "judgment": "Aprecierea lui Chivu e mărturie de vestiar, nu performanță nouă."
+    },
+    {
+      "index": 476,
+      "fingerprint": "95c722da8b212152ac74803599a50c54ebed5e5a0ea017d3a2a577ac71730c02",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 59,
+      "audienceRelevance": 44,
+      "judgment": "Restituiri efective ca serviciu, dar doar pentru transport de marfă greu."
+    },
+    {
+      "index": 477,
+      "fingerprint": "3880340aeb4f45e1e77bf6bca981c34b30a95bec64a1820fb5b0eaf1a3243775",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "candidate",
+      "positivity": 69,
+      "impact": 78,
+      "audienceRelevance": 66,
+      "judgment": "Deficitul la unsprezece luni scade în timp ce cresc investițiile, indicator comparabil."
+    },
+    {
+      "index": 478,
+      "fingerprint": "a5f975042d6cf46c5274079b53893ad573d3d7a62bab9e96e2cd92a23b35a2cc",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 24,
+      "audienceRelevance": 28,
+      "judgment": "Salazar e îngrijorat pentru țara de origine."
+    },
+    {
+      "index": 479,
+      "fingerprint": "8ddc223f34de193a337009a12a05dd66de612ecede680bc639194f069459b8d4",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 55,
+      "audienceRelevance": 39,
+      "judgment": "Motivarea CCR detaliază aceeași respingere a obiecției."
+    },
+    {
+      "index": 480,
+      "fingerprint": "dbe3e9448947014aa5cc2ad06ca74d3905c1fa3833dd8574bb7408cbe245b1b8",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 60,
+      "audienceRelevance": 38,
+      "judgment": "Compromis italian privind oprirea temporară a livrărilor militare."
+    },
+    {
+      "index": 481,
+      "fingerprint": "c1e9d8740818d7d01db150a6274744cbc109036d525fd44cb3cdc616e037ef39",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 41,
+      "audienceRelevance": 27,
+      "judgment": "Mandat pentru Feijoo, învestirea nu are dată."
+    },
+    {
+      "index": 482,
+      "fingerprint": "87153ab0e92439551977af79230c6cb9a7496712eedde2f8ac40a8143b9b5ddd",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 27,
+      "audienceRelevance": 52,
+      "judgment": "Opinia directoarei Berlinalei despre estetica AI."
+    },
+    {
+      "index": 483,
+      "fingerprint": "fa6fc5ad7d4bfe828ce708fffc7846e39fe6320494e50258dc0f39fdafa1092c",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 56,
+      "audienceRelevance": 46,
+      "judgment": "Consultarea ghidurilor pentru irigații nu deschide finanțarea."
+    },
+    {
+      "index": 484,
+      "fingerprint": "a7ee74e89c56ee769e058286b4dbda718674e926fa691459f0343703409770fd",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 49,
+      "audienceRelevance": 44,
+      "judgment": "Rezerve suficiente pentru un consum de sărbători deja trecut."
+    },
+    {
+      "index": 485,
+      "fingerprint": "c6d19ad44b0a4b3c40fc37555fedfa8058ab7be59d468c120d1467aaefb64a82",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 23,
+      "audienceRelevance": 19,
+      "judgment": "Finanțarea protestelor din Minnesota e invocată fără probe."
+    },
+    {
+      "index": 486,
+      "fingerprint": "134c6eb17d9fd7573860f177f0b9d8423e7d7b535fca4a795afc488ea253f465",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 55,
+      "audienceRelevance": 45,
+      "judgment": "Ecologizarea depozitelor de cenușă depinde de un transfer contestat."
+    },
+    {
+      "index": 487,
+      "fingerprint": "53b0a71e2b35608d418db20ee27961e409e8c2fd4162e2be340a7a067eee2a49",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 16,
+      "audienceRelevance": 22,
+      "judgment": "Pogba cere îngăduință pentru echipa aflată în declin."
+    },
+    {
+      "index": 488,
+      "fingerprint": "a2d5fdd14dd69880d72e96002d788593d1fa825a1186e610e4c409b11c0dfb96",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 26,
+      "audienceRelevance": 28,
+      "judgment": "Temperaturi pentru 1 ianuarie, prognoză consumată până luni."
+    },
+    {
+      "index": 489,
+      "fingerprint": "10322070b17a0aef9f866c26b877553aba441bd5777eed16a6e490cf5aca0a21",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 23,
+      "audienceRelevance": 15,
+      "judgment": "Producătorul de rom doar monitorizează criza cubaneză."
+    },
+    {
+      "index": 490,
+      "fingerprint": "1a56f1e0351da3e5876b73daa5f99238576c6a7702538c58289224608facef82",
+      "assessedAt": "2027-01-02T06:08:06.848Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 54,
+      "audienceRelevance": 58,
+      "judgment": "Calendar util familiilor, plata alocațiilor este cea obișnuită."
+    }
+  ]
+}

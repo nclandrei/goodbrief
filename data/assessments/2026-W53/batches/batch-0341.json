@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 341,
+      "fingerprint": "204cd1ac910ffd53484c13813b85ee61fa6330071df49b68ef2e4b207a799b20",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 34,
+      "audienceRelevance": 17,
+      "judgment": "Cererea ruso-chineză precedă convocarea deja relatată."
+    },
+    {
+      "index": 342,
+      "fingerprint": "dde876f7ef7563e76b9089dfea7108bca469b9570ab2aeb1b0226d8e28365996",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 8,
+      "audienceRelevance": 18,
+      "judgment": "Dezmințirea despre Max ține de protocolul Vaticanului."
+    },
+    {
+      "index": 343,
+      "fingerprint": "e15c773db58a596941344396932f5c12c5f56c8c0582718b757b40ef9d93fac0",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 69,
+      "audienceRelevance": 47,
+      "judgment": "Contribuția militară PURL repetă hotărârea guvernului."
+    },
+    {
+      "index": 344,
+      "fingerprint": "accaa2332d9c91dda2f7a9d3df3122b4d615f651a832eade06e57f414bb54408",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 64,
+      "audienceRelevance": 49,
+      "judgment": "Echilibrarea bugetelor județene susține cheltuieli, fără serviciu distinct."
+    },
+    {
+      "index": 345,
+      "fingerprint": "980d81e995d58ceedcd6c520e300c36a7f5a7a53cafadb908e4656e5df7283d8",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 39,
+      "audienceRelevance": 42,
+      "judgment": "Dispariția editoarei este o pierdere culturală."
+    },
+    {
+      "index": 346,
+      "fingerprint": "550a725bbe1c79f8b500384d4f31e258819e9ac94f6ba9e7e368c372639a7a72",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 19,
+      "audienceRelevance": 17,
+      "judgment": "Polemica Trump–Macron revine în citate extinse."
+    },
+    {
+      "index": 347,
+      "fingerprint": "07add587920a186f3aa26ea0018f9bfee010f6085d82b9c3ba22b1d242a7eb81",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 25,
+      "audienceRelevance": 37,
+      "judgment": "Debut reușit la hochei juvenil, nu rezultatul turneului."
+    },
+    {
+      "index": 348,
+      "fingerprint": "d45544a59b524800d388beadd3f29746d62d495d3d05c379343217ca60b00793",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 28,
+      "audienceRelevance": 29,
+      "judgment": "Îndemn la dialog deja comunicat de MAE."
+    },
+    {
+      "index": 349,
+      "fingerprint": "fed2999249fd39a6c0ad2f2555d9938b064596f06d3dc6eed6848b5a0b9b9a9d",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 44,
+      "audienceRelevance": 19,
+      "judgment": "Retorică extremă în discursul președintelui cubanez."
+    },
+    {
+      "index": 350,
+      "fingerprint": "e4bb4d0e9e915686fe62f8eebd9d10f29b00ce2d5462118fde00e8c7423f88b8",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 65,
+      "audienceRelevance": 52,
+      "judgment": "Banii pentru facturi privesc lucrări deja executate."
+    },
+    {
+      "index": 351,
+      "fingerprint": "5b70969ba5f3e133986bab7f64c4b41eb49ba11af8fcaeb6564e5c9d7b517942",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 50,
+      "audienceRelevance": 64,
+      "judgment": "Apel la solidaritate pe fondul aglomerării urgențelor."
+    },
+    {
+      "index": 352,
+      "fingerprint": "ece47ac456a1e3d28f151f73affbd87cf37172e640b648f40349add330b42249",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 39,
+      "audienceRelevance": 36,
+      "judgment": "Ordine de zi depășită de alocările votate."
+    },
+    {
+      "index": 353,
+      "fingerprint": "483cb99e82e0e62f454b6020fb7126859c7a45036f6c01055e862bb9108e9d36",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 69,
+      "audienceRelevance": 78,
+      "judgment": "Același formular ANRE încă neaprobat pentru clienții casnici."
+    },
+    {
+      "index": 354,
+      "fingerprint": "ffd015e36823204a530f8a2ad779ed5d898566b819723face35ebad84503e642",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 40,
+      "audienceRelevance": 40,
+      "judgment": "Reapare disputa privind datoriile termocentralei din Craiova."
+    },
+    {
+      "index": 355,
+      "fingerprint": "f7504b759076f23a431bada8fe6b736b0820f183d90c7c88dd54d7a36182c4f0",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 35,
+      "audienceRelevance": 29,
+      "judgment": "Avertizare punctuală pentru cei aflați pe insula cubaneză."
+    },
+    {
+      "index": 356,
+      "fingerprint": "7db0247e9f8c125a049e3589156a98867da6c80f1714e545a0d35a5bf2e2964b",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 81,
+      "audienceRelevance": 69,
+      "judgment": "Confirmă suma netă virată, cu rezerve privind restul finanțării."
+    },
+    {
+      "index": 357,
+      "fingerprint": "096a360430de230e9e51f915460c222f5850de36b14e663fccad20095ccd1811",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "candidate",
+      "positivity": 89,
+      "impact": 90,
+      "audienceRelevance": 90,
+      "judgment": "Contract BERD semnat pentru transport electric, de delimitat de aprobările anterioare."
+    },
+    {
+      "index": 358,
+      "fingerprint": "04b1e69871e1bf9c67af543b95057560a6270d88d702db62592732c9acc7c555",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "candidate",
+      "positivity": 76,
+      "impact": 74,
+      "audienceRelevance": 90,
+      "judgment": "Accesul la istoricul contorului ar ajuta verificarea facturii, caut termenul."
+    },
+    {
+      "index": 359,
+      "fingerprint": "94ca0a5956eb35474ba085f27f05783f2a9085f3b859233b40443a8f85bd2536",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 55,
+      "audienceRelevance": 67,
+      "judgment": "Verificările BNR după transfer nu sunt o facilitate."
+    },
+    {
+      "index": 360,
+      "fingerprint": "46c4b32d7fcfb5a8322841bdfae701bfc8132dd7db715f555be96361f1ca696c",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 19,
+      "audienceRelevance": 34,
+      "judgment": "Lecturi personale ale premierului, fără proiect cultural."
+    },
+    {
+      "index": 361,
+      "fingerprint": "ed657c72823e322ecd93200eac92e813340e79dfe085f1a48b2a77ad188d16ac",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 20,
+      "audienceRelevance": 30,
+      "judgment": "Premiu județean la franceză, reușită mai ales personală."
+    },
+    {
+      "index": 362,
+      "fingerprint": "1f65428a95c25349c4014cb63326b4c6c05055424bdd1bb5577da8567168ba0d",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 47,
+      "audienceRelevance": 54,
+      "judgment": "Regulile de filmare ANPC sunt preponderent procedurale."
+    },
+    {
+      "index": 363,
+      "fingerprint": "a3466084f4b6c68f204cea540215f9ad401887b5fc56692d51e38dcfbce171e6",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 77,
+      "audienceRelevance": 67,
+      "judgment": "Totalul revizuit explică procentul Finanțelor, nu altă plată."
+    },
+    {
+      "index": 364,
+      "fingerprint": "d5b3294fb63a250f6410a8be1ff46d734d11aeb6c7ca2a32cda62841169873e9",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 56,
+      "audienceRelevance": 50,
+      "judgment": "Prelungirea restricției software privește direct administrația."
+    },
+    {
+      "index": 365,
+      "fingerprint": "ab1d576c5a0f59815094c628f5a5c911708cd71b5d2faaca87838aa7c1f38279",
+      "assessedAt": "2027-01-02T06:06:36.900Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 71,
+      "audienceRelevance": 66,
+      "judgment": "Alertele repetate indică risc militar crescut la Dunăre."
+    }
+  ]
+}

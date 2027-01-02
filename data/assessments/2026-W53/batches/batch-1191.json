@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1191,
+      "fingerprint": "fb3432a6772954777b0c5cd66ae6ee38df872f6a532066eceaf301af0eaa451b",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 36,
+      "audienceRelevance": 31,
+      "judgment": "Participația Electrica în societatea comună descrie proprietatea, nu eficiența rețelei."
+    },
+    {
+      "index": 1192,
+      "fingerprint": "166f8ccae7d6a69e62174b45f1ba3e09b4b45fbbee612e12edcc457dd682a685",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "candidate",
+      "positivity": 85,
+      "impact": 86,
+      "audienceRelevance": 90,
+      "judgment": "Apropierea PIB-ului pe locuitor de media europeană are contrast puternic; verific unitatea și anii de referință."
+    },
+    {
+      "index": 1193,
+      "fingerprint": "14938b670829a45cbfa7bb017bae8701b08dd9c424c23a095956f4388970d2ed",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 42,
+      "audienceRelevance": 53,
+      "judgment": "Afirmațiile despre competitivitate cer cifre mai concrete decât discursul aniversar."
+    },
+    {
+      "index": 1194,
+      "fingerprint": "1fd2d8a0b042e5cbbca1dca370223d103c7c28ebdd9c843be4a999043bdef23a",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 65,
+      "audienceRelevance": 85,
+      "judgment": "Urcarea IRCC mărește ratele creditelor variabile în lei."
+    },
+    {
+      "index": 1195,
+      "fingerprint": "44f80802ac68198c7fe845e33b23484f3a1c7141632818ef82ff5c1fd9a6e4a3",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 78,
+      "audienceRelevance": 80,
+      "judgment": "Bilanțul rutier ministerial dublează estimarea mai nuanțată a asociației independente."
+    },
+    {
+      "index": 1196,
+      "fingerprint": "38d9702a4f24b70fcd7de7dd45e83753961b8c4b70b800a2e5972239afa94227",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 53,
+      "audienceRelevance": 57,
+      "judgment": "Capitalizarea BVB descrie dimensiunea bursei, fără câștig individual garantat."
+    },
+    {
+      "index": 1197,
+      "fingerprint": "1c754cb89274842f0e9729ebfd90557375c60fa24f4a65dad714c4711ed1d0f8",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 77,
+      "audienceRelevance": 68,
+      "judgment": "Încasările agregate din două programe nu izolează investiția finalizată recent."
+    },
+    {
+      "index": 1198,
+      "fingerprint": "3da3a949b05353f4eff1fec969a7b6d2f8e7c229a594308fc58f873b70c1bef5",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 43,
+      "audienceRelevance": 47,
+      "judgment": "Orele cu preț negativ nu se traduc direct în facturi mici."
+    },
+    {
+      "index": 1199,
+      "fingerprint": "a7810d76f20d330d45d78ef44fe6933efc6b6b719cec8fba27038633f0a9a4ab",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 68,
+      "audienceRelevance": 58,
+      "judgment": "Analiza Neptun Deep anticipează competiția regională pentru tranzitul gazelor."
+    },
+    {
+      "index": 1200,
+      "fingerprint": "45da96f6417dffeb89946faaf463bfe1a6659d8767ecc3f5f4047e87197f7285",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 73,
+      "audienceRelevance": 80,
+      "judgment": "Prognoza europeană plasează România între țările cu inflație ridicată."
+    },
+    {
+      "index": 1201,
+      "fingerprint": "5ffb25f035c71634aab34fcab378c5b37f12657dda41a425a49df4b0f56daaeb",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 78,
+      "audienceRelevance": 68,
+      "judgment": "Sprijinul energetic românesc compensează avarii grave, fără infrastructură nou deschisă."
+    },
+    {
+      "index": 1202,
+      "fingerprint": "028c28d33c08be5be65f28f29e9e4507379d7c74a6555c79ff45d7863bab19e8",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 65,
+      "audienceRelevance": 43,
+      "judgment": "Relatarea despre cele șapte petroliere nu are confirmare independentă."
+    },
+    {
+      "index": 1203,
+      "fingerprint": "d43446d75f397abd4e1098ee22253e4abf1cc4cc181c187c9476ca1ff2c2baa4",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 56,
+      "audienceRelevance": 60,
+      "judgment": "Supravegherea criptoactivelor adaugă control instituțional, fără garanții pentru investiții."
+    },
+    {
+      "index": 1204,
+      "fingerprint": "076422cf07fb2c5a569946d73bf612e607d1dd3f97b744411a97573506dbb0ff",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 74,
+      "audienceRelevance": 67,
+      "judgment": "Apelul principal pentru spitale stagnează înaintea contractării."
+    },
+    {
+      "index": 1205,
+      "fingerprint": "4964b15b728046ae460461fccdb400bd2585052e78642e2d54f0e2dc7fb74ea7",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 50,
+      "audienceRelevance": 25,
+      "judgment": "Proclamația privind cuprul reia măsura protecționistă americană."
+    },
+    {
+      "index": 1206,
+      "fingerprint": "178c9ff638d784aaafb0c66634cf2c030899ddb659d2961296bb6edbfe0e84ff",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 25,
+      "audienceRelevance": 46,
+      "judgment": "Folosirea limbii române de către Metsola e un gest simbolic cordial."
+    },
+    {
+      "index": 1207,
+      "fingerprint": "f9f561e07f02577256e082fe9360fe6d228b70d4fa0ec29235d38acfe88973f4",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 61,
+      "audienceRelevance": 50,
+      "judgment": "Istoria celor treisprezece acte adiționale subliniază eșecul calendarului termocentralei."
+    },
+    {
+      "index": 1208,
+      "fingerprint": "49bcb905ead4472d562af2976047f2b1fb75bb53951516efe30614e82ff4c522",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 25,
+      "audienceRelevance": 23,
+      "judgment": "Biografia noii șefe ARICE nu explică schimbări în comerțul exterior."
+    },
+    {
+      "index": 1209,
+      "fingerprint": "f061548e968b8ea98e9de22943b9337c2ba24bb817faf967a8f0f54bf6425854",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 68,
+      "audienceRelevance": 63,
+      "judgment": "Puterea autorizată pentru stocare e promițătoare, dar bilanțul cumulează proiecte incerte."
+    },
+    {
+      "index": 1210,
+      "fingerprint": "81c5f2392b3a08b28723bf685a490554a40ae090e0ec32f610894fb811eb3bf1",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 77,
+      "impact": 73,
+      "audienceRelevance": 80,
+      "judgment": "Aceleași medii BT despre avuție nu adaugă distribuția economiilor pe gospodării."
+    },
+    {
+      "index": 1211,
+      "fingerprint": "a221504206411f8eb1c139ca93141ca55e42d6ca5650bc4fc757e3f68792d110",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 51,
+      "audienceRelevance": 43,
+      "judgment": "Suspendarea facilităților pentru urmașii persecutaților înseamnă pierdere de drepturi."
+    },
+    {
+      "index": 1212,
+      "fingerprint": "c762ad425665b170f05a23abc250e2fdf1916535de487893cb2ed4c76678f912",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 54,
+      "audienceRelevance": 47,
+      "judgment": "Reducerea plafonului de recrutare externă nu demonstrează ocupare locală mai bună."
+    },
+    {
+      "index": 1213,
+      "fingerprint": "b84136c561e02e505fee4416a1aa6d55f207cf73b4fc24cd5c8db95d9d6469d3",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 18,
+      "audienceRelevance": 18,
+      "judgment": "Scandalul de la grupul de lux repetă scuzele pentru insulte."
+    },
+    {
+      "index": 1214,
+      "fingerprint": "3339df17710a35251b90604ee1c1538021973f4c9e241192a8e1dad3dfbb65bb",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 54,
+      "audienceRelevance": 27,
+      "judgment": "Prelungita interdicție auto din State privește producătorii chinezi."
+    },
+    {
+      "index": 1215,
+      "fingerprint": "2f9eeb21ae8e1cbe835563bef399da7149b4499a0895ad81c96fe2b08ba9211d",
+      "assessedAt": "2027-01-02T06:17:53.595Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 68,
+      "audienceRelevance": 65,
+      "judgment": "Editorialul denunță finanțarea redusă pentru școală și cercetare."
+    }
+  ]
+}

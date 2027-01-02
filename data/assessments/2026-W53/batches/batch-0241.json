@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 241,
+      "fingerprint": "5ec65134533df6aba171defc21c2cd2d00b7ee087bd5068e3800ed9c9cc6d74a",
+      "assessedAt": "2027-01-02T06:05:39.197Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 31,
+      "audienceRelevance": 39,
+      "judgment": "Farcaș recomandă aplicarea cursurilor, fără rezultate relatate."
+    },
+    {
+      "index": 242,
+      "fingerprint": "7fe149f64e2c3afe06f1eccce1874116ac94c0e9ec4876d11ebb02cf3508963f",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 83,
+      "impact": 59,
+      "audienceRelevance": 66,
+      "judgment": "Școala din Vulpășești a rămas deschisă încă din vară."
+    },
+    {
+      "index": 243,
+      "fingerprint": "00b91ccefe2caba71979ad2a8509afe55f5ac3eb90cbb22aac9394d657982818",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 39,
+      "audienceRelevance": 54,
+      "judgment": "Mărturie despre anxietatea notelor, fără intervenție."
+    },
+    {
+      "index": 244,
+      "fingerprint": "4b46adf94fa060d4884a86e220dad7a740b827187cff251f8294da7dce03e3b5",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 52,
+      "audienceRelevance": 49,
+      "judgment": "Plus modest pentru materiale, încă în proiect."
+    },
+    {
+      "index": 245,
+      "fingerprint": "fb29e631a3e9c21fb0c03f37eb2ae5a13b9c6d4b1a210ec20978dfb39cb0954f",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 38,
+      "audienceRelevance": 44,
+      "judgment": "Profesoara din Odobești semnalează abandonul, fără bilanț."
+    },
+    {
+      "index": 246,
+      "fingerprint": "928d079188f663e7fa85c940b72b29ac64d4aa51df9b729dead0f4644df5f727",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 32,
+      "audienceRelevance": 44,
+      "judgment": "Enea explică dificultatea măsurării progresului elevilor."
+    },
+    {
+      "index": 247,
+      "fingerprint": "7566088040e0612757109ae58cf730ea0e587b7addfb62fc59f7ea3768dd9b71",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 45,
+      "audienceRelevance": 74,
+      "judgment": "Angajările datorate AI sunt doar predicții."
+    },
+    {
+      "index": 248,
+      "fingerprint": "ccd3917ba5201c839cc1bb3607296ed1d824604c87f992a97dc2f53ee4076f3d",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "candidate",
+      "positivity": 78,
+      "impact": 52,
+      "audienceRelevance": 72,
+      "judgment": "Ideile tinerilor pentru diagnosticarea utilajelor merită urmărite dincolo de prototip."
+    },
+    {
+      "index": 249,
+      "fingerprint": "9eaaf4f20c37db8e43fd75948cf54a172d2942b5bc02f4f2620d73378de461a6",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 32,
+      "audienceRelevance": 49,
+      "judgment": "Investiție într-un portal de anunțuri, avantaj neclar față de alternative."
+    },
+    {
+      "index": 250,
+      "fingerprint": "e36f589bfbf7bbc6cb86d9ba0993ad3ffb6a892e70492b2368fbd0587f44a0e6",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "candidate",
+      "positivity": 80,
+      "impact": 60,
+      "audienceRelevance": 75,
+      "judgment": "Fondatori români în două companii evaluate la miliarde, de datat rundele."
+    },
+    {
+      "index": 251,
+      "fingerprint": "a610254ed7301d37ca7e9e35c88d23e015d82155b71cc6a002cbe1fe65ba4946",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 75,
+      "audienceRelevance": 63,
+      "judgment": "Suspendarea celor 2,17 miliarde rămâne nerezolvată."
+    },
+    {
+      "index": 252,
+      "fingerprint": "353e514b3ed72d077dc3d9b585507e9c47f7566dbca18149cc13712de422644f",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 55,
+      "audienceRelevance": 56,
+      "judgment": "Soluție pentru succesiunea în SRL, încă la promulgare și foarte specifică."
+    },
+    {
+      "index": 253,
+      "fingerprint": "921599d754426c4cedbf9f15f63b6dc3da93d645fdbafc17c31346f069d28f52",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 25,
+      "audienceRelevance": 36,
+      "judgment": "Radioul automatizat din Giurgiu riscă închiderea."
+    },
+    {
+      "index": 254,
+      "fingerprint": "cb4b608b633fb0f10d0a002dbe92e2c5be99d67087e6c353f8f46c9293b9b182",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 77,
+      "audienceRelevance": 68,
+      "judgment": "Aceeași plată finală, utilă pentru comparația cu media UE."
+    },
+    {
+      "index": 255,
+      "fingerprint": "c1e7fbfec3151bdb58531a89d05cddb1b233e213ffc326d4cd5fd7e089f3fd7a",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 43,
+      "audienceRelevance": 49,
+      "judgment": "Lista Arena și profiturile nu confirmă listări noi."
+    },
+    {
+      "index": 256,
+      "fingerprint": "c267c062033e3881b48954b854f43c872d7725a648418602da6a49e6e454a8ab",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 38,
+      "audienceRelevance": 50,
+      "judgment": "Cifra ARMO despre cumpărători repetă estimarea anterioară."
+    },
+    {
+      "index": 257,
+      "fingerprint": "da69946abee4c70a7d26aa3d8162d47c33761cd2f324724be9238244360a2822",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 47,
+      "audienceRelevance": 82,
+      "judgment": "Calendar util, fără zile libere câștigate printr-o schimbare."
+    },
+    {
+      "index": 258,
+      "fingerprint": "87d351f74eb8ed16a4963dce523ee5d870902223e26c02be05727a419ca0a6a1",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 41,
+      "audienceRelevance": 52,
+      "judgment": "Declin financiar la Plafar în ciuda notorietății."
+    },
+    {
+      "index": 259,
+      "fingerprint": "074c0b6f333af3d43170a652623b5a6c01e68919d4597dd908f7b6a0c0c4fd3f",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 43,
+      "audienceRelevance": 41,
+      "judgment": "Tarifele propuse ajută îndeosebi dezvoltatorii imobiliari."
+    },
+    {
+      "index": 260,
+      "fingerprint": "5dbfbd024a34a3f2e2abaf6625a07cee4f6c6ea5e122082be86e615cc84c3ed7",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 39,
+      "audienceRelevance": 50,
+      "judgment": "Sfaturi fiscale despre proceduri deja active din noiembrie."
+    },
+    {
+      "index": 261,
+      "fingerprint": "564804f0d87c1f598535a7821944c42a6fe75abb4c6c3345e31c7d9372e7abae",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "candidate",
+      "positivity": 85,
+      "impact": 73,
+      "audienceRelevance": 74,
+      "judgment": "Recuperarea din nămol roșu valorifică un reziduu industrial, verific scara testului."
+    },
+    {
+      "index": 262,
+      "fingerprint": "457708525050e5070650f2bee8605f9083a9600169db27dc250106561839c2f9",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 52,
+      "audienceRelevance": 76,
+      "judgment": "Avertisment britanic util despre parole, fără instrument nou."
+    },
+    {
+      "index": 263,
+      "fingerprint": "815f9aa0945e46ea953ea53fa51fe0be5e74359070596204bb1b774518545bd7",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 32,
+      "audienceRelevance": 17,
+      "judgment": "Apel australian la diplomație fără negocieri concrete."
+    },
+    {
+      "index": 264,
+      "fingerprint": "c7c104a3bf4c59fb73ed7622301dfbcb19e2cd35de64422f1c4fcc90359ffa68",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 45,
+      "audienceRelevance": 36,
+      "judgment": "Scuzele pentru racheta rusească nu rezolvă riscul aerian."
+    },
+    {
+      "index": 265,
+      "fingerprint": "64f9861e43cd1d74aeb42235eac809e578fd0d0b27b8d40122270982ef115a4b",
+      "assessedAt": "2027-01-02T06:05:39.198Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 33,
+      "audienceRelevance": 25,
+      "judgment": "Descarcerare după accidentul de pe DN 15D."
+    }
+  ]
+}

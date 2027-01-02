@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1266,
+      "fingerprint": "f0f155eca6337f792e7321e0dfba8f6da78b2e93bbe087df7dcfae213be474fc",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 39,
+      "audienceRelevance": 46,
+      "judgment": "Dispariția prezentatoarei TVR amintește momente istorice, într-un necrolog."
+    },
+    {
+      "index": 1267,
+      "fingerprint": "bd459345984c0571acd5f326ef14cd5d3223f810377c75a7e28449fbf83a26f0",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 91,
+      "impact": 66,
+      "audienceRelevance": 49,
+      "judgment": "Reproducerea felinelor britanice e reușită de conservare, dar fauna locală are prioritate."
+    },
+    {
+      "index": 1268,
+      "fingerprint": "4f44f25281ba05dfbc6ddb5443f2e0bbc121ca8a8bd1f1d6dcfa74f45c68b425",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 11,
+      "audienceRelevance": 14,
+      "judgment": "Tragerile speciale Loto promovează jocuri de noroc încheiate."
+    },
+    {
+      "index": 1269,
+      "fingerprint": "62a4fcede455da7c3d2087a94bff4f3ae993b7bae7219b0fe4ed56db40099c14",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 64,
+      "audienceRelevance": 57,
+      "judgment": "Avansul producției de gaz nu garantează liniștea energetică sugerată."
+    },
+    {
+      "index": 1270,
+      "fingerprint": "def7f048e86ee3c0043a3131ab28a445d05a8a044061dbdcac382ab333ec21af",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 22,
+      "audienceRelevance": 17,
+      "judgment": "Discursul lui Merz cere răbdare electoratului german."
+    },
+    {
+      "index": 1271,
+      "fingerprint": "49510d21ce40d969447186de1f9f331429166df801d13d9673c2c5b5563cf015",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 23,
+      "audienceRelevance": 53,
+      "judgment": "Experiența personală din Nazaré oferă introspecție, fără efect comunitar."
+    },
+    {
+      "index": 1272,
+      "fingerprint": "dc626ef46fa3e75268ef9007e0dae6fd51b20b4690646d9bc73fda5c684e54be",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 19,
+      "audienceRelevance": 31,
+      "judgment": "Eseul despre dezamăgirea colectivă nu indică o schimbare realizată."
+    },
+    {
+      "index": 1273,
+      "fingerprint": "0c6f639a6bdbafb06d6c60664da71b101654a12b2ceb4a14d6fa23eb540151fa",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 42,
+      "audienceRelevance": 31,
+      "judgment": "Revocarea ambasadorului ucrainean e o mutare diplomatică tensionată."
+    },
+    {
+      "index": 1274,
+      "fingerprint": "9f2c4438a0f71871cd8b0868bfbb6c51227d28ae25665afdfd119da990e6f6b4",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 28,
+      "audienceRelevance": 38,
+      "judgment": "Îndemnul papal la empatie nu include o acțiune caritabilă nouă."
+    },
+    {
+      "index": 1275,
+      "fingerprint": "200318b0de5c14d6d8945a1403268e02675248a2c40808462847f8f32edf57b6",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 34,
+      "audienceRelevance": 41,
+      "judgment": "Suma câștigată de salariata britanică repetă cazul supravegherii abuzive."
+    },
+    {
+      "index": 1276,
+      "fingerprint": "78f30f5592a2e4857aa1bc7c90a010179ec974f2025d43bf5710bc20e019eed7",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 54,
+      "audienceRelevance": 58,
+      "judgment": "Publicarea măsurilor MiCA privește o nișă financiară cu riscuri persistente."
+    },
+    {
+      "index": 1277,
+      "fingerprint": "269011e6dbd17f66835d8cb8ccbfefe86bc97fcc47fbf5ca21f978f9e10226f0",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 63,
+      "audienceRelevance": 58,
+      "judgment": "Pragul orar german ajută diaspora de acolo, cu aplicabilitate teritorială limitată."
+    },
+    {
+      "index": 1278,
+      "fingerprint": "3290c3c9270691bc84e278bdda3fdb676d35dce2b47552bde37fac8c781a5883",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 38,
+      "audienceRelevance": 30,
+      "judgment": "Descinderile din Argeș întrerup un presupus trafic local de artificii."
+    },
+    {
+      "index": 1279,
+      "fingerprint": "e071029a0d89904500e9fe1809085b8e1228c6de2941120eb1caaa42352e2d58",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 58,
+      "audienceRelevance": 40,
+      "judgment": "Suspendarea aplicațiilor bancare italiene îngreunează accesul la conturi."
+    },
+    {
+      "index": 1280,
+      "fingerprint": "02927b39cc595751a2c0937c39cea2cc470154db1ad14547c12f654701ad0e46",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 47,
+      "audienceRelevance": 37,
+      "judgment": "Plângerea anterioară omorului din Ungaria ridică întrebări despre prevenție."
+    },
+    {
+      "index": 1281,
+      "fingerprint": "6b2426e14271afed799cf16b78049670fb7e2b6ef23084673770b7d9787fbcff",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 79,
+      "audienceRelevance": 69,
+      "judgment": "Interdicția GNL rusesc schimbă furnizorul, fără trecere demonstrată la surse curate."
+    },
+    {
+      "index": 1282,
+      "fingerprint": "e5e2c59586042eb13f971ee2246a846c4878a3352146eda998b1d9c7b6e89d0f",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 67,
+      "audienceRelevance": 23,
+      "judgment": "Satul acoperit de avalanșă numără încă zeci de dispăruți."
+    },
+    {
+      "index": 1283,
+      "fingerprint": "3669b5598ebeea03ea7b7896fb9d6a124a7aa85c310b69343d0caac6ea19722e",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 50,
+      "audienceRelevance": 22,
+      "judgment": "Derapajul autocarului spre Tbilisi explică o tragedie rutieră."
+    },
+    {
+      "index": 1284,
+      "fingerprint": "11ec8b337f3bda8bc5e153f1fb66872395adda89ec24db0813f955426dde5164",
+      "assessedAt": "2027-01-02T06:18:50.892Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 74,
+      "audienceRelevance": 58,
+      "judgment": "Schimburile umanitare sunt promițătoare, dar respectarea încetării focului rămâne provizorie."
+    },
+    {
+      "index": 1285,
+      "fingerprint": "558f021068f8fdce998f75e407591aa24ce8e26704c13e26928d9a5910ad799d",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 55,
+      "audienceRelevance": 76,
+      "judgment": "Imaginile primelor călătorii fără vize pot spune personal povestea mobilității europene la aniversarea de 25 de ani."
+    },
+    {
+      "index": 1286,
+      "fingerprint": "cf679a61ef11785f72f82899b60530c5db0784fd124c59cc0c07a2ee9dd2cae8",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 8,
+      "audienceRelevance": 18,
+      "judgment": "Strugurii și hainele roșii țin de ritualuri festive trecute."
+    },
+    {
+      "index": 1287,
+      "fingerprint": "3a133800fc5e193075925ee103da297e4adf62b2144ff6cb65ff933227cf961d",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 35,
+      "audienceRelevance": 40,
+      "judgment": "TVR anunță pierderea uneia dintre vocile sale cunoscute."
+    },
+    {
+      "index": 1288,
+      "fingerprint": "cd0de37772ca490f8263db53f11d56a056b3930bebc51a0564b0d6377a89662d",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 14,
+      "audienceRelevance": 23,
+      "judgment": "Peștele ca talisman culinar reia superstiția mesei festive."
+    },
+    {
+      "index": 1289,
+      "fingerprint": "eab8da405139e704fcbc3bc53f7253649bd0ac78fc78d9e8a21c319341bbd1c5",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 17,
+      "audienceRelevance": 23,
+      "judgment": "Aglomerația ultimelor cumpărături nu mai e actuală la distribuire."
+    },
+    {
+      "index": 1290,
+      "fingerprint": "d1af7cdc2237a5feadd8cb2599fbbf90177b9ae6d3d2a8be4768809d0acc5d3a",
+      "assessedAt": "2027-01-02T06:18:50.893Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 40,
+      "audienceRelevance": 27,
+      "judgment": "Patrulele pentru petreceri sunt mobilizare operativă încheiată."
+    }
+  ]
+}

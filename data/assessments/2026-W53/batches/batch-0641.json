@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 641,
+      "fingerprint": "9675326c797b51560f5c93a0271e05e42dababad800d3c945dc69aebebc8f240",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 39,
+      "audienceRelevance": 16,
+      "judgment": "Reluarea parțială a survolului Cubei afectează mai ales operatorii americani."
+    },
+    {
+      "index": 642,
+      "fingerprint": "02b08975686fc0b11baec4128d54eacff8ee15fb5d7a003dca0f13b0986c9948",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 82,
+      "audienceRelevance": 67,
+      "judgment": "Publicarea celor trei legi bugetare confirmă procedura, nu atingerea obiectivelor economice."
+    },
+    {
+      "index": 643,
+      "fingerprint": "9adb03bac3ac82affceb50656386c05520ddce66ee2f6151ef1520fa844b61d5",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 82,
+      "audienceRelevance": 61,
+      "judgment": "Avertismentul despre rachete pune sub semnul întrebării armistițiul ucrainean."
+    },
+    {
+      "index": 644,
+      "fingerprint": "126643cd3ab5e49f6de1a68d785807a53bebb2bf5ca1293d8dedb7e93496f51c",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 26,
+      "audienceRelevance": 14,
+      "judgment": "Gradul de implicare al lui Vance privește culisele operațiunii din Havana."
+    },
+    {
+      "index": 645,
+      "fingerprint": "42fb575ff228615af8e3c69b6c758a46846dbc10da7baeb03e30226b1985b0ec",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 24,
+      "audienceRelevance": 36,
+      "judgment": "Victoria poloiștilor cu Turcia încheie doar un stagiu de pregătire."
+    },
+    {
+      "index": 646,
+      "fingerprint": "ce6846eacc4a9d8f529cc0f7d122f77c44c1a65f9b5830d6fa0beb2e42eee928",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 45,
+      "audienceRelevance": 28,
+      "judgment": "Incendiul din Botoșani a avut un deznodământ fatal, în pofida mobilizării."
+    },
+    {
+      "index": 647,
+      "fingerprint": "23601b54cf090d200c83f4737dac0372fa0b55abee0cba694aff65394287d45d",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 41,
+      "audienceRelevance": 17,
+      "judgment": "Explozia mortală din Leverkusen rămâne în anchetă, suspectul fiind spitalizat."
+    },
+    {
+      "index": 648,
+      "fingerprint": "2e9459638903ca8b309295455475b550d9a1cf4c4d4a909f0947bc76576d9033",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 88,
+      "impact": 55,
+      "audienceRelevance": 48,
+      "judgment": "Reparația orbitală reușită fascinează, dar cercetarea cu participare românească are întâietate."
+    },
+    {
+      "index": 649,
+      "fingerprint": "8c62a19e70bfa458ec60f79e36bf1e34a130a391157fd4bea643ce42076927ed",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 54,
+      "audienceRelevance": 51,
+      "judgment": "Raportul național numără cereri de ajutor din 2025, fără rezultate terapeutice."
+    },
+    {
+      "index": 650,
+      "fingerprint": "5937806b1e1f2472d61cf7525b78b07bef67c6227ab9af11e84d31d51f64ab6f",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 44,
+      "audienceRelevance": 38,
+      "judgment": "Cifrele execuției bugetare servesc aici acuzațiilor despre cheltuieli clientelare."
+    },
+    {
+      "index": 651,
+      "fingerprint": "44ef8976ac0922a80cb393028ddbc66540c45816412e95433e8b3cf4ab3eb4e6",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 49,
+      "audienceRelevance": 26,
+      "judgment": "Eliberarea unui opozant nu schimbă tabloul arestărilor din Cuba."
+    },
+    {
+      "index": 652,
+      "fingerprint": "a9319d5453f6a239e217259c148e4a12cede011d951f52924fd5ffbb9807dd3d",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 19,
+      "audienceRelevance": 18,
+      "judgment": "Încheierea amiabilă a mandatului lui Dedu privește conducerea secției timișorene."
+    },
+    {
+      "index": 653,
+      "fingerprint": "4e54bcf78273197cb5172c12a5609d809bc6b2465ee28aeb9318bb013710572d",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 35,
+      "audienceRelevance": 26,
+      "judgment": "Regulamentul DLAF clarifică avansarea internă, cu efect public greu de evaluat."
+    },
+    {
+      "index": 654,
+      "fingerprint": "4e28a339a62c9679d60cdcfe5aafbec07f7f234d5c0f461f3c8013717633c9fa",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 18,
+      "audienceRelevance": 21,
+      "judgment": "Înfrângerea juniorilor la hochei e un rezultat preliminar turneului mondial."
+    },
+    {
+      "index": 655,
+      "fingerprint": "c5e00def2c1e291d6fdbbd0f292e5d035b05da72a2f974283c996d12088c7bae",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 29,
+      "audienceRelevance": 30,
+      "judgment": "Necrologul lui Jorion amintește o predicție economică de acum două decenii."
+    },
+    {
+      "index": 656,
+      "fingerprint": "e7228a58cbe38268c77f54b99bae27fed80f311e1a452c3597518cb730a3956d",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 53,
+      "audienceRelevance": 32,
+      "judgment": "Descarcerarea de la Traian face parte din bilanțul unui accident cu numeroși răniți."
+    },
+    {
+      "index": 657,
+      "fingerprint": "364c4495aab4aaa6972f90d0c3bbc1bff9d69537baf88c9df8d05479a415f28f",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 82,
+      "audienceRelevance": 94,
+      "judgment": "Documentele medicale electronice ar putea economisi drumuri; disting permisiunea legală de folosirea în cabinete."
+    },
+    {
+      "index": 658,
+      "fingerprint": "27c9beb0611f4e67efbd789c37e0fdbb94549c795e70be6a3a12c84f6df405ba",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 49,
+      "audienceRelevance": 30,
+      "judgment": "Activarea planului roșu în Bacău descrie mobilizarea inițială pentru victime."
+    },
+    {
+      "index": 659,
+      "fingerprint": "35ac37afc3863525029e5140471b34c1a3d68f8bf2bf9d41fec904b47345a109",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 53,
+      "audienceRelevance": 25,
+      "judgment": "Apelul ambasadorului cubanez cere prevenirea altor lovituri fără acord obținut."
+    },
+    {
+      "index": 660,
+      "fingerprint": "afa8570098750cccdb149d1681a37bc315f86b166f3aabcc131b4fb170c661e6",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "candidate",
+      "positivity": 88,
+      "impact": 70,
+      "audienceRelevance": 75,
+      "judgment": "Pensionarea polițistului din Sighet oferă ocazia de a documenta ajutorul personal dat refugiaților."
+    },
+    {
+      "index": 661,
+      "fingerprint": "115c198cb4a735af11267cbbd3eefe48619b830a2ee098186dd613c0b1364a1f",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "candidate",
+      "positivity": 77,
+      "impact": 81,
+      "audienceRelevance": 82,
+      "judgment": "Kilometrii deschiși efectiv permit un bilanț util dacă arătăm ce trasee s-au legat."
+    },
+    {
+      "index": 662,
+      "fingerprint": "5d2a1bf22184ca323e8aafb5714bf3da4cbee7b10d1be2757dc3765aea8c72f7",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 70,
+      "audienceRelevance": 67,
+      "judgment": "Suplimentarea CNAS poate susține continuitatea plăților, fără servicii suplimentare identificate."
+    },
+    {
+      "index": 663,
+      "fingerprint": "40af57e2567726cf057507dcc135ce75ece36153a69d3e9ac52db48838ce6eb9",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 76,
+      "audienceRelevance": 61,
+      "judgment": "Finanțarea interceptoarelor e prezentată în contextul unui nou atac anunțat."
+    },
+    {
+      "index": 664,
+      "fingerprint": "e64087e37884f440dabc04f5cab7c8a8d10fe0640afa09470c930ff845cfb241",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 35,
+      "audienceRelevance": 65,
+      "judgment": "O zi liberă dedicată Revoluției abia a fost propusă parlamentarilor."
+    },
+    {
+      "index": 665,
+      "fingerprint": "4c14d76e35e721f07186154128f1b3ee73c4a78e3b36edb292e08fe2f54a3b9e",
+      "assessedAt": "2027-01-02T06:11:02.386Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 61,
+      "audienceRelevance": 45,
+      "judgment": "Restituirea pentru marfă peste 3,5 tone restrânge mult utilitatea platformei pentru cititori."
+    }
+  ]
+}

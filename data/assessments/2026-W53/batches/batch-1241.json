@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1241,
+      "fingerprint": "bfe7524fcce32684801dace55aa0de3850d1f5ed0d8f89abecc1f663a4ae4635",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 56,
+      "audienceRelevance": 25,
+      "judgment": "Furtuna californiană a produs inundații și pierderi de vieți."
+    },
+    {
+      "index": 1242,
+      "fingerprint": "68072d0f5c0e3893604831acdec394641cf71a72156f0668561de40fa94b3021",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 49,
+      "audienceRelevance": 38,
+      "judgment": "Creșterea averilor miliardarilor e concentrată la vârful distribuției."
+    },
+    {
+      "index": 1243,
+      "fingerprint": "331c48f2f20ce94ebb2b63a9c723203662d07691061cd2f3cda5e8f828d2d15e",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 33,
+      "audienceRelevance": 26,
+      "judgment": "Macron trece în revistă propriile mandate la final de an."
+    },
+    {
+      "index": 1244,
+      "fingerprint": "c56c4859ab2ffa20d6e8cb4afdeec226e3c0417ed1370120b0cd2887a7487e93",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 2,
+      "audienceRelevance": 7,
+      "judgment": "Conjuncția astrală nu dovedește oportunități în prima zi din an."
+    },
+    {
+      "index": 1245,
+      "fingerprint": "278c404657b0821fc82aa8e0b7afb8361e6b2e478ba6bcd6e671cb18d43307f7",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 84,
+      "audienceRelevance": 68,
+      "judgment": "Întreruperile alimentării centralelor nucleare ucrainene reprezintă risc regional."
+    },
+    {
+      "index": 1246,
+      "fingerprint": "b334b1deb5c3f6db30ccf039a33fea4750f599c05b22a81e5fbd232a6c1ae138",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 12,
+      "audienceRelevance": 18,
+      "judgment": "Chiria exorbitantă din Sardinia e o ofertă neverosimilă de vacanță."
+    },
+    {
+      "index": 1247,
+      "fingerprint": "484c18d96db8f2ca47783ba1e61a219a774b4adfc95f09b4df98ed59d56e8bed",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 46,
+      "audienceRelevance": 44,
+      "judgment": "CFR adaugă documente justificative pentru anumite categorii de călători."
+    },
+    {
+      "index": 1248,
+      "fingerprint": "23463eca5b9bb56b6f22e2c8b2dd272b9505908d456bd08e2fac18f8b0cd6f34",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 22,
+      "audienceRelevance": 26,
+      "judgment": "Recordul pirotehnic din Hong Kong are valoare de spectacol trecător."
+    },
+    {
+      "index": 1249,
+      "fingerprint": "3e7373392cc4729bc80641701323fdc45d8b7ca1f6779af83d34faf481f352d4",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 11,
+      "audienceRelevance": 18,
+      "judgment": "Cinele extravagante din Dubai exploatează curiozitatea despre prețuri."
+    },
+    {
+      "index": 1250,
+      "fingerprint": "5a4c21e9485189d2334bf136db764f66aa44939d4779575e7d9a20cd9189c4fb",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 45,
+      "audienceRelevance": 43,
+      "judgment": "Reciclarea declarată de Kering privește marfă nevândută din anul precedent."
+    },
+    {
+      "index": 1251,
+      "fingerprint": "047522c59a3130d63a8d75c0a1ac1d9a5fcf314ff0be41e06a87eaa4416d27a0",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 21,
+      "audienceRelevance": 36,
+      "judgment": "Ritualul funerar italian este pitoresc, dar avem tradiții locale mai potrivite."
+    },
+    {
+      "index": 1252,
+      "fingerprint": "2d48b1a581a168c57ba2af1a3054d0fc7bde715125474c7284d85a796a91b750",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 16,
+      "audienceRelevance": 15,
+      "judgment": "Disputa apartamentului oficial israelian reapare fără rezolvare."
+    },
+    {
+      "index": 1253,
+      "fingerprint": "ba9311aacef988a587fa75287d1e981892c29e568e6f536c9ead7bb969645867",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 48,
+      "audienceRelevance": 41,
+      "judgment": "Arestarea în cazul copilului ucis nu încheie ancheta motivului rasist."
+    },
+    {
+      "index": 1254,
+      "fingerprint": "51ba7c0120077dc5bf5f5d53c692d9cb5cfe659ba300b071610d23c707d74acb",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 47,
+      "audienceRelevance": 46,
+      "judgment": "Conservarea bărcilor grecești interesează cultural, fără rezultat nou precis în extras."
+    },
+    {
+      "index": 1255,
+      "fingerprint": "4d77f1ee31fccece40f08b7099553e3ee0890f80c5239da94be2305b08a68c10",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 1,
+      "audienceRelevance": 4,
+      "judgment": "Profețiile catastrofice ale lui Nostradamus nu reprezintă dovezi."
+    },
+    {
+      "index": 1256,
+      "fingerprint": "42cc932b3f2e9a32cbcbd1a96258c817e751c6a767d30d7a9a7b547cdbd2012a",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 26,
+      "audienceRelevance": 48,
+      "judgment": "Albumele Lanei Del Rey sunt anunțuri internaționale pentru aprilie."
+    },
+    {
+      "index": 1257,
+      "fingerprint": "5f13de609481b27d36fa55d197edbfd87c644f7b55ac2f04e864424da2ecacc9",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 29,
+      "audienceRelevance": 30,
+      "judgment": "Modernizarea armatei rămâne o dorință exprimată de ministru."
+    },
+    {
+      "index": 1258,
+      "fingerprint": "e7c409eb976554e1e0c9649fed6c16d288b17c0f738b283f5af541c11311b061",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 44,
+      "audienceRelevance": 59,
+      "judgment": "Combaterea risipei apare drept promisiune de partid, fără sancțiuni adoptate."
+    },
+    {
+      "index": 1259,
+      "fingerprint": "371836aae098757dbc6e329c834a6f90168c815cfba14fbb7554125be1da5a6f",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 15,
+      "audienceRelevance": 18,
+      "judgment": "Sloganul despre demnitate reproduce autopromovarea formațiunii."
+    },
+    {
+      "index": 1260,
+      "fingerprint": "5d50a4aa9bf423bd55d7db8c0c73808733d68f3376497d65ebd440dbf2b704f6",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 34,
+      "audienceRelevance": 36,
+      "judgment": "Comunicatul contestă ipotezele bugetare din perspectiva opoziției."
+    },
+    {
+      "index": 1261,
+      "fingerprint": "dc04a07899f581e09473c0613e68587e9ab9a1118d7006a31e15bc095dc8d254",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 36,
+      "audienceRelevance": 37,
+      "judgment": "Scutirea vârstnicilor de amenzi este reluată ca intenție politică."
+    },
+    {
+      "index": 1262,
+      "fingerprint": "8f6674be533586d292679564328c667f2f759caf11a94a156187baa70ad7d0c2",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 36,
+      "audienceRelevance": 45,
+      "judgment": "Despăgubirea britanică remediază individual o situație de muncă umilitoare."
+    },
+    {
+      "index": 1263,
+      "fingerprint": "a0975b8c95593b4131c2d092f89153402d5204f7b6393324cce871358fbc0125",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 27,
+      "audienceRelevance": 22,
+      "judgment": "Panica din catedrala Strasbourg nu oferă o lecție constructivă verificată."
+    },
+    {
+      "index": 1264,
+      "fingerprint": "554b45926348faf11ad5dcf43c37770f2c0b98b2ac26ca4c07130135c7cb4abe",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 36,
+      "audienceRelevance": 40,
+      "judgment": "Omagiul lui Zelenski evocă solidaritatea, fără evoluție concretă a păcii."
+    },
+    {
+      "index": 1265,
+      "fingerprint": "4de6f6243166d91bb95f4407458a61b040357778f0849ea6835cb5949ec9c811",
+      "assessedAt": "2027-01-02T06:18:31.644Z",
+      "decision": "candidate",
+      "positivity": 72,
+      "impact": 87,
+      "audienceRelevance": 79,
+      "judgment": "Continuitatea energiei în Moldova merită verificată direct la operatori, evitând exagerarea despre salvarea întregii țări."
+    }
+  ]
+}

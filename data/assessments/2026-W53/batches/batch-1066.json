@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1066,
+      "fingerprint": "7e21f106ca4b34cc32ebc90344324da533c8eacaf0a0d101adcff061b9cb378c",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 52,
+      "audienceRelevance": 67,
+      "judgment": "Rechemarea fasolei congelate avertizează asupra unei posibile contaminări."
+    },
+    {
+      "index": 1067,
+      "fingerprint": "9e01d2f3b6f282abb408be22cbece4e9fd367b01d19b0a0959d57a0b89b04586",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 29,
+      "audienceRelevance": 39,
+      "judgment": "Bilanțul ministrului sănătății oferă mai puțin decât măsurile descrise separat."
+    },
+    {
+      "index": 1068,
+      "fingerprint": "2be0d70b40f84fae8f0e64f6763c8a83940422c6716dbc97750a2945be06eea6",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 80,
+      "audienceRelevance": 84,
+      "judgment": "Alerta epidemiologică semnalează îmbolnăviri și decese în creștere."
+    },
+    {
+      "index": 1069,
+      "fingerprint": "e761d8ab0f32ef9d57b746a33ac62907c49b7e1d1a0030027516376130680d5c",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 72,
+      "audienceRelevance": 66,
+      "judgment": "Tensiunile cu Iranul împing cotațiile petrolului în sus."
+    },
+    {
+      "index": 1070,
+      "fingerprint": "a62e5a0b77d85737a8f6975373cfbfdfee80a53abb89f1db5781b8cdff6c3289",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 37,
+      "audienceRelevance": 50,
+      "judgment": "Ambiția europeană prezidențială nu indică o inițiativă realizată."
+    },
+    {
+      "index": 1071,
+      "fingerprint": "9ea28a2b9276010ede2064754f375d87fd20aced7660c06928a6bbc3a9bf2634",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 70,
+      "audienceRelevance": 62,
+      "judgment": "Incertitudinea derogării pentru profesori pune concursul în pericol."
+    },
+    {
+      "index": 1072,
+      "fingerprint": "1e9ecd1ad7c4f70942f47c286b06a144548ec41b643dbd767c4e0e1a16a89eb7",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 80,
+      "audienceRelevance": 62,
+      "judgment": "Schimbul de prizonieri contează, dar articolul urmărește armistițiul deja expirat."
+    },
+    {
+      "index": 1073,
+      "fingerprint": "75132ce390652b58441a88ac6a7b91b27bf386ea043ed6e319317016259e652a",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 10,
+      "audienceRelevance": 23,
+      "judgment": "Fusurile orare din Kiribati oferă un reper pentru numărătoarea trecută."
+    },
+    {
+      "index": 1074,
+      "fingerprint": "80b64baa315ab17777a4b7415a6cb5c9a1249021dee317463ac5008edd85c1d0",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 20,
+      "audienceRelevance": 26,
+      "judgment": "Apelul după seismul brăilean relatează o sperietură individuală."
+    },
+    {
+      "index": 1075,
+      "fingerprint": "eb73c7bfafff8fc43a16dd4bd9fe1d32c13f51e5dc0164d786781a416c2e1dc0",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 25,
+      "audienceRelevance": 29,
+      "judgment": "Proiectul din Buriano a eșuat, iar satul rămâne pustiu."
+    },
+    {
+      "index": 1076,
+      "fingerprint": "6ffa3259116a447446921ea54748c28081195ae416099de915dcc47ca89090b6",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 18,
+      "audienceRelevance": 24,
+      "judgment": "Mesajul liderului PSD despre încredere are caracter protocolar."
+    },
+    {
+      "index": 1077,
+      "fingerprint": "c12cfeff50b8da2b2430fe1155e63e9aff715df2eeffe07e5a2ae02c51f219f0",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 17,
+      "audienceRelevance": 47,
+      "judgment": "Etimologia Revelionului e o lectură culturală fără eveniment actual."
+    },
+    {
+      "index": 1078,
+      "fingerprint": "9d1559fd115ee71617c38b627f92df5382778cd275f243a06527b8c9d05980a6",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 42,
+      "audienceRelevance": 25,
+      "judgment": "Intervalele speciale Metrorex au încetat după noaptea festivă."
+    },
+    {
+      "index": 1079,
+      "fingerprint": "9800827b5439fb3e6dfed878112867fbfe08d41c3fd082143a2ca478494e816c",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 9,
+      "audienceRelevance": 20,
+      "judgment": "Lista urărilor gata scrise nu documentează fapte din comunitate."
+    },
+    {
+      "index": 1080,
+      "fingerprint": "227629582e26a851ee02369a10dc58131933c4e6dfd19838e12a706e55aad962",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 12,
+      "audienceRelevance": 28,
+      "judgment": "Semnificațiile superstițiilor populare revin în fiecare decembrie."
+    },
+    {
+      "index": 1081,
+      "fingerprint": "1f73a0f324629aa68375826626f67f878e80c99f3593e2577a35d13af99dc060",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 33,
+      "audienceRelevance": 29,
+      "judgment": "Deszăpezirea din Tihuța este întreținere rutieră punctuală."
+    },
+    {
+      "index": 1082,
+      "fingerprint": "79e2316f36e6ec9b93443a4b32050e898b8c418d8f28bfd94d01dec822648f95",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 19,
+      "audienceRelevance": 39,
+      "judgment": "Istoria datei de 1 ianuarie explică un obicei vechi."
+    },
+    {
+      "index": 1083,
+      "fingerprint": "4ecb33c031d0707afdb13c8cc403110f5dc459f2b7d729ed4a8b0d9b07465260",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 22,
+      "audienceRelevance": 45,
+      "judgment": "Plugușorul diplomaților britanici e simpatic, dar strict ceremonial."
+    },
+    {
+      "index": 1084,
+      "fingerprint": "e1dd90cad181c409455fd5d09b57539f7b04f6631135326c996984ee332a4d0c",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 61,
+      "audienceRelevance": 22,
+      "judgment": "Bilanțul provizoriu din Gurez indică o catastrofă umanitară."
+    },
+    {
+      "index": 1085,
+      "fingerprint": "fce46ad69a66e3794bfe8d4bb70fbea157bd54812f36b0c9bd3c8d640d275e49",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 23,
+      "audienceRelevance": 41,
+      "judgment": "Iluminarea Parlamentului a marcat simbolic aniversarea europeană într-o singură seară."
+    },
+    {
+      "index": 1086,
+      "fingerprint": "9c46cefd31c395df55fa1b1e53823c1f7d2173449cb90e3d4c21f83872fbf44b",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 28,
+      "audienceRelevance": 46,
+      "judgment": "Inventarul obiceiurilor regionale nu surprinde o tradiție readusă recent la viață."
+    },
+    {
+      "index": 1087,
+      "fingerprint": "bbc3a2a3693b0e192f391443a54e32e56f10f351b21decd1049a3ecc54be0cbb",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 70,
+      "audienceRelevance": 46,
+      "judgment": "Incendiile petroliere raportate la Ormuz semnalează nesiguranță maritimă."
+    },
+    {
+      "index": 1088,
+      "fingerprint": "1c34f3cb7a200a0577f30226d8f773098b8f8ba874b2d1a716ee0169b13da9b4",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 46,
+      "audienceRelevance": 45,
+      "judgment": "Grindeanu reiterează calendarul salariului minim într-o postare festivă."
+    },
+    {
+      "index": 1089,
+      "fingerprint": "08083eb528d307383e369f66e09772972cfa726af4c5d1bb1d165d3281225e59",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 27,
+      "audienceRelevance": 24,
+      "judgment": "Schimbarea conducerii ARICE nu aduce deocamdată investiții noi."
+    },
+    {
+      "index": 1090,
+      "fingerprint": "24b8267e55ae65af513746543c9000f3fa12157b46128b8db8a9a033dd77ec90",
+      "assessedAt": "2027-01-02T06:16:22.742Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 21,
+      "audienceRelevance": 17,
+      "judgment": "Efracția de la restaurantul bucureștean e subiect infracțional minor."
+    }
+  ]
+}

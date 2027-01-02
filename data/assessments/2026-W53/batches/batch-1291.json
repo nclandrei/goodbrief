@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1291,
+      "fingerprint": "054cb52df020c130cf2f23bfdb2a4fef7f0294c9a22ba0e4d4f76a48900acd11",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 56,
+      "audienceRelevance": 53,
+      "judgment": "Ministerul Muncii confirmă absența creșterilor costurilor salariale."
+    },
+    {
+      "index": 1292,
+      "fingerprint": "c94556eca8cf4043a3bf2c45d819b27267b4221a86c4a770e5988ef1a2a38415",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 49,
+      "audienceRelevance": 53,
+      "judgment": "Concertele gratuite și dronele sunt anunțate pentru o noapte trecută, fără bilanț."
+    },
+    {
+      "index": 1293,
+      "fingerprint": "9dbd54e9555b9ebecf887780b07fd7dd8cd0da2ec15ef691872608c45a51ebbc",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 16,
+      "audienceRelevance": 25,
+      "judgment": "Baia celor doi constănțeni în mare e aventură personală."
+    },
+    {
+      "index": 1294,
+      "fingerprint": "2b139ecab8f6bf2fc1600278362c22451ef55ffd12cbff2c108a386da699d921",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 17,
+      "audienceRelevance": 22,
+      "judgment": "Meniurile și baletul au fost divertisment pentru turiștii de la munte."
+    },
+    {
+      "index": 1295,
+      "fingerprint": "25fb2f476796a9b5a09b933f35ee41105d8aa8633d50b6ac03f1b5e8ee6a2d76",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 67,
+      "audienceRelevance": 46,
+      "judgment": "Mesajul Kremlinului insistă pe victorie militară, nu încetarea războiului."
+    },
+    {
+      "index": 1296,
+      "fingerprint": "56a078ffea85e559a37bedd06a2b77f8c3d6a461383ffd94f2283e956bc27d4c",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 19,
+      "audienceRelevance": 34,
+      "judgment": "Urările diasporei din Australia ilustrează trecerea dintre fusuri orare."
+    },
+    {
+      "index": 1297,
+      "fingerprint": "472cd1ed2dce0a456d60040fe4b40158a5fd1182080cc46c3aca2065b37c8b2d",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 61,
+      "audienceRelevance": 56,
+      "judgment": "Retrospectiva postaderare accentuează crizele guvernamentale și securitatea precară."
+    },
+    {
+      "index": 1298,
+      "fingerprint": "ddcac1b415820f07ce316663c3952f299049fd9079ee2933dea14d7a35b00b10",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 47,
+      "audienceRelevance": 72,
+      "judgment": "Consultarea contractului ROBOR ajută bugetarea fără reducere certă a ratei."
+    },
+    {
+      "index": 1299,
+      "fingerprint": "492ae46900e9a841c7f4156d6f7bec38cda091fd9b2bb6db73a1ecfabed9ac94",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 19,
+      "audienceRelevance": 22,
+      "judgment": "Seismul vrâncean de 3,3 este o informare de moment."
+    },
+    {
+      "index": 1300,
+      "fingerprint": "8947915db89fa0d3ff6577524a18382f291b8f47caf50d29fb083a82ff65cc55",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 42,
+      "audienceRelevance": 37,
+      "judgment": "Electrocutarea copilului pe vagon e o tragedie feroviară."
+    },
+    {
+      "index": 1301,
+      "fingerprint": "aa3e87dcc85c870c3b10fa77d3e9b1845d0db55df54e2c20274c84d7814c6e2f",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 76,
+      "audienceRelevance": 69,
+      "judgment": "Indexarea unor venituri coexistă cu salarii înghețate și calendare diferite."
+    },
+    {
+      "index": 1302,
+      "fingerprint": "62aee78aa83079a9441a9d5536787c40a90bda5678c6992faf0abf422a5985a5",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 18,
+      "audienceRelevance": 29,
+      "judgment": "Posibila mutare a portarului la Inter e zvon de mercato."
+    },
+    {
+      "index": 1303,
+      "fingerprint": "ddce59077c5531e811c163b907b245feb9e4684108941d45e2cac6af58cf5fae",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 4,
+      "audienceRelevance": 8,
+      "judgment": "Tranzitul lui Jupiter nu oferă predicții profesionale verificabile."
+    },
+    {
+      "index": 1304,
+      "fingerprint": "0ce03b341dbd8ecb6cd10450d1034bd15a192afdbeafd05c47a75312bb258a94",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 43,
+      "audienceRelevance": 55,
+      "judgment": "Decesul pianistului lasă un gol în cultura muzicală românească."
+    },
+    {
+      "index": 1305,
+      "fingerprint": "b1c5a20a9b4db331cca24bec1ec3b4229e46141b44398d6a97b88bbd214f03b0",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 23,
+      "audienceRelevance": 38,
+      "judgment": "Calendarul posturilor ortodoxe este material de referință anuală."
+    },
+    {
+      "index": 1306,
+      "fingerprint": "a73e2be009a4467cfb57ad91eaa391c349fd00b20f9f0dd1c22f6a506ac40aad",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 60,
+      "audienceRelevance": 43,
+      "judgment": "Redirecționarea banilor ajută victimele sârbe, dar predomină doliul după tragedie."
+    },
+    {
+      "index": 1307,
+      "fingerprint": "e25257fe0b8a2e8b617390af61f7ddc83691bcae1e8aef7b452704c2d5ae315d",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 28,
+      "audienceRelevance": 19,
+      "judgment": "Evacuarea din Strasbourg reia incidentul cu bărbatul neînarmat."
+    },
+    {
+      "index": 1308,
+      "fingerprint": "b88012aeb5a838c3fb25120adfffa265a548078337a9034c2095fca4a6566b86",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 40,
+      "audienceRelevance": 33,
+      "judgment": "Restricțiile veterinare răspund deplasării nedocumentate a oilor spre Ciurila."
+    },
+    {
+      "index": 1309,
+      "fingerprint": "1a2532e71d9141f33c848d4cd3bf401b06d59c131c652f5b61cde0aba5d0bfd3",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 72,
+      "audienceRelevance": 74,
+      "judgment": "Comparația cu Serbia sugerează o cauzalitate mai puternică decât susțin cifrele singure."
+    },
+    {
+      "index": 1310,
+      "fingerprint": "d4cf54a59e79bd68f437ddf28b066dbc0d918f1f34f1ae466994695089f5923b",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 45,
+      "audienceRelevance": 36,
+      "judgment": "Replica nucleară a ministrului polonez este retorică diplomatică."
+    },
+    {
+      "index": 1311,
+      "fingerprint": "1c3b01b5d745fae570c45ad6208b80e884932b536a7fe93df5c8b7f531a7024e",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 20,
+      "audienceRelevance": 24,
+      "judgment": "Artificiile din portul Sydney au interes vizual de moment."
+    },
+    {
+      "index": 1312,
+      "fingerprint": "699c2e89cfba38e484a1b58c3c3d28d0c02bfecfd250338d8d4693e1b5a430cc",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 12,
+      "audienceRelevance": 14,
+      "judgment": "Dublele extrageri Joker și Loto nu reprezintă câștig colectiv."
+    },
+    {
+      "index": 1313,
+      "fingerprint": "e46849b07727291bae7fed8cec849da1c90022193de07ad2547db6e52d0bdf77",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 24,
+      "audienceRelevance": 28,
+      "judgment": "Contractul tânărului Dowman interesează în primul rând suporterii Arsenal."
+    },
+    {
+      "index": 1314,
+      "fingerprint": "b176e9a69f0723198a2a6df0d86d6f22ba6cd9efb893e8104eda8ed17fe62683",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 14,
+      "audienceRelevance": 32,
+      "judgment": "Traversarea liniei datei e curiozitate de zbor deja trecută."
+    },
+    {
+      "index": 1315,
+      "fingerprint": "4c11d8ab73b16669e5cfd836da0ce169737aac1ddb01fe5e395cb62ea3a74e2b",
+      "assessedAt": "2027-01-02T06:19:10.114Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 41,
+      "audienceRelevance": 51,
+      "judgment": "Titlul transformă avertismentul directorului Microsoft într-o certitudine nejustificată."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 216,
+      "fingerprint": "75bc49c62501d5c5e7c69a4b959a9b45984fb484b2f48e44a6c3b345627e37ac",
+      "assessedAt": "2027-01-02T06:05:23.414Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 54,
+      "audienceRelevance": 75,
+      "judgment": "Asocierea mișcării cu sănătatea nu justifică echivalarea vârstelor."
+    },
+    {
+      "index": 217,
+      "fingerprint": "b50b459f53832012134313c7d9f8e4df16e2fff8b0ad19a0e60e527f576a71c5",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 46,
+      "audienceRelevance": 41,
+      "judgment": "Alegerile viitoare alimentează scenarii bursiere."
+    },
+    {
+      "index": 218,
+      "fingerprint": "d5f4bcabd64ba216486e3e93b6d4da0dcf5a61a1c7c8385dd26559228c62e710",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 65,
+      "audienceRelevance": 66,
+      "judgment": "Referendumul contează civic, dar reportajul reia conflictul minier."
+    },
+    {
+      "index": 219,
+      "fingerprint": "8998f00e5f2aa0e071403ebd640febc4caf6324598221afbb7efcae3e75a69c0",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 50,
+      "audienceRelevance": 51,
+      "judgment": "Comasarea comunelor așteaptă avize și prag final."
+    },
+    {
+      "index": 220,
+      "fingerprint": "233d65aaba9806e14eb3c22a17a3996f8eef41ef49fef2a7d397c122a9672a73",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 43,
+      "audienceRelevance": 47,
+      "judgment": "Proceduri ANAF din noiembrie, fără avantaj recent."
+    },
+    {
+      "index": 221,
+      "fingerprint": "2d0e8091683af460601d9c9d13482e84707eec8f964baeaf4c478e036d19bcc3",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 34,
+      "audienceRelevance": 37,
+      "judgment": "Grindeanu apără procedura bugetară în disputa cu AUR."
+    },
+    {
+      "index": 222,
+      "fingerprint": "8ea1b36133833b57a56048539bb86cf25a76fa42030638c6f7f96890bbf7cec3",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "candidate",
+      "positivity": 78,
+      "impact": 87,
+      "audienceRelevance": 72,
+      "judgment": "Sursa Comisiei pentru plata PNRR merită confruntată cu procentul ministrului."
+    },
+    {
+      "index": 223,
+      "fingerprint": "4ad08e4fd07f69556ee45d71e0ad83ed563a46fdf385becc51e27f924bcef2a4",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 71,
+      "audienceRelevance": 62,
+      "judgment": "Risc de depășire a bugetului sanitar."
+    },
+    {
+      "index": 224,
+      "fingerprint": "2d84d39ea86ab839abd557bbb55bada6f32d66640631a4fb6524a0f3f46e2424",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "candidate",
+      "positivity": 69,
+      "impact": 68,
+      "audienceRelevance": 83,
+      "judgment": "Verificarea identității la împrumuturi ar proteja clienții, verific etapa parlamentară."
+    },
+    {
+      "index": 225,
+      "fingerprint": "c00d5eb1270df014743f3bd6286404b233cc86e63c2f3ac092e6e8e8ab8de0cd",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 47,
+      "audienceRelevance": 52,
+      "judgment": "Mai mulți clienți online nu înseamnă automat servicii mai bune."
+    },
+    {
+      "index": 226,
+      "fingerprint": "e8591d65e3036c8d6b7333574caeffac14a55413ac9fd5d93be21727204989ed",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 72,
+      "audienceRelevance": 83,
+      "judgment": "Posibilă creștere a coplății la farmacie."
+    },
+    {
+      "index": 227,
+      "fingerprint": "c314472d90ab545b5afda3cadfbc22e9fac120e4576f9a12fcfe383fe2d4548c",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 38,
+      "audienceRelevance": 40,
+      "judgment": "Soldul mai mare al creditelor nu arată condiții mai bune."
+    },
+    {
+      "index": 228,
+      "fingerprint": "62850006c58aaecd04068cbe01c6d64945cda7b22d6be0904c8650568b189502",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 62,
+      "audienceRelevance": 66,
+      "judgment": "Previziuni de scumpiri și recul în construcții."
+    },
+    {
+      "index": 229,
+      "fingerprint": "8fc1a857eeb30ca37462d01c323aff5a379a12e244e73ebe982442709f625fe0",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 81,
+      "audienceRelevance": 27,
+      "judgment": "Criză economică severă agravată de raiduri."
+    },
+    {
+      "index": 230,
+      "fingerprint": "5fcdd056b284f7835afc411651a05529ae78033b03a97f596a3b686b995ed21b",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 40,
+      "audienceRelevance": 58,
+      "judgment": "Miclea descrie consecințele neglijării educației."
+    },
+    {
+      "index": 231,
+      "fingerprint": "345cbf12375ca14a94de5e2b8534c19acb653286faaa44f3edb0a2dee70cba85",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 44,
+      "audienceRelevance": 52,
+      "judgment": "ASUR cere redistribuiri, bugetul nu s-a mutat."
+    },
+    {
+      "index": 232,
+      "fingerprint": "687f3d52c97aa4e7438b23420c2bb94116dc3f059365fc1d656c9c6a48c9c7e5",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 62,
+      "audienceRelevance": 51,
+      "judgment": "Portretul profesorului ales rămâne centrat pe politica sârbă."
+    },
+    {
+      "index": 233,
+      "fingerprint": "f42d3b0f2fa3583e7817251df9e52b14fdf390439b359cfc09a373f33e72fc85",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 35,
+      "audienceRelevance": 23,
+      "judgment": "Instrucțiuni SIIIR pentru administrația școlară."
+    },
+    {
+      "index": 234,
+      "fingerprint": "10b13721a1ac4e2566ae12d88ea07bdf4a004b8514d8bab7b111394ee4582478",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 47,
+      "audienceRelevance": 36,
+      "judgment": "Prima profesorilor la pensionare e amânată din nou."
+    },
+    {
+      "index": 235,
+      "fingerprint": "d822372514782f8efa95f2136cb0b668e7c4e42fb88e40fb62f336b2ff0f01ec",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 30,
+      "audienceRelevance": 42,
+      "judgment": "Opinia inspectorului despre diferențiere nu modifică salarii."
+    },
+    {
+      "index": 236,
+      "fingerprint": "775f9934826d54d4dc7025c998e0d038085a25a738cb641649bd7bd3c431e69b",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 37,
+      "audienceRelevance": 54,
+      "judgment": "Perseverența Alexandrinei impresionează, însă bariera de acces persistă."
+    },
+    {
+      "index": 237,
+      "fingerprint": "03c40dc5b67d8841e621e20833b3a9d316b98a0e063195a6f80031c1174d3933",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 26,
+      "audienceRelevance": 26,
+      "judgment": "Replică instituțională după incidente la Hasdeu."
+    },
+    {
+      "index": 238,
+      "fingerprint": "c6e08a8cf480071083a827509c660bb08c4dce00a21fad6d9b7383e99c006ed9",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "candidate",
+      "positivity": 86,
+      "impact": 70,
+      "audienceRelevance": 73,
+      "judgment": "Ateliere comune cu liceeni pot deschide drumul spre liceu la Crucea."
+    },
+    {
+      "index": 239,
+      "fingerprint": "679f1a749d018de74643e28d57eb41e54f78b5c124b2316838c062bed29bcdde",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 28,
+      "audienceRelevance": 35,
+      "judgment": "Context istoric pentru conflictul americano-cubanez."
+    },
+    {
+      "index": 240,
+      "fingerprint": "2c6594c01e90b02d1d44977663deb63aef41c313790bf59b80e015efce67e2dd",
+      "assessedAt": "2027-01-02T06:05:23.415Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 46,
+      "audienceRelevance": 48,
+      "judgment": "Reînscrieri în mai, calendar prea îndepărtat și repetat."
+    }
+  ]
+}

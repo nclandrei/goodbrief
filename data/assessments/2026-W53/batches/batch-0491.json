@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 491,
+      "fingerprint": "b1d6034c97f762872ed8c216ce9cddd482dfb8f6dc14bf7fdc228a93832f88c8",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 22,
+      "audienceRelevance": 58,
+      "judgment": "Mai puține verificări auto nu demonstrează că mașinile se cumpără mai ieftin."
+    },
+    {
+      "index": 492,
+      "fingerprint": "17bbd1da50bceea0f8f8abebf3cf6342940cd03fef2a4d076492e10c47574797",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 77,
+      "impact": 22,
+      "audienceRelevance": 19,
+      "judgment": "Victoria lui Haaser pe Stelvio rămâne în circuitul schiului de performanță."
+    },
+    {
+      "index": 493,
+      "fingerprint": "24acf1abb3fd1f32391bc2c0cc8470369cfb882dfc05c98431cc1bab3b431faa",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 51,
+      "audienceRelevance": 49,
+      "judgment": "Amânarea unor sancțiuni ISU nu garantează clădiri mai sigure."
+    },
+    {
+      "index": 494,
+      "fingerprint": "1717d5b2193b8dcb496c2924ac876265856538ea6d8ebf174b2ea27a7f3ea3a4",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 83,
+      "audienceRelevance": 68,
+      "judgment": "Deficitul mai mic contează, dar lipsește efectul net al ajustării asupra gospodăriilor."
+    },
+    {
+      "index": 495,
+      "fingerprint": "58fd6a3674551c3d4edb9d828eb796c380a07b88e7405f7a4f97acdc08a9bdbb",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 82,
+      "audienceRelevance": 79,
+      "judgment": "Merită verificată deschiderea adăpostului și calea sigură de acces pentru victime."
+    },
+    {
+      "index": 496,
+      "fingerprint": "4fd2069806b574264b7e596754d5ee3f7a826193410b599c5f06599461df6739",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 66,
+      "audienceRelevance": 43,
+      "judgment": "Ritmul fabricării armamentului nu rezolvă întârzierile de livrare."
+    },
+    {
+      "index": 497,
+      "fingerprint": "a92d69ff21b7b6736feed8a23de8e0f4165621712d3bef4acbdbeddde8d128d4",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 36,
+      "audienceRelevance": 29,
+      "judgment": "Presupusul schimb de voturi pentru Eximbank e o acuzație politică."
+    },
+    {
+      "index": 498,
+      "fingerprint": "41e436d6f02ce7809bddb0dbdf90f820f228af0ea2ee7c1c5b9db3c2ecd6c01e",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 48,
+      "audienceRelevance": 46,
+      "judgment": "Consultarea despre Eco Sud nu schimbă încă modul de tratare a deșeurilor."
+    },
+    {
+      "index": 499,
+      "fingerprint": "3ba4014dd55c9d4868a00bb1bb58804ae418f2d79aa6d804ba694b2bb5d4c7c9",
+      "assessedAt": "2027-01-02T06:08:59.766Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 52,
+      "audienceRelevance": 46,
+      "judgment": "Contestațiile constructorilor complică realizarea alternativei la Techirghiol."
+    },
+    {
+      "index": 500,
+      "fingerprint": "c8102ab4d9e2b7c90b528053ea0bb4c3f1c76909ac19fdb04ad9747d893e1101",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "candidate",
+      "positivity": 85,
+      "impact": 88,
+      "audienceRelevance": 96,
+      "judgment": "Votul pentru transparența salariilor poate schimba negocierile de angajare; verific forma finală."
+    },
+    {
+      "index": 501,
+      "fingerprint": "41b755501c173e2338818b6b4c496af5635275276e2bd30f6795c954ec52a879",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 65,
+      "audienceRelevance": 80,
+      "judgment": "Ordonanța despre tichete apare doar pe surse, fără sume certe aplicabile."
+    },
+    {
+      "index": 502,
+      "fingerprint": "fa563e066a0a32f737fda1addad9327599ec8a388fd5aaec411b81fa3c6ea4e3",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 69,
+      "audienceRelevance": 51,
+      "judgment": "Respingerii contestației la buget îi lipsește o miză pozitivă distinctă."
+    },
+    {
+      "index": 503,
+      "fingerprint": "5a2b2f25f192d0221547776546a3cb90d7db5f9525e7933e5c627128563c38bc",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 64,
+      "audienceRelevance": 72,
+      "judgment": "Activele totale din pensii includ contribuții, nu indică randamentul fiecărui cont."
+    },
+    {
+      "index": 504,
+      "fingerprint": "eb12656a804b77b14530d0ec032b34c5a0b0e5ebd72cc8d675f1e85e2e54b873",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 51,
+      "audienceRelevance": 69,
+      "judgment": "Permisul pentru trotinetele rapide e doar o propunere la Senat."
+    },
+    {
+      "index": 505,
+      "fingerprint": "af1bd4261586589c811fea38d1852d32a1fffb9b36150a9094bdd021b82fbca1",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 31,
+      "audienceRelevance": 29,
+      "judgment": "Pregătirea precară a târgurilor turistice domină intervenția fostului șef ANAT."
+    },
+    {
+      "index": 506,
+      "fingerprint": "c2adf7a1080f4f0c85042aa54ab03f71aa021bca961b9efad09217383f046360",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 75,
+      "impact": 73,
+      "audienceRelevance": 61,
+      "judgment": "Angajările prin agenții sunt reale, însă bilanțul nu arată ce a funcționat mai bine."
+    },
+    {
+      "index": 507,
+      "fingerprint": "26b055ddfa131973be8eb7a684ad744ef4d8ea1e2fc2488572891069989035d4",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 54,
+      "audienceRelevance": 64,
+      "judgment": "Numărul de voturi pentru transportul alternativ nu explică avantajul pentru pasageri."
+    },
+    {
+      "index": 508,
+      "fingerprint": "484b44da57a3ed759e0c4a67b39d4fde34252638e43b2ca6700819de79b487a0",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 49,
+      "audienceRelevance": 39,
+      "judgment": "Suplimentarea bugetului sportului nu identifică oportunități pentru public."
+    },
+    {
+      "index": 509,
+      "fingerprint": "2ed181c753b3fdfde251e54e02cb30c8fdc8128ace1e5246aa185ad1aa3c1686",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 17,
+      "audienceRelevance": 16,
+      "judgment": "Convocarea cântărețului la Antifraudă ține de curiozitatea mondenă."
+    },
+    {
+      "index": 510,
+      "fingerprint": "4da21bdf7fc25f57639d7228fe609d559c78bcebb083cdd24bf53e711fdda058",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "candidate",
+      "positivity": 83,
+      "impact": 80,
+      "audienceRelevance": 94,
+      "judgment": "Sancțiunile votate pentru documente cerute repetat dau substanță unei interdicții vechi."
+    },
+    {
+      "index": 511,
+      "fingerprint": "bd84092da26e629a35afdf1612ae3b79eb92d19633e46a86da9939ec9aeb59ab",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 65,
+      "audienceRelevance": 32,
+      "judgment": "Simplificarea actelor pentru firme se aplică în jurisdicția moldovenească."
+    },
+    {
+      "index": 512,
+      "fingerprint": "5c0479db18fb1af360dfa43de9be3579f36d56224022dd8038cb2e8afc93da42",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 16,
+      "audienceRelevance": 27,
+      "judgment": "Deschiderea magazinului UGG e o extindere strict comercială."
+    },
+    {
+      "index": 513,
+      "fingerprint": "b1ee82b37ccf13267e9f93a76f0d8e85680603d61758240e215c13b5ab0bb63f",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "candidate",
+      "positivity": 75,
+      "impact": 67,
+      "audienceRelevance": 86,
+      "judgment": "Alternarea benzilor e ușor de explicat șoferilor dacă stabilim exact când devine obligatorie."
+    },
+    {
+      "index": 514,
+      "fingerprint": "e780e4adac2a811ca92ae926987d44863939feef65b6548017d07d9a5203f0be",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 27,
+      "audienceRelevance": 39,
+      "judgment": "Oferta balneară de Revelion a expirat înaintea ediției de luni."
+    },
+    {
+      "index": 515,
+      "fingerprint": "6da81163cf1d73dc99cb50dc0823f59d6457be5796b011a05dfc5442a80dc577",
+      "assessedAt": "2027-01-02T06:08:59.767Z",
+      "decision": "candidate",
+      "positivity": 78,
+      "impact": 67,
+      "audienceRelevance": 77,
+      "judgment": "Cota electricelor în înmatriculările noi oferă un reper local măsurabil de tranziție."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1541,
+      "fingerprint": "41967c47b8c61aae4ac061758e6b67012804f95d3e29d39ed59bdb9bb5ef96f3",
+      "assessedAt": "2027-01-02T06:22:23.042Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 47,
+      "audienceRelevance": 25,
+      "judgment": "Scopul fabricii de drone bombardate este disputat de beligeranți."
+    },
+    {
+      "index": 1542,
+      "fingerprint": "fb271781df431838f39e74e53d1b61ad20327eef9ed5b86f0ca567b0a76acf95",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 19,
+      "audienceRelevance": 26,
+      "judgment": "Clasamentul comercial TVR repetă succesul revendicat al producției aniversare."
+    },
+    {
+      "index": 1543,
+      "fingerprint": "7529063c0de1431cb5bac8b8c01e061a9f68d057d7d6e4853d4ad978d620e2ac",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 22,
+      "audienceRelevance": 24,
+      "judgment": "Vântul a scurtat etapa câștigată de săritorul elvețian."
+    },
+    {
+      "index": 1544,
+      "fingerprint": "56085e91802e22615cfc1fcff8e5e6cd28f81349155e034c9fc2246ec38c1868",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 37,
+      "audienceRelevance": 36,
+      "judgment": "Ceremoniile familiilor din Crans-Montana sunt dedicate victimelor incendiului."
+    },
+    {
+      "index": 1545,
+      "fingerprint": "9f95acbb9624506c46a024c04c60aa269577a9e6ff5eb2b81480d893d02f5026",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 49,
+      "audienceRelevance": 54,
+      "judgment": "Schimbarea hranei somonului răspunde costurilor, fără bilanț ecologic convingător."
+    },
+    {
+      "index": 1546,
+      "fingerprint": "86d2cc188ac711a8d068595edc7024d89beac7181e3f3573f2ab35d74c188de9",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 68,
+      "audienceRelevance": 28,
+      "judgment": "Riscul extinderii conflictului sudanez amenință statele vecine."
+    },
+    {
+      "index": 1547,
+      "fingerprint": "ade7799464c08e312a1a41a8b4c26df5fbcc58865728b3786ecd5a8b1b1d8d46",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 52,
+      "audienceRelevance": 48,
+      "judgment": "Mobilizarea MAI nu a împiedicat zecile de spitalizări după artificii."
+    },
+    {
+      "index": 1548,
+      "fingerprint": "8877a6d96b09109cf2bbfa36b164dba02552d7809b6f12f6d4e7bd9b25b4837d",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 70,
+      "audienceRelevance": 60,
+      "judgment": "Interdicția europeană privește originea gazului lichefiat, nu reducerea consumului fosil."
+    },
+    {
+      "index": 1549,
+      "fingerprint": "f3989880993f357b238e85ca06c9c226f86a4b9b1d3430152005c08d92164db1",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 59,
+      "audienceRelevance": 51,
+      "judgment": "Sprijinul ucrainean pentru baltici depinde de ipoteza unui atac."
+    },
+    {
+      "index": 1550,
+      "fingerprint": "a74743d192ab0457fbf902b0383e831ad8f78001d05913c93b40237d6addddab",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 57,
+      "audienceRelevance": 41,
+      "judgment": "Termenele dezactivării conturilor grecești descriu implementarea unei restricții externe."
+    },
+    {
+      "index": 1551,
+      "fingerprint": "d5150f135b3743b6b66c39554f0676ec359cdca51e9876ecabf82898a4dadf7d",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 25,
+      "audienceRelevance": 46,
+      "judgment": "Amintirea autocarului spre Paris rămâne experiență anecdotică înainte de aderare."
+    },
+    {
+      "index": 1552,
+      "fingerprint": "e296374837291ed1f6afd42f6de285491eca39035deb848fc7469bc296b7bbe7",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 20,
+      "audienceRelevance": 22,
+      "judgment": "Casa purtată de furtună la Boston e incident spectaculos."
+    },
+    {
+      "index": 1553,
+      "fingerprint": "236ac88cb675c7450fdb7cb20e40b92b405e181ddd0c88b1fb55d58972ebcf23",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 36,
+      "audienceRelevance": 30,
+      "judgment": "Ancheta privind căderea pacientului brașovean tratează o posibilă sinucidere."
+    },
+    {
+      "index": 1554,
+      "fingerprint": "069af06495abcf79267fe851b3ca059c10e9538c6608151dd3d4785dee553279",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 17,
+      "audienceRelevance": 40,
+      "judgment": "Aniversarea motanului Larry e amuzantă, fără consecințe publice."
+    },
+    {
+      "index": 1555,
+      "fingerprint": "e93246de3c60074c05bae4d02ef1f2d06837ee316d46e792a1100cd362277d90",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 12,
+      "audienceRelevance": 14,
+      "judgment": "Decorurile luxoase de la Mar-a-Lago sunt detalii mondene."
+    },
+    {
+      "index": 1556,
+      "fingerprint": "3fe3de2bfe8b85b1ca21b7f8d6db2b6d62c4bf6a01a7d3bb786d7579810d306c",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 3,
+      "audienceRelevance": 8,
+      "judgment": "Horoscopul vizitelor din 2 ianuarie nu descrie fapte demonstrate."
+    },
+    {
+      "index": 1557,
+      "fingerprint": "1ec3516b092ea976ede54bb8d5e05e05ac5db3f62ba09aa791b0d8c9d6180073",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 28,
+      "audienceRelevance": 24,
+      "judgment": "Explozia buteliei din Reghin s-a soldat cu un rănit."
+    },
+    {
+      "index": 1558,
+      "fingerprint": "5cc8143da502c1a03c66cddc2983d709fee9c9bef9ae4e1f8d8102bfe1bb5a5d",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 27,
+      "audienceRelevance": 49,
+      "judgment": "Sațietatea posibilă nu dovedește slăbire datorată apei carbogazoase."
+    },
+    {
+      "index": 1559,
+      "fingerprint": "7f899e83292019903c96a5a3e8a21e913543836c8294f85f2a35f541b6fd402f",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 72,
+      "audienceRelevance": 55,
+      "judgment": "Bilanțul civililor uciși confirmă caracterul precar al armistițiului."
+    },
+    {
+      "index": 1560,
+      "fingerprint": "1d7a9d1cb5d71827193f4b60b7b3c72b37e4b2bdd7d49c89969d4adeba595068",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 72,
+      "audienceRelevance": 77,
+      "judgment": "Distribuția inegală a beneficiilor europene contextualizează analiza cantitativă deja preferată."
+    },
+    {
+      "index": 1561,
+      "fingerprint": "80019904deeda7d227b61ded165ec8a2ac63d25503c29dcbba9b07e73047e9c8",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 3,
+      "audienceRelevance": 7,
+      "judgment": "Analiza astrelor nu confirmă rezultatele financiare ale proiectelor începute."
+    },
+    {
+      "index": 1562,
+      "fingerprint": "7041e361aa4907bf3bf48cd6e1f38affb5f1b7f605f813300a0622b0106cfb37",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 86,
+      "impact": 31,
+      "audienceRelevance": 48,
+      "judgment": "Nașterile de la miezul nopții bucură familiile, fără noutate medicală distinctă."
+    },
+    {
+      "index": 1563,
+      "fingerprint": "ee36338a7b83a5e35f685cb19bccbe8f098fa9e2c1fd8804b1e01937cdfe1beb",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 22,
+      "audienceRelevance": 43,
+      "judgment": "Rețeta oltenească este prezentată drept remediu culinar după petrecere."
+    },
+    {
+      "index": 1564,
+      "fingerprint": "36781e4380f6dece98fb8d8bf32d636fbcafc5c5e8b01d094889e6974cc9d346",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 73,
+      "audienceRelevance": 85,
+      "judgment": "Majorarea ratelor și facturilor afectează direct gospodăriile."
+    },
+    {
+      "index": 1565,
+      "fingerprint": "a270263d8e8458b817f0d814c362c23190dad6678d998fd32840118d088aa718",
+      "assessedAt": "2027-01-02T06:22:23.043Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 54,
+      "audienceRelevance": 52,
+      "judgment": "Imaginile din dronă surprind încălcări pirotehnice și consecințe grave."
+    }
+  ]
+}

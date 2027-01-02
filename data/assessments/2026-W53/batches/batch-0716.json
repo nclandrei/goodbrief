@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 716,
+      "fingerprint": "3fcd58844673acb5e9448adf4491ee45c225be1cc0a7fd79af9386deb5a6db7c",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 54,
+      "audienceRelevance": 57,
+      "judgment": "Abdicarea forțată e un episod istoric dureros, fără descoperiri recente."
+    },
+    {
+      "index": 717,
+      "fingerprint": "4e0cb0b423b055f3c63182914ab84ff219fe1ee870a770343ff4825182428ed8",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 15,
+      "audienceRelevance": 17,
+      "judgment": "Incidentul obscen de la derby rămâne fapt divers."
+    },
+    {
+      "index": 718,
+      "fingerprint": "5166deb27d8ead9a0385e66500b1dfe324e65ea90d735d5d93cfae317cf0254c",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 18,
+      "audienceRelevance": 14,
+      "judgment": "Concertul lui Rain a atras controverse în Myanmar."
+    },
+    {
+      "index": 719,
+      "fingerprint": "b20d849f2377a310c3fc574b2662c6ecdfae24226290d4f50f97027c26ee25a1",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 83,
+      "audienceRelevance": 78,
+      "judgment": "Protecția minorilor în procedurile penale merită explicată prin garanțiile concrete promulgate."
+    },
+    {
+      "index": 720,
+      "fingerprint": "7408d16db526f9f85b5c6dbd2add41cbd51c99689146bbd4cd9ebee40613f063",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 51,
+      "audienceRelevance": 32,
+      "judgment": "Căderea acțiunilor Samsung domină perspectivele de profit."
+    },
+    {
+      "index": 721,
+      "fingerprint": "638a726c62431051df9ecc6ec5ec25eca0b207d7cebd4c9e315f7a572ab8174c",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 21,
+      "audienceRelevance": 14,
+      "judgment": "Arestarea pentru furt din biserică nu dovedește recuperarea banilor."
+    },
+    {
+      "index": 722,
+      "fingerprint": "eb6acc83bcf74f28e1dc1bc9cfa6996c8ef48672f49c883803414b605458879c",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 64,
+      "audienceRelevance": 66,
+      "judgment": "Semnalul discret a ajutat, dar salvarea datează de cinci luni și cazul e britanic."
+    },
+    {
+      "index": 723,
+      "fingerprint": "599b9fabfdb0bbc341565d96425abea5e06b643a6f75b0d94a292d4c6bcad9aa",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 69,
+      "audienceRelevance": 19,
+      "judgment": "Avalanșele din India au provocat numeroase decese."
+    },
+    {
+      "index": 724,
+      "fingerprint": "6720bdfdbcc5e512b93269f7ce369202b915a8533d3bab46d53551fe1bb10a29",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 64,
+      "audienceRelevance": 61,
+      "judgment": "Alertele din trei județe indică amenințări la frontieră."
+    },
+    {
+      "index": 725,
+      "fingerprint": "1a30e0f0670e6d5ec9dba3730eb6e0de475552fe0ffa30221c0db40af7b5222d",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 34,
+      "audienceRelevance": 61,
+      "judgment": "Experimentul despre memoria motorie intrigă fără aplicație practică demonstrată."
+    },
+    {
+      "index": 726,
+      "fingerprint": "f2c70fa0f5ca1e8edb059bea384f4e306368c740a772a045d49b7891c9697ebf",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 39,
+      "audienceRelevance": 44,
+      "judgment": "Pariul investitorilor pe sateliți e o anticipare financiară."
+    },
+    {
+      "index": 727,
+      "fingerprint": "617ab5d0d9521d35b65af9e4781d6dff04d67c2e4ce50a37b7aaf8f230cd5ab5",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 47,
+      "audienceRelevance": 39,
+      "judgment": "Taxarea vehiculelor grele nu confirmă reducerea aglomerației urbane."
+    },
+    {
+      "index": 728,
+      "fingerprint": "88540f041a1a24a7334855be01637a8f5fc132fb1946cf71d3f366ab85ae0f5d",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 17,
+      "audienceRelevance": 23,
+      "judgment": "Comparația jignitoare atribuită șefului Kering alimentează scandalul."
+    },
+    {
+      "index": 729,
+      "fingerprint": "bd3df39fdd5b533e8cce1522c7563f82617e5d048daddfdab9865f45a96961f1",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 43,
+      "audienceRelevance": 73,
+      "judgment": "Limita bateriilor externe e utilă călătorilor, dar restrictivă."
+    },
+    {
+      "index": 730,
+      "fingerprint": "8fc6d469a3c47d586d6fa1d7558e4d283034a08c6499d794b7ac5ff80ecaa503",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 80,
+      "impact": 34,
+      "audienceRelevance": 64,
+      "judgment": "Bancnota Carada e interesantă vizual, distincția prin mobilizare populară are impact limitat."
+    },
+    {
+      "index": 731,
+      "fingerprint": "c6fd6e116252648683fb248350d65325d0f8f68a4ba7a9e3da6bbde1765bf752",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 83,
+      "impact": 39,
+      "audienceRelevance": 68,
+      "judgment": "Premiile fanilor Eurovision aduc vizibilitate artistei, fără creație muzicală nouă."
+    },
+    {
+      "index": 732,
+      "fingerprint": "afed25e21bc6ef0f37364f11240067a84b3981c0d5f4d93c3460c87df48a5456",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 64,
+      "audienceRelevance": 68,
+      "judgment": "Locul nașterii rezidenților nu explică singur atractivitatea migrației spre România."
+    },
+    {
+      "index": 733,
+      "fingerprint": "92f2017c3982478d4d758a835010eb94f1b369cddbac1f3bd5b55a9c1ec0cc01",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 46,
+      "audienceRelevance": 37,
+      "judgment": "Deplasarea turmei fără acte implică risc sanitar veterinar."
+    },
+    {
+      "index": 734,
+      "fingerprint": "3f9d594a587d934db81108f5d1856b33acecf273b07fb0931817ecd1c97ac6f7",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 44,
+      "audienceRelevance": 24,
+      "judgment": "Suspiciunea de sabotaj industrial german rămâne sub investigație."
+    },
+    {
+      "index": 735,
+      "fingerprint": "b5bea7e1b1cf68e8b637e18cf9ed2d76b75e6f42d503d1abf4ad071606503dc8",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 46,
+      "audienceRelevance": 38,
+      "judgment": "Comunicatul opune partizan austeritatea ajutorului militar extern."
+    },
+    {
+      "index": 736,
+      "fingerprint": "6f4a26fe758fd3e50217839ae6c625c941b46720eeb360a7609462861544ed5a",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 41,
+      "audienceRelevance": 44,
+      "judgment": "Criticile senatoarei nu schimbă indemnizațiile persoanelor cu dizabilități."
+    },
+    {
+      "index": 737,
+      "fingerprint": "9304c484cd0b3e0a741fb15f72d289efb830c85dbeb7408acdf1ffb3b505aff3",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 43,
+      "audienceRelevance": 35,
+      "judgment": "Revizuirea expoziției la Oxford rămâne un plan muzeal britanic."
+    },
+    {
+      "index": 738,
+      "fingerprint": "2422936aacb7e8a844c62ff0e41a4b8039a2bbc5a45f87d18f94ad0c43b135ff",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 10,
+      "audienceRelevance": 25,
+      "judgment": "Perechea de Volvo suedeze e o coincidență pentru colecționari."
+    },
+    {
+      "index": 739,
+      "fingerprint": "0eb45429997cbb26011d577e7d9bff0336ec67815738d16cb5637bf2f578a9f4",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 53,
+      "audienceRelevance": 50,
+      "judgment": "Decolările de la Câmpia Turzii răspund unei alarme aeriene."
+    },
+    {
+      "index": 740,
+      "fingerprint": "0458be314cd5b38ab10b378289e8f6d898a17e22a25580b1113c3cf2672c9d7b",
+      "assessedAt": "2027-01-02T06:12:00.489Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 51,
+      "audienceRelevance": 23,
+      "judgment": "Ipoteza dronelor iraniene din Cuba nu avea confirmare americană."
+    }
+  ]
+}

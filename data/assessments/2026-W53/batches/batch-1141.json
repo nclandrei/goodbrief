@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1141,
+      "fingerprint": "9c2642d974a7314fccedde8d13766ce9ac67c1e3fdc7b4a01893d0a42c6d3c12",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 56,
+      "audienceRelevance": 24,
+      "judgment": "Răsturnarea autocarului turcesc provoacă pierderi omenești mari."
+    },
+    {
+      "index": 1142,
+      "fingerprint": "26db59d0daccece2887eb596e533b9ccb47d86afbd95b339e38d430cf97aca92",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 56,
+      "audienceRelevance": 21,
+      "judgment": "Deportările cubanezilor spre alte state adâncesc nesiguranța migranților."
+    },
+    {
+      "index": 1143,
+      "fingerprint": "6b204e71cfa7650e8f141d97563a5c43fdd398d693e452fcca7c6a9b14f86c5b",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 34,
+      "audienceRelevance": 43,
+      "judgment": "Folosirea presupusă a Claude de SpaceX a provocat blocarea din noiembrie."
+    },
+    {
+      "index": 1144,
+      "fingerprint": "d22a7997ca8c1bfad46dc977d7db0cfe263fb2fa6c382afc19e3338fc0fcf163",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 37,
+      "audienceRelevance": 41,
+      "judgment": "Rănirea copilului din Neamț ilustrează pericolul materialelor pirotehnice."
+    },
+    {
+      "index": 1145,
+      "fingerprint": "fa3239ddef05613aa17e1b50270313baef1bb1b77c6e63e92ee46d6f94f3db7f",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 87,
+      "impact": 49,
+      "audienceRelevance": 39,
+      "judgment": "Puiul american de hipopotam e îmbucurător, însă zimbrul din Hațeg apropie conservarea de cititori."
+    },
+    {
+      "index": 1146,
+      "fingerprint": "3cab253600953ea00bcebb05a1dadab686a0da003ed56cc2edcdb5955b7ea555",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 38,
+      "audienceRelevance": 32,
+      "judgment": "Explozia din Hunedoara a necesitat îngrijiri pentru trei persoane."
+    },
+    {
+      "index": 1147,
+      "fingerprint": "1b0f8f57b1bc406af592cf4a8465a524bf2c6867a23af6aaf4cb10ce18c2d530",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 24,
+      "audienceRelevance": 18,
+      "judgment": "Absența lui Vance alimentează comentarii despre contradicțiile administrației."
+    },
+    {
+      "index": 1148,
+      "fingerprint": "c2b7287de0411278dd38464270d7e943fd4b484adb379207a834859d2e99cdc1",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 29,
+      "audienceRelevance": 44,
+      "judgment": "Anul dedicat lui Năstase fusese votat încă din aprilie."
+    },
+    {
+      "index": 1149,
+      "fingerprint": "c0d8de7fb40aee4d50cb59e1be342fbdaa329b74dbfc257c38379b8ac7a957e4",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 24,
+      "audienceRelevance": 40,
+      "judgment": "Sugestiile pentru mahmureală sosesc după petrecerea vizată."
+    },
+    {
+      "index": 1150,
+      "fingerprint": "ad18bdb0d7d036b24b8b9d42e38890bde4923fcd6d43e7b1c09b7fcf0d07f04a",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 31,
+      "audienceRelevance": 32,
+      "judgment": "Spectacolul graurilor din Roma generează conflict cu localnicii."
+    },
+    {
+      "index": 1151,
+      "fingerprint": "0519d5c2112abd9009d90201bd126a1b507b7d51d3112f07f1dbe920d3d3b621",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 15,
+      "audienceRelevance": 28,
+      "judgment": "Asocierea cozonacului cu ciocolată e propunere de desert."
+    },
+    {
+      "index": 1152,
+      "fingerprint": "103f6768ee44b902a7df55e0542a03219e9764d537075f5176be5b2eccc2cf0b",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 28,
+      "audienceRelevance": 46,
+      "judgment": "Felicitările Robertei Metsola marchează aderarea fără exemple noi de progres."
+    },
+    {
+      "index": 1153,
+      "fingerprint": "0be0699f2fdef1338e98835230351755aec5698bc6b451cc3d972fa8d38980d2",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 17,
+      "audienceRelevance": 19,
+      "judgment": "Scuzele directorului Gucci închid doar o controversă de imagine."
+    },
+    {
+      "index": 1154,
+      "fingerprint": "7e5d0a8f5eb18e0530881596059179fb76e82167f06e2d798f7c63f13a7024b0",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 17,
+      "audienceRelevance": 18,
+      "judgment": "Cele 15 grade prognozate pentru joi aparțin săptămânii trecute."
+    },
+    {
+      "index": 1155,
+      "fingerprint": "165de2ab5d74f8749002959fde51521100ec74e51523fcaea2b2b4468ace146f",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 19,
+      "audienceRelevance": 27,
+      "judgment": "Explicațiile lui Wang după înregistrare nu rezolvă vreo problemă tehnologică."
+    },
+    {
+      "index": 1156,
+      "fingerprint": "65780c4f0fa16126a205328398481e1b8b8e6c79ce52db4bd43b63e74f08fef5",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 29,
+      "audienceRelevance": 23,
+      "judgment": "Reținerea tânărului din Gorj urmează unui accident mortal."
+    },
+    {
+      "index": 1157,
+      "fingerprint": "859a9c6634280c43367c5be2267550da7840c58b3479f42cd4197e2390bd4a95",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 75,
+      "impact": 22,
+      "audienceRelevance": 48,
+      "judgment": "Montajul cu pisici premiate e simpatic, dar retrospectiv și eterogen."
+    },
+    {
+      "index": 1158,
+      "fingerprint": "7769e8d9371ec85f1b4b936eeb43a4e59f44add46b3bc1860bc0e17393d3128b",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 21,
+      "audienceRelevance": 27,
+      "judgment": "Repetițiile din Times Square preced festivități deja încheiate."
+    },
+    {
+      "index": 1159,
+      "fingerprint": "264d972e451dfed7d322de5b51018faea512e025d06c17a4c7e6194c000c93ae",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 12,
+      "audienceRelevance": 16,
+      "judgment": "Invitația televiziunii la propriul program a expirat."
+    },
+    {
+      "index": 1160,
+      "fingerprint": "ae72900491af6c2e783e2e3933ee48e7692277eef6621716fedf4387c044b4be",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 78,
+      "audienceRelevance": 59,
+      "judgment": "Anunțul AFP privește numai fereastra de armistițiu de 48 de ore."
+    },
+    {
+      "index": 1161,
+      "fingerprint": "e23499fbb5c629c7e1dde21c688728cde416e328bc4783fb5f540976b291507d",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 45,
+      "audienceRelevance": 68,
+      "judgment": "Cronologia video combină aderarea cu tragedii și recesiune."
+    },
+    {
+      "index": 1162,
+      "fingerprint": "6b783f38d8e2b17f4f1ff4e0269948058b668f620e24510b2cc06d5afee1ce44",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 13,
+      "audienceRelevance": 18,
+      "judgment": "Prețul decorului pentru masa festivă nu mai are utilitate."
+    },
+    {
+      "index": 1163,
+      "fingerprint": "867fe506bbe98ad1f07c7b2acf63219388f6eb2212676b5d1c47514789a4b18a",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 50,
+      "audienceRelevance": 51,
+      "judgment": "Reluarea parțială a concursurilor e permisă, fără recrutări garantate."
+    },
+    {
+      "index": 1164,
+      "fingerprint": "a1d8e8d1b6e3ea880e23d8fdc112d72027f6d1c67121c590273eea57650e2e49",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 55,
+      "audienceRelevance": 49,
+      "judgment": "Acordul american cu Snap nu confirmă activarea protecțiilor în România."
+    },
+    {
+      "index": 1165,
+      "fingerprint": "fe8f0bc8344885b2827665de835534c1c7127f599612a7a1e605225faeaf4ebd",
+      "assessedAt": "2027-01-02T06:17:15.589Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 23,
+      "audienceRelevance": 30,
+      "judgment": "Plecarea lui Radunovic încheie un capitol de club după șapte sezoane."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1016,
+      "fingerprint": "9c0e9d96dcefcb8e31ae600361b837515227e2773629ac69e73a2d9436b0f927",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 60,
+      "audienceRelevance": 74,
+      "judgment": "Nodurile intermodale sunt proiectate în dosarul TPBI fără contract financiar."
+    },
+    {
+      "index": 1017,
+      "fingerprint": "1b73d5e99d61388ef9adc9db48ce34c2a86fb0bd20e5bab54da19e8866943714",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 74,
+      "audienceRelevance": 64,
+      "judgment": "Suspendarea concursurilor didactice destabilizează recrutarea profesorilor."
+    },
+    {
+      "index": 1018,
+      "fingerprint": "8afe29fdde867d7a0381eb89fe411c1cc886685b872696f3b641552ca965d60e",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 35,
+      "audienceRelevance": 45,
+      "judgment": "Posibila retragere a ministrului nu reduce abandonul școlar."
+    },
+    {
+      "index": 1019,
+      "fingerprint": "16ae55d8166e96d4e00e0158748d5370fab22886fb143a541e21c5e9389b54cf",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 45,
+      "audienceRelevance": 54,
+      "judgment": "Încrederea majoritară în profesori scade între absolvenții de facultate."
+    },
+    {
+      "index": 1020,
+      "fingerprint": "efaa51fed23031634ee03fe9769abf6b310af5109f42bbb86b6bdd8c09d8448f",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 18,
+      "audienceRelevance": 16,
+      "judgment": "Detașarea directoarei din Gilău e o decizie internă locală."
+    },
+    {
+      "index": 1021,
+      "fingerprint": "90d12cbbec6086527bcd3191e18826b257d0454dc60a4d5a58767febfad77869",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "candidate",
+      "positivity": 74,
+      "impact": 51,
+      "audienceRelevance": 68,
+      "judgment": "Istoria în stradă propune legături între elevi și memoria locurilor; verific aprobarea pilotului."
+    },
+    {
+      "index": 1022,
+      "fingerprint": "353f3c94c33244eb5e5522b21022d9906f195d7743d22abe0bdf739d9a9d56f4",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 54,
+      "audienceRelevance": 65,
+      "judgment": "Menținerea accizei reduse ascunde înjumătățirea avantajului față de decembrie."
+    },
+    {
+      "index": 1023,
+      "fingerprint": "9fe87e4e1fbd3950e2a13bfc3d07c8ece6e6b34e9087ab60f8b7dc064191a0eb",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 69,
+      "impact": 41,
+      "audienceRelevance": 58,
+      "judgment": "Lista antreprenorilor de urmărit privilegiază potențialul firmelor în 2027."
+    },
+    {
+      "index": 1024,
+      "fingerprint": "365905c06355103fee7ed35630a764ae8f2a766036e05907e1ee2db6f31fbc47",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 76,
+      "audienceRelevance": 84,
+      "judgment": "Puterea de cumpărare comparată pe două decenii e sugestivă dacă separăm mediile de distribuție."
+    },
+    {
+      "index": 1025,
+      "fingerprint": "fc8de5d1168844fedfe00c26dc8711c366914fa1eafcc1b72d9f072b0075f0ab",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 14,
+      "audienceRelevance": 29,
+      "judgment": "Schimbarea calendarului insular are peste trei decenii vechime."
+    },
+    {
+      "index": 1026,
+      "fingerprint": "f58f7795c58ea51801767ecd8f08a67175da3f15ebd3acd2e40cdb42e43b4f99",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 50,
+      "audienceRelevance": 26,
+      "judgment": "Intimidarea disidenților cubanezi arată deteriorarea libertăților civile."
+    },
+    {
+      "index": 1027,
+      "fingerprint": "ced4e11ef3250617487ab977ce5346a1d36557f807eeb7f0ca00b2726e29ecf0",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 32,
+      "audienceRelevance": 26,
+      "judgment": "Depășirea neregulamentară la Bujoreni a avut consecințe fatale."
+    },
+    {
+      "index": 1028,
+      "fingerprint": "9389454fe130666c0c5ac069a81968b977b5c8e4b6d3cdcd3a2e5941d286f522",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 6,
+      "audienceRelevance": 18,
+      "judgment": "Ritualurile norocului au trecut odată cu petrecerea."
+    },
+    {
+      "index": 1029,
+      "fingerprint": "cd10d79745434d39bbf9427d65d9b75fe94d71c1f2685ca39821f827d62df530",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 59,
+      "audienceRelevance": 31,
+      "judgment": "Interdicția auto americană ridică bariere comerciale de lungă durată."
+    },
+    {
+      "index": 1030,
+      "fingerprint": "999bdd4c092da3265b4e3b7b85731d71ca8bfab13192cf537bf5bdd2e38e7b27",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 23,
+      "audienceRelevance": 23,
+      "judgment": "Vizibilitatea redusă pe șosele e informare rutieră trecătoare."
+    },
+    {
+      "index": 1031,
+      "fingerprint": "2d8758036870359beede9ef34f8cfe0b0995e853d43dcdb78068abb014156fff",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 43,
+      "audienceRelevance": 21,
+      "judgment": "Moartea cameramanului în Sudan evidențiază riscul pentru presă."
+    },
+    {
+      "index": 1032,
+      "fingerprint": "c6519d03fc4b97f0805803c00dd94fcebe0999961714ac461926dc3e9bb2e854",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 31,
+      "audienceRelevance": 12,
+      "judgment": "Cutremurul din largul insulei Java e buletin seismic extern."
+    },
+    {
+      "index": 1033,
+      "fingerprint": "f96919d4e6d16129363b9c75a7ad0b50a59c6e64737bd78309f3f12def4818e8",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 36,
+      "audienceRelevance": 29,
+      "judgment": "Prevenirea accidentelor pirotehnice era oportună înaintea petrecerilor."
+    },
+    {
+      "index": 1034,
+      "fingerprint": "b798bf1e2a2ab8b6d790cb228c7e3e7d155ede25b6647c2acb900fbdceab57a1",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 51,
+      "audienceRelevance": 29,
+      "judgment": "Tarifele pe cupru în SUA nu promit avantaje locale."
+    },
+    {
+      "index": 1035,
+      "fingerprint": "08cafb761b435f471a282a912dbc6d578869bae234cb56e9ccd536caf1360e5f",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 58,
+      "audienceRelevance": 34,
+      "judgment": "Restricțiile utilajelor amenință întreținerea fabricilor chineze de cipuri."
+    },
+    {
+      "index": 1036,
+      "fingerprint": "32567781208cfb5ba4c236de049c43ba22d9d2ec180de34d6aecad3eeecb5308",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 27,
+      "audienceRelevance": 16,
+      "judgment": "Amânarea paradei florale reflectă severitatea furtunilor californiene."
+    },
+    {
+      "index": 1037,
+      "fingerprint": "e8612af3eb320731fd570e6153de547f990dd60d13d1f91ab3d3a7bd99d15544",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 38,
+      "audienceRelevance": 19,
+      "judgment": "Cererea operatorilor americani pentru Embraer nu a primit răspuns."
+    },
+    {
+      "index": 1038,
+      "fingerprint": "e5220ca61d31b86cae7cbeac81cdf544c3de3d5db1c3fd2e965980c5e3d2c2e7",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 53,
+      "audienceRelevance": 36,
+      "judgment": "Raportul Epstein documentează impunitatea față de abuzuri grave."
+    },
+    {
+      "index": 1039,
+      "fingerprint": "91eb5513a02a8426936010f93a5a2b89ef3831ee070cf1c6e4224162c9b1c5dc",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 54,
+      "audienceRelevance": 33,
+      "judgment": "Un nou deces agravează bilanțul exploziilor din Serbia."
+    },
+    {
+      "index": 1040,
+      "fingerprint": "362fe3e59029a823d7fa48d2bd9c1b90ad7025834999a8298ee4bc6aa1a39670",
+      "assessedAt": "2027-01-02T06:15:46.691Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 32,
+      "audienceRelevance": 29,
+      "judgment": "Certificarea taxiurilor aeriene asiatice nu echivalează cu deschiderea curselor turistice."
+    }
+  ]
+}

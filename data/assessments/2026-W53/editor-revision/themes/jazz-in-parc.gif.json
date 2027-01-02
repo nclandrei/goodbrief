@@ -1,0 +1,19 @@
+{
+  "output": "data/assessments/2026-W53/editor-revision/themes/jazz-in-parc.gif",
+  "width": 512,
+  "height": 341,
+  "frames": 12,
+  "sourceFrames": 12,
+  "top": 120,
+  "colours": 128,
+  "lossy": 30,
+  "posterColor": "#5f4c2a",
+  "movingShare": 0.643,
+  "bytes": 215946,
+  "firstFrameBytes": 19901,
+  "budget": {
+    "maxBytes": 300000,
+    "maxFirstBytes": 100000
+  },
+  "withinBudget": true
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 66,
+      "fingerprint": "9674a484b58043d376cfa0657570a00e40e4b850db2a71cff8faa3f677ce5f49",
+      "assessedAt": "2027-01-02T06:03:43.691Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 50,
+      "audienceRelevance": 23,
+      "judgment": "Acuzațiile de spionaj justifică bombardarea Cubei."
+    },
+    {
+      "index": 67,
+      "fingerprint": "ff85af0d35e3a0d96e5526376d6fae9f855c2ebecdd25c5bcf3bfa4caa55fa1f",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 75,
+      "audienceRelevance": 62,
+      "judgment": "ONU constată agravarea violenței anti-LGBTQ+."
+    },
+    {
+      "index": 68,
+      "fingerprint": "09931a2264e9ffd1ff2d58fd2d9e6fc557a255b115f1768b243d09e357a4b94e",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 38,
+      "audienceRelevance": 36,
+      "judgment": "Prudență bursieră după atac, fără câștig clar."
+    },
+    {
+      "index": 69,
+      "fingerprint": "048d63cfe145aca80da718b6661a51e06ad4734548391dee8c6272f61931dbe6",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 23,
+      "audienceRelevance": 34,
+      "judgment": "Ofertele cubaneze ignoră riscul de călătorie."
+    },
+    {
+      "index": 70,
+      "fingerprint": "c4c4a40a642282ccd4e0d53915498d269d27399780269ddeac54790ad280b90a",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 29,
+      "audienceRelevance": 61,
+      "judgment": "Premiere anticipate, prea puțin despre cinematografia locală."
+    },
+    {
+      "index": 71,
+      "fingerprint": "f1e9630736cc6cddbc66d3b28e8bee41e63ed0f2bd39357cddcb21004596c3c9",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 83,
+      "audienceRelevance": 77,
+      "judgment": "Bilanțul PNRR explică diferența de alocare și sumele suspendate."
+    },
+    {
+      "index": 72,
+      "fingerprint": "a2905c3fff07bc415cbf4a49e4dcac57cf27e2c0ef4e97f01506c0c4cfc33d93",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 67,
+      "audienceRelevance": 24,
+      "judgment": "Ruperea relațiilor cu SUA agravează criza."
+    },
+    {
+      "index": 73,
+      "fingerprint": "36acc27c2c5d912f6dbc6ed1f3d6b008750486fe6508620973981ee30a1a5077",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 55,
+      "audienceRelevance": 44,
+      "judgment": "Ancheta finlandeză privește o incursiune militară."
+    },
+    {
+      "index": 74,
+      "fingerprint": "a7ab78bc3600bdc1c57eebacaf05c68c9877b6baf66f2602824bff55311d8534",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 17,
+      "audienceRelevance": 24,
+      "judgment": "Opinie favorabilă bombardării, nu progres diplomatic."
+    },
+    {
+      "index": 75,
+      "fingerprint": "6848de20cbd0def353b7fb5067faf25cd5fa8f19bbd0d2727ffc989979e3e613",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 55,
+      "audienceRelevance": 52,
+      "judgment": "Tranzacția Mangalia mai are avize de obținut."
+    },
+    {
+      "index": 76,
+      "fingerprint": "c063d84c3419c757e65f98b4563206970a5d4be4914f3460f00bda6d1fe896e4",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 79,
+      "audienceRelevance": 38,
+      "judgment": "Distrugeri în portul Havana și amenințări reciproce."
+    },
+    {
+      "index": 77,
+      "fingerprint": "70f0ddb5874e669d2e483a0e068f8e0bb11fe49c1292e032b4c031f7556dbb91",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 35,
+      "audienceRelevance": 12,
+      "judgment": "Demisie în Japonia după scandal financiar."
+    },
+    {
+      "index": 78,
+      "fingerprint": "72449ba5d20556b34726e68f7dd52db96d55f5ecaaa8ed4eba0a45207354d2b8",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 51,
+      "audienceRelevance": 23,
+      "judgment": "Trump lasă deschisă opțiunea unor noi lovituri."
+    },
+    {
+      "index": 79,
+      "fingerprint": "bee0a1b4be773d23f1fd70f887ae942c0273be2e345a9385be7ce511ffb593ff",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 79,
+      "audienceRelevance": 63,
+      "judgment": "Perturbările GPS pun aviația în pericol."
+    },
+    {
+      "index": 80,
+      "fingerprint": "e1c38c7c81f9c0a5b3df59c9e33bb501b98df6a4a28d345a21f82510efb731f8",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 56,
+      "audienceRelevance": 78,
+      "judgment": "Controale valutare suplimentare pentru clienții băncilor."
+    },
+    {
+      "index": 81,
+      "fingerprint": "e7d460f6701b7c5f8d58da048a8c9ee5a73b4d6cc603f560fbb5163097c9a132",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 27,
+      "audienceRelevance": 32,
+      "judgment": "Ancheta inscripțiilor rasiste identifică suspecți, nu repară prejudiciul."
+    },
+    {
+      "index": 82,
+      "fingerprint": "cf891ef153e858f5f9d6f8c1f1726a34f83bf11de5b11f8186e56e4d5c769fce",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 69,
+      "audienceRelevance": 52,
+      "judgment": "Femicid în Buzău, arestarea nu schimbă tragedia."
+    },
+    {
+      "index": 83,
+      "fingerprint": "11299e4984dba1b98c9112e5861d6b4673521a4d533c28791c326f9698a9dc44",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 53,
+      "audienceRelevance": 39,
+      "judgment": "Dronă de proveniență incertă lângă fabrica sârbă."
+    },
+    {
+      "index": 84,
+      "fingerprint": "ec2212d3aa840d67121263366e02020464a156ac9dd4068af9d340a58d5e8c3e",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 35,
+      "audienceRelevance": 15,
+      "judgment": "Londra exprimă îngrijorare, fără soluție negociată."
+    },
+    {
+      "index": 85,
+      "fingerprint": "336f7978b072dd328c752807c146caa234e4e9e1d8ed8ebcb32b26d340d77c60",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 16,
+      "audienceRelevance": 25,
+      "judgment": "Amenzi pe numele pensionarului, posibilă fraudă."
+    },
+    {
+      "index": 86,
+      "fingerprint": "fd872eaca329591299daaaae41e3eeed0f64e3645224f7bedcd5c3fbabeb17c1",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 19,
+      "audienceRelevance": 38,
+      "judgment": "CV-ul imaginar al lui Cantemir e publicitate."
+    },
+    {
+      "index": 87,
+      "fingerprint": "6be40bf13fdb2d3d5aea3ee615b23a4b8404c3cc2715aec7ba028a15a2bf0c77",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 35,
+      "audienceRelevance": 47,
+      "judgment": "Paralelă alarmantă cu riscurile din Marea Neagră."
+    },
+    {
+      "index": 88,
+      "fingerprint": "bfb4822fc8c8b628ea0e55b83446ee66489ac7dc253707a0dffb9f1e4e8dca31",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 63,
+      "audienceRelevance": 51,
+      "judgment": "Ancheta din Sectorul 4 reconstituie o crimă."
+    },
+    {
+      "index": 89,
+      "fingerprint": "c830f82377a930b2fff4d3eafb85aae6ed053cfa16658bdd6a87a90f538a3a67",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 49,
+      "audienceRelevance": 22,
+      "judgment": "Avertisment militar adresat Havanei pe fondul acuzațiilor."
+    },
+    {
+      "index": 90,
+      "fingerprint": "70f7470ffe92d51c2857db0b15e0ff824255d91ef1a0db2dee2ecc18decaa5fb",
+      "assessedAt": "2027-01-02T06:03:43.692Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 60,
+      "audienceRelevance": 29,
+      "judgment": "Pauza declarată în atacuri nu garantează pacea."
+    }
+  ]
+}

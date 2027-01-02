@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 0,
+      "fingerprint": "bcab3bd8b1be478375085794db5564582fadea2aab2761b35476e09ea4523e0a",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 61,
+      "audienceRelevance": 43,
+      "judgment": "Mânerele mecanice ajută la salvare, norma privește piața chineză."
+    },
+    {
+      "index": 1,
+      "fingerprint": "174cfe1d19ff6ac6983e6e2f93ff53f17e835c97f176d0fb1a9a3a3ff8e11cd9",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 67,
+      "audienceRelevance": 48,
+      "judgment": "Lovitura ucraineană anunță escaladarea luptelor."
+    },
+    {
+      "index": 2,
+      "fingerprint": "a7a512f5c3f962a187d865244e30e40eb2650f5840179bedecfdaadee237254e",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 39,
+      "audienceRelevance": 42,
+      "judgment": "Poleiul din avertizarea de luni nu mai e actual."
+    },
+    {
+      "index": 3,
+      "fingerprint": "22e8d15605ad83048f3d4d6ad85701b72ce7ca3e1bcc38a051cd9567215dab2e",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 78,
+      "audienceRelevance": 16,
+      "judgment": "Îmbulzeala din Camerun s-a soldat cu victime."
+    },
+    {
+      "index": 4,
+      "fingerprint": "18e99ebfe07d113e3ef6dc37f892d0982b5615ebc647fae169e439bac6b89da5",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 62,
+      "audienceRelevance": 37,
+      "judgment": "Restricțiile americane pe cipuri complică schimburile."
+    },
+    {
+      "index": 5,
+      "fingerprint": "832815dd83ebe9def138cf6344a58777d2e8f16d227acd7662ad84cd2d34cc0a",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 38,
+      "audienceRelevance": 19,
+      "judgment": "Medierea cubaneză rămâne ofertă între amenințări."
+    },
+    {
+      "index": 6,
+      "fingerprint": "1f29c3f3a50515b21482303ae5820acde9826dac342d33bc73cff4f6d985e211",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 48,
+      "audienceRelevance": 41,
+      "judgment": "Felicitările pentru Saičić preced rezultatele definitive."
+    },
+    {
+      "index": 7,
+      "fingerprint": "f4f8897d55c2fcb504c40f84149a700cf7a20333a735ddb2164167346c70d0c9",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 35,
+      "audienceRelevance": 32,
+      "judgment": "Reacția lui Vučić nu indică reforme aplicate."
+    },
+    {
+      "index": 8,
+      "fingerprint": "2468c6b723b8b5c1ef770a922dc28c18ccbda34a2b52f29f193ec262eae7cedc",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 62,
+      "audienceRelevance": 49,
+      "judgment": "Mobilizarea studenților sârbi are miză electorală încă incertă."
+    },
+    {
+      "index": 13,
+      "fingerprint": "42c9efff79f4a85e804f43d877d81e52fa4b43ff41da138daf7d350cfbc594d6",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 38,
+      "audienceRelevance": 48,
+      "judgment": "Interviu despre influența persistentă a Securității."
+    },
+    {
+      "index": 14,
+      "fingerprint": "930c875b857cdfa0ab0687f3b2036c4dcb410c7eef0feee13a35ceaa41ac55ba",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 81,
+      "audienceRelevance": 79,
+      "judgment": "Atribuirea atacurilor de la Sulina confirmă pericolul."
+    },
+    {
+      "index": 15,
+      "fingerprint": "34cf2ae14fc644e689c36233be0b9bd0ad04adbf78250dc8b64ea12983004759",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 85,
+      "audienceRelevance": 77,
+      "judgment": "Nave lovite în ape românești, criză de securitate."
+    },
+    {
+      "index": 16,
+      "fingerprint": "1503c948b8af3f43224bdc19935260e979a36fb1a927015f8546c39120053241",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 39,
+      "audienceRelevance": 46,
+      "judgment": "Atractivitatea cetățeniei moldovenești e interpretată politic."
+    },
+    {
+      "index": 23,
+      "fingerprint": "744de08c663b01ddddfcf5d4b81bbe13979c455a796bdfb4674e3dca68f7a261",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 43,
+      "audienceRelevance": 38,
+      "judgment": "Cesiunea creditelor explică strategia băncilor, nu un ajutor nou."
+    },
+    {
+      "index": 24,
+      "fingerprint": "cf1e9595e8b20d99f6efafc8c1f7eb7f4482694624d63d6aa6889cc86c0c4395",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 32,
+      "audienceRelevance": 72,
+      "judgment": "Psihologia cumpărăturilor impulsive oferă explicații generale."
+    },
+    {
+      "index": 25,
+      "fingerprint": "db516a211ca2065e4fb9d1983e877749125d4cd6ff178fe5a864b90eedea7432",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 24,
+      "audienceRelevance": 40,
+      "judgment": "Tipologie politică despre suveraniști, fără deznodământ civic."
+    },
+    {
+      "index": 26,
+      "fingerprint": "fd404e19654623eae7e9b749ddabd45d8d23476d7f44e41f14198c82f530bd8f",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 86,
+      "impact": 25,
+      "audienceRelevance": 42,
+      "judgment": "Surpriza cu tort pentru profesoară rămâne în cercul clasei."
+    },
+    {
+      "index": 27,
+      "fingerprint": "93cbd47c471cca1f3f1ac0916008ae155f0c40a1705c712eb905e789833b7cd0",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 61,
+      "audienceRelevance": 17,
+      "judgment": "Exploziile din Beirut sporesc tensiunea locală."
+    },
+    {
+      "index": 28,
+      "fingerprint": "ee97ae5b73e1758a10e492ae82811a70d8a1ebbe26c6a650a3de285334170891",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 57,
+      "audienceRelevance": 39,
+      "judgment": "Rezultat electoral sârb cu participare redusă."
+    },
+    {
+      "index": 29,
+      "fingerprint": "f4b43327e2d1a11204d5a196bbb83bde34e6a792354cdf87690a3f767934b1f0",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 34,
+      "audienceRelevance": 23,
+      "judgment": "Atacul verbal la Fed nu aduce dobânzi mai mici."
+    },
+    {
+      "index": 30,
+      "fingerprint": "5097c5021735c0c8082246e27a35a3095b7bcfb11244881cefc1fa6d4afa8ec7",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 62,
+      "audienceRelevance": 36,
+      "judgment": "Disputa pe exporturile de microcipuri amenință comerțul."
+    },
+    {
+      "index": 31,
+      "fingerprint": "9fcd7920ecfe6dab345509878e204dbbb96e50e37bbeed25cddcdad6a1be6645",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 77,
+      "audienceRelevance": 70,
+      "judgment": "Energie mai competitivă în Spania, merită verificată comparația cu România."
+    },
+    {
+      "index": 32,
+      "fingerprint": "a9ffdf0ef61624219e8986b62c14618159a4171940c9086c94e5af77c0e04049",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 39,
+      "audienceRelevance": 33,
+      "judgment": "Exemplul EGGER promovează eficiența unei singure firme."
+    },
+    {
+      "index": 33,
+      "fingerprint": "c4565edf935c84c791441ef170cc45798e37cf81cb886456c2e41e8c755ee52b",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 78,
+      "audienceRelevance": 84,
+      "judgment": "Prețul spot românesc rămâne cel mai ridicat, în pofida Crăciunului."
+    },
+    {
+      "index": 34,
+      "fingerprint": "fc6a9d895e1e4d47b5dd4999178e6125f16936254692d595948e850ec4fcd440",
+      "assessedAt": "2027-01-02T06:03:08.350Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 53,
+      "audienceRelevance": 64,
+      "judgment": "Rectorul cere o strategie AI, formarea profesorilor nu începe aici."
+    }
+  ]
+}

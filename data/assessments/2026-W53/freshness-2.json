@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "checkedAt": "2027-01-02T06:32:06.588Z",
+  "plannedReadDate": "2027-01-04",
+  "freshnessWindowDays": 14,
+  "publishedHistoryCount": 490,
+  "recentDraftCount": 42,
+  "blockedArticles": [
+    {
+      "articleId": "cd7b1d8742be443f",
+      "reason": "editorial:negative-premise-with-happy-ending"
+    }
+  ],
+  "selectedFreshCount": 9,
+  "reserveFreshCount": 0
+}

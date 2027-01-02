@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 741,
+      "fingerprint": "c6a0feca9e371d1c75911188a210fc0a666d3e451bfa7eff2b6bda01e468aca0",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 58,
+      "audienceRelevance": 22,
+      "judgment": "Pista de pe reciful Antelope amplifică rivalitatea regională."
+    },
+    {
+      "index": 742,
+      "fingerprint": "ba4ad4de9dc9d46b4a5b5214ac1896a4cdf7e82305e3150b2dec5b10b0872bc7",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 51,
+      "audienceRelevance": 30,
+      "judgment": "Indisponibilitatea portalurilor electorale franceze arată o vulnerabilitate nerezolvată."
+    },
+    {
+      "index": 743,
+      "fingerprint": "1089e3e8968ad7ea2edb2c3de5836bb4a5f123981fdf3e5e49139904c3752929",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 28,
+      "audienceRelevance": 25,
+      "judgment": "Ancheta incendierilor din Ploiești implică o minoră suspectată."
+    },
+    {
+      "index": 744,
+      "fingerprint": "b8e625ae13d051abafffaaaec6a58b93b7ad2efc3d51a0f8f651416fc724b750",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 72,
+      "audienceRelevance": 43,
+      "judgment": "Atacurile zilnice asupra rețelei germane amenință siguranța energetică."
+    },
+    {
+      "index": 745,
+      "fingerprint": "521a98815c049f3cfd5035dc47f397d521c1aa17de2664c5da7dcf445b78d167",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 50,
+      "audienceRelevance": 34,
+      "judgment": "Lipsa permisului agravează tabloul accidentului cu microbuz din Bacău."
+    },
+    {
+      "index": 746,
+      "fingerprint": "01561691a2bdf8586afd450ee374e178c146597949815218ae564da80c76ab0f",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "candidate",
+      "positivity": 83,
+      "impact": 75,
+      "audienceRelevance": 76,
+      "judgment": "Analiza tomografiilor pentru riscul cardiac merită verificată ca noutate și validare clinică."
+    },
+    {
+      "index": 747,
+      "fingerprint": "eac2e59557eff74a608f898e213a0eb813e0515741596427a02fca68bda9b3a8",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 70,
+      "audienceRelevance": 68,
+      "judgment": "Retrospectiva crizei democratice lasă modernizarea în plan secund."
+    },
+    {
+      "index": 748,
+      "fingerprint": "ea6f092124dc13733cf51a6fcce7edbf40f8c542748b5c844f7b827934f47d9d",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 84,
+      "audienceRelevance": 72,
+      "judgment": "Interconexiunea românească menține curentul, dar avariile din Moldova domină situația."
+    },
+    {
+      "index": 749,
+      "fingerprint": "216cf65ccaf55d47fb3693aa476a4211d87c8d87f63b79b8a898e6b19f67ac7b",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 46,
+      "audienceRelevance": 18,
+      "judgment": "Suspiciunea de explozie intenționată însoțește bilanțul tragic german."
+    },
+    {
+      "index": 750,
+      "fingerprint": "ad5af48ff130b873dc67e1a27a818f5e5f39a2136e576585472c15a36acb1176",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 67,
+      "audienceRelevance": 78,
+      "judgment": "Prognoza inflației anunță presiune persistentă asupra cumpărătorilor români."
+    },
+    {
+      "index": 751,
+      "fingerprint": "597328779b327b68d392f732f694c12a48b206bf3f4188a763cfaded5293325d",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 19,
+      "audienceRelevance": 39,
+      "judgment": "Originea artificiilor e o curiozitate istorică de sezon."
+    },
+    {
+      "index": 752,
+      "fingerprint": "40720f120eefdcec51c379dfc4fe0189cf87766c081a4bad44795bdc8806a7d4",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 59,
+      "audienceRelevance": 33,
+      "judgment": "Întârzierile racordărilor industriale blochează investiții în Germania."
+    },
+    {
+      "index": 753,
+      "fingerprint": "f943e82aa4f0bc65648ddbd4c72b4f780b57fdab2645552e648909bd1dc94e23",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 50,
+      "audienceRelevance": 40,
+      "judgment": "Estimarea populației mondiale descrie demografie fără progres distinct."
+    },
+    {
+      "index": 754,
+      "fingerprint": "7d88fc84c5dcafa070befa60c9fca6bdf3e90fa0a693ab4a34bcb686a64a1c00",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 26,
+      "audienceRelevance": 27,
+      "judgment": "Furtul donațiilor a prejudiciat o cauză socială locală."
+    },
+    {
+      "index": 755,
+      "fingerprint": "f4c73fac82282af95ead14c53552d80bf0fd0cda7d7ab6bb2f1d2ff2be2403b3",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 13,
+      "audienceRelevance": 20,
+      "judgment": "Eticheta de nou Dubai promovează turismul de lux."
+    },
+    {
+      "index": 756,
+      "fingerprint": "94af3e8907699e19c24e7374de154b25da85eff2fb8994a8497ab95c4a9a3313",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 66,
+      "audienceRelevance": 58,
+      "judgment": "Numărul proiectului penal ajută documentarea, dar prefer explicația despre victime."
+    },
+    {
+      "index": 757,
+      "fingerprint": "60d97034596e460b806d94e6bfe7f5c930b0ad3e71934bdc6d4d393fb624ae2d",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 15,
+      "audienceRelevance": 21,
+      "judgment": "Controversa Gucci repetă presupusa insultă adresată clientelei bogate."
+    },
+    {
+      "index": 758,
+      "fingerprint": "daef500f49b2b45704268fdbe7ca64d8e9c8620738e42a63404a6749068580e6",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 44,
+      "audienceRelevance": 36,
+      "judgment": "Amenzile camioanelor privesc conformarea transportatorilor bucureșteni."
+    },
+    {
+      "index": 759,
+      "fingerprint": "3a06c21399baae8c3d517099c85319eb7562e06cccb8b0881513cf4fec0bd522",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 56,
+      "audienceRelevance": 29,
+      "judgment": "Dezmințirea cubaneză slăbește premisele unei soluții negociate."
+    },
+    {
+      "index": 760,
+      "fingerprint": "f01d2b6609327a8614796b68b7cb68007b4699f575192201228487f40a5d194f",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 24,
+      "audienceRelevance": 21,
+      "judgment": "Furturile de oglinzi sunt obiectul unei cercetări penale locale."
+    },
+    {
+      "index": 761,
+      "fingerprint": "8c99a8ec1c85fab77251dbbb8eb5c71d447aeaecb54548a0b1fbcfc9de534167",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 31,
+      "audienceRelevance": 53,
+      "judgment": "Douăzeci de participanți ilustrează perturbarea temporară a deprinderii ciclismului."
+    },
+    {
+      "index": 762,
+      "fingerprint": "91d70df832faa7845d7da338143d0e18fbdcb243db18e4cd5a77face1d6e0a63",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "candidate",
+      "positivity": 82,
+      "impact": 81,
+      "audienceRelevance": 95,
+      "judgment": "Perioada de coexistență a formularelor contează pentru pacienți; verific termenul în ordonanță."
+    },
+    {
+      "index": 763,
+      "fingerprint": "16605b3593613372390bd69993e889fb9478fb1bac8bab2e4aada2e85c3ba578",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 24,
+      "audienceRelevance": 51,
+      "judgment": "Calendarul de ceapă are farmec etnografic, fără valoare de prognoză."
+    },
+    {
+      "index": 764,
+      "fingerprint": "7fdf0c20c9757eee540b547a3ef7d022c7d044c0c20eae3a93612d17bd45b04f",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 32,
+      "audienceRelevance": 28,
+      "judgment": "Coloanele de dinaintea Revelionului nu descriu traficul de luni."
+    },
+    {
+      "index": 765,
+      "fingerprint": "9a9b850479f790d63b2e6ebab1ccc39ea7ac0dc0cbbf878dfb4388c5b5d29b02",
+      "assessedAt": "2027-01-02T06:12:18.199Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 57,
+      "audienceRelevance": 52,
+      "judgment": "Salvamontiștii au pornit spre refugiu, dar recuperarea turiștilor nu e confirmată aici."
+    }
+  ]
+}

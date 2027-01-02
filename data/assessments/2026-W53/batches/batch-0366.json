@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 366,
+      "fingerprint": "0c4d17b5c9c52299436aa5b05879125a85acc9b9714357630561c936419d37c8",
+      "assessedAt": "2027-01-02T06:06:56.756Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 37,
+      "audienceRelevance": 57,
+      "judgment": "Diplomația Reginei Maria e retrospectivă fără document nou."
+    },
+    {
+      "index": 367,
+      "fingerprint": "6427025bdc9af08bde4b0f94cdc5ff93f3cc27661c10f21f8d66610696ab115a",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 32,
+      "audienceRelevance": 35,
+      "judgment": "Pogba relatează un episod de rasism rutier."
+    },
+    {
+      "index": 368,
+      "fingerprint": "30ee70278754b4be367efc04e733b07682ee6e418d92c38b6f3d6919474c5b30",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 34,
+      "audienceRelevance": 32,
+      "judgment": "Arest preventiv în ancheta crimei din Sectorul 4."
+    },
+    {
+      "index": 369,
+      "fingerprint": "8659a1e7ae075180c5d9e27c5e321089ee733dc64646426c022765de09578f9f",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 40,
+      "audienceRelevance": 42,
+      "judgment": "Reacție PSD despre parcursul legii bugetare."
+    },
+    {
+      "index": 370,
+      "fingerprint": "4896bd3f31f870d2b90fc67d45dc71bf3f1c66d1c461468ffe49d414d1247225",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 46,
+      "audienceRelevance": 36,
+      "judgment": "Datele seismice reconstituie dezastrul de la uzină."
+    },
+    {
+      "index": 371,
+      "fingerprint": "9b4334ea90b1b5d99a0cfeb93331dededfd6f77b8aeb19853adc6d0f92765939",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 49,
+      "audienceRelevance": 47,
+      "judgment": "Motivare procedurală a deciziei CCR pe buget."
+    },
+    {
+      "index": 372,
+      "fingerprint": "52fd9181df23866a03006a52e5657ae4c2dd447081ac45e9cd81c0baab3c0e1d",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 45,
+      "audienceRelevance": 28,
+      "judgment": "Desemnare politică spaniolă supusă votului."
+    },
+    {
+      "index": 373,
+      "fingerprint": "2618664c32619d439cc1c34f4c1f1933037b08155082a3f7ec1607ede21b40c9",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 36,
+      "audienceRelevance": 57,
+      "judgment": "Dispariția cutiei manuale e tendință de ofertă."
+    },
+    {
+      "index": 374,
+      "fingerprint": "5a5e9b99324096dc58a880c6f4d1740fc98352efb708bccb1f0cdab9a3c9d6a2",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 58,
+      "audienceRelevance": 63,
+      "judgment": "Acces la arhive, dar demersul familiei Maniu rămâne dureros și neîncheiat."
+    },
+    {
+      "index": 375,
+      "fingerprint": "6c15e5cf298b70696c355c48b690c2e62689bc57abd81c708b0a909c909389d6",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 57,
+      "audienceRelevance": 58,
+      "judgment": "Dispare o academie de ciclism după 22 de ani."
+    },
+    {
+      "index": 376,
+      "fingerprint": "26a37e49c4b73a2e3b2f5645c17c04305c3dcd9b2ac6989f2d0b0497edc8b7d3",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 36,
+      "audienceRelevance": 23,
+      "judgment": "Se reaprinde disputa privind suveranitatea Gibraltarului."
+    },
+    {
+      "index": 377,
+      "fingerprint": "9d55047e6b53f128dcaaa3e3b59978c9134e4ac610792941ea317e01cb443194",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 51,
+      "audienceRelevance": 49,
+      "judgment": "Titlul tratează amendamentul ISU drept normă aplicată."
+    },
+    {
+      "index": 378,
+      "fingerprint": "113d93c890232fa0d618b087d0087ae34ac8273bc13ada11308c165fe0d437a8",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 30,
+      "audienceRelevance": 25,
+      "judgment": "Solicitarea privind popririle MAI nu oprește executările."
+    },
+    {
+      "index": 379,
+      "fingerprint": "931e629672fed7fafb97baff46cbfab086d755b0c8cd8ad685c1c631977a6ae9",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 49,
+      "audienceRelevance": 47,
+      "judgment": "Acuzații de dezbinare NATO după drona din Polonia."
+    },
+    {
+      "index": 380,
+      "fingerprint": "2cee63418deceadab295749353328cf237f5346b11ded614e29f4bc1f1f73d0f",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 13,
+      "audienceRelevance": 21,
+      "judgment": "Reacția actriței la anularea serialului juvenil."
+    },
+    {
+      "index": 381,
+      "fingerprint": "4b676f5b5f7b24fbdee54882e9473fe5eedd83eaf1f1d3fb0c11452ad6b5b233",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 23,
+      "audienceRelevance": 32,
+      "judgment": "Numără echipe pe județe, fără inițiativă sportivă nouă."
+    },
+    {
+      "index": 382,
+      "fingerprint": "c7ee5789ff4c30cdbaa6ae5d8ac4042c3ad268620752b78e050a90261ab1b7fe",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 26,
+      "audienceRelevance": 20,
+      "judgment": "Kremlinul neagă informarea prealabilă despre bombardament."
+    },
+    {
+      "index": 383,
+      "fingerprint": "c31119e971cd78199426bfd37c94edd23187af4edde57f58fe69a6d31835a890",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 45,
+      "audienceRelevance": 18,
+      "judgment": "Achiziție externă în industria petrolieră, fără miză verde."
+    },
+    {
+      "index": 384,
+      "fingerprint": "3745a1bf52fc392505508a8b9b73cbac103fb6d05153a5be04eab45c89fb93f5",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 66,
+      "audienceRelevance": 52,
+      "judgment": "Promulgarea bugetului încă urmează deciziei Curții."
+    },
+    {
+      "index": 385,
+      "fingerprint": "384823e33928f62dfc74fd029fd75059a94d25952c4c1d36fd4233ec624ef5c8",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 56,
+      "audienceRelevance": 55,
+      "judgment": "Alertă aeriană la Galați, pericol pentru locuitori."
+    },
+    {
+      "index": 386,
+      "fingerprint": "e0744beeb5ee3b8bc4ea6c96a7dc3e6660930409d81a13c7bb338c5d4af5448e",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 12,
+      "audienceRelevance": 26,
+      "judgment": "Estimare despre lintea de Revelion deja depășită."
+    },
+    {
+      "index": 387,
+      "fingerprint": "2cf07d3cac8857654869bce7b35e554d358ab724e0bd015d70181a2d7f367a5f",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 54,
+      "audienceRelevance": 53,
+      "judgment": "Agenda bilaterală nu concretizează proiectele civile."
+    },
+    {
+      "index": 388,
+      "fingerprint": "103c344d6bd3c70f95e6e7b688b8ab0b821ba1591889f6bcff20b8fea30ece7a",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 61,
+      "audienceRelevance": 16,
+      "judgment": "Misiune militară în Haiti fără rezultate încă raportate."
+    },
+    {
+      "index": 389,
+      "fingerprint": "2f7b0ae1215f757052ea2c84fc356550845c261d99c0d085c6bf17c5ad536702",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 27,
+      "audienceRelevance": 48,
+      "judgment": "Record comercial de public pentru serialul HBO."
+    },
+    {
+      "index": 390,
+      "fingerprint": "3cd7c6f7f9b944ea4ca8ac3e463573168fcd5a4d40681f10394327730e131952",
+      "assessedAt": "2027-01-02T06:06:56.757Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 56,
+      "audienceRelevance": 78,
+      "judgment": "Asocierea cu gătitul acasă riscă interpretarea drept reducere garantată."
+    }
+  ]
+}

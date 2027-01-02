@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 541,
+      "fingerprint": "3691eaf1c5b3ce57d34ca7496d46814b3082fd4591fca0030e85477b07263f2c",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 25,
+      "audienceRelevance": 32,
+      "judgment": "Clasamentul ANAT surprinde preferințe de vacanță pentru o sărbătoare trecută."
+    },
+    {
+      "index": 542,
+      "fingerprint": "8e81e5aa741c7dc94d4a1195272f1fd4825cdd3298f14b46ee03ce4e73cfee7f",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 43,
+      "audienceRelevance": 53,
+      "judgment": "Totalul amenzilor de Crăciun spune prea puțin despre remedierea neregulilor."
+    },
+    {
+      "index": 543,
+      "fingerprint": "ba901c2d3eac22ee16acea2c44694545286da08c095f3c24bf3fc55e9e3c3fa0",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 52,
+      "audienceRelevance": 33,
+      "judgment": "Votul minoritar la Chimcomplex nu lămurește deznodământul tranzacțiilor contestate."
+    },
+    {
+      "index": 544,
+      "fingerprint": "e76e843a0d11531b691ad76c00b85189a92513a1af61c8ee83f442eafa9835cf",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 49,
+      "audienceRelevance": 52,
+      "judgment": "Inspecțiile planificate împotriva muncii nedeclarate nu au încă rezultate."
+    },
+    {
+      "index": 545,
+      "fingerprint": "7473c9e616730773b5b67c37f1d8dc82436601957b60df9d94325e285f50dee5",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 56,
+      "audienceRelevance": 63,
+      "judgment": "Limitarea flotelor cu mașini închiriate are consecințe incerte pentru călători și șoferi."
+    },
+    {
+      "index": 546,
+      "fingerprint": "126106d9fc982164abcb23682aac355a8c0b32386d1318c22d9425cdf24c3b9e",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 27,
+      "audienceRelevance": 20,
+      "judgment": "Suprafața închiriată la YUNITY Park e un record pentru intermediari imobiliari."
+    },
+    {
+      "index": 547,
+      "fingerprint": "dcaa5e66991ea2e382783bcb2c5ff642b97d7b40bff87737e7b75a2efcc05adf",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 14,
+      "audienceRelevance": 25,
+      "judgment": "Recomandarea plătită pentru ASUS folosește stilul de viață ca argument comercial."
+    },
+    {
+      "index": 548,
+      "fingerprint": "953613d047e725252f20056011790cbc23c1746bf77dbc72b8deab0fca22e050",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 28,
+      "audienceRelevance": 20,
+      "judgment": "Extinderea producției TERMOMED apare într-un comunicat publicitar la început de proiect."
+    },
+    {
+      "index": 549,
+      "fingerprint": "84d071af46490c8004464dd48906976932d378b662f0b0606ae76ff86b20787c",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 13,
+      "audienceRelevance": 34,
+      "judgment": "Budva e prezentată ca produs turistic fără o noutate independentă."
+    },
+    {
+      "index": 550,
+      "fingerprint": "cb5920b16992a0e0076aeea8e758e68a62cdb39559eefb1e4ca8710958caa99a",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 47,
+      "audienceRelevance": 60,
+      "judgment": "Pragul de evaluare pentru unicorni nu arată singur ce au schimbat produsele românilor."
+    },
+    {
+      "index": 551,
+      "fingerprint": "41d310e4847f68d934ee0b206d3c3c38b20c8735c3bae588297a64b31b892a9d",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 72,
+      "audienceRelevance": 47,
+      "judgment": "Vulnerabilitatea legăturilor prin satelit ridică o problemă de securitate în război."
+    },
+    {
+      "index": 552,
+      "fingerprint": "4398ed38fbafb986ae99940e59ea66beb3c328732a0b23361337519398a957c7",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 30,
+      "audienceRelevance": 24,
+      "judgment": "Zamfir atribuie intenții adversarilor fără informații noi despre buget."
+    },
+    {
+      "index": 553,
+      "fingerprint": "9912fd6ff350460c1f0a2d7f9a79e89f2dc6822115af665c00348b07342fd183",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 82,
+      "impact": 60,
+      "audienceRelevance": 46,
+      "judgment": "Evacuarea marinarului la Sulina e valoroasă, dar relatarea oferă puțin despre intervenție și rezultat."
+    },
+    {
+      "index": 554,
+      "fingerprint": "a5c332e8b1051e4b846ef7ae8cac0ebffe0a98a4fa833b8dd0456d36bf59c8fd",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 32,
+      "audienceRelevance": 15,
+      "judgment": "Accidentul avioanelor pe pista din Tucson nu oferă o rezolvare constructivă."
+    },
+    {
+      "index": 555,
+      "fingerprint": "ee9403d666df03e64b28accf4f022608dd74ed26413022b553e2b96eb29d3724",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 49,
+      "audienceRelevance": 20,
+      "judgment": "Oferta mexicană de azil e condiționată și încă nesolicitată."
+    },
+    {
+      "index": 556,
+      "fingerprint": "b47a873ce646b1f1b2e167c43d906e8ba03e329f1c28337c2d8a0b09799882c3",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 33,
+      "audienceRelevance": 28,
+      "judgment": "Cheltuielile de filmare pentru sezoane vechi privesc economia franceză."
+    },
+    {
+      "index": 557,
+      "fingerprint": "d89ad96dd56d235bd9668b0da45be5e9cea96264fe3535064d11b9de578024a3",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 2,
+      "audienceRelevance": 6,
+      "judgment": "Predicțiile financiare după zodie nu pot fundamenta o știre verificabilă."
+    },
+    {
+      "index": 558,
+      "fingerprint": "581b5ab80279f97decfdc9895ecd13bbc207c87f27bdb59b9b34e10422452b97",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 19,
+      "audienceRelevance": 17,
+      "judgment": "Atacul personal al ministrului la Bolojan aduce numai confruntare partizană."
+    },
+    {
+      "index": 559,
+      "fingerprint": "d869cc230563287d241347e0f7eff3e5659af77a572edb3c7dc1dc545dea1a6c",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 82,
+      "audienceRelevance": 81,
+      "judgment": "Aniversarea aderării justifică o comparație documentată a drumurilor construite cu fonduri europene."
+    },
+    {
+      "index": 560,
+      "fingerprint": "daa46cc665dd8a6ecabf599888c606c71ede91f4d1e8b9c64f3bb9035b8e6f8b",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 46,
+      "audienceRelevance": 41,
+      "judgment": "Disputa asupra meritelor pentru deficit eclipsează datele economice utile."
+    },
+    {
+      "index": 561,
+      "fingerprint": "dfe6954ce6c141d633dba6940ee84ffa15cb0bfa0735fffce26a1e3c1a470fac",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "candidate",
+      "positivity": 94,
+      "impact": 79,
+      "audienceRelevance": 73,
+      "judgment": "Salvarea din Teleajen are un protagonist local și un gest decisiv pentru o viață."
+    },
+    {
+      "index": 562,
+      "fingerprint": "74a45383222d7b9a21c44a2e672b943e8ec8f9075d1fd7a8427e0508bedf056d",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 20,
+      "audienceRelevance": 21,
+      "judgment": "Duelul Lindvik–Prevc contează în clasamentul săriturilor, fără miză românească directă."
+    },
+    {
+      "index": 563,
+      "fingerprint": "06276b4611eb9b69ae0a96a7567290d9e1c96cb0dfa88d9d2e54037146133c5f",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 63,
+      "audienceRelevance": 47,
+      "judgment": "Accidentul cu multiple victime din Traian rămâne o urgență gravă."
+    },
+    {
+      "index": 564,
+      "fingerprint": "d30ad04eff01b8576059005ba18496c0b3a2b6946b2ef2ef834c4ee0b938ca37",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 54,
+      "audienceRelevance": 53,
+      "judgment": "Pierderile și cererea de insolvență Plafar nu indică redresare."
+    },
+    {
+      "index": 565,
+      "fingerprint": "482b8d231505fd8e0dd5c91bb28a8746d3a673bdc8e36969a5ea13e1eb8c4110",
+      "assessedAt": "2027-01-02T06:09:41.939Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 62,
+      "audienceRelevance": 27,
+      "judgment": "Condamnarea atacurilor asupra Havanei nu anunță încetarea lor."
+    }
+  ]
+}

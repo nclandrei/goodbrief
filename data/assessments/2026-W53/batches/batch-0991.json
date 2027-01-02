@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 991,
+      "fingerprint": "1b809d4a47d28e09f6c79a694752c4a13463b2b44a9ea0ee6a56fa52e924a677",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 35,
+      "audienceRelevance": 46,
+      "judgment": "Clujenii rămân în cursă, fără calificare europeană asigurată."
+    },
+    {
+      "index": 992,
+      "fingerprint": "434385472b53beb975280175be2358b206583de779b0b53d9ba6f86a2d7eaaaf",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 31,
+      "audienceRelevance": 29,
+      "judgment": "Interimatul la digitalizare nu aduce un serviciu public nou."
+    },
+    {
+      "index": 993,
+      "fingerprint": "25b21dc16ff10969f18de45ac8041dc6b9c71e36f293659bd7e4836bc3bd1ec6",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 41,
+      "audienceRelevance": 26,
+      "judgment": "Scurtarea misiunilor ajută un grup foarte restrâns de diplomați."
+    },
+    {
+      "index": 994,
+      "fingerprint": "d038fe6b3e16a80e3ac56af2ac81212fee20d2ef2c8020d114253e60c7249787",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 52,
+      "audienceRelevance": 45,
+      "judgment": "Listarea substanțelor psihoactive nu demonstrează scăderea consumului periculos."
+    },
+    {
+      "index": 995,
+      "fingerprint": "a4853eec1638d872e50d2b56bc729d59fd0c61d30022a0c167c136f3932cfa6e",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 62,
+      "audienceRelevance": 58,
+      "judgment": "Precizarea absenței majorărilor salariale confirmă constrângerile bugetare."
+    },
+    {
+      "index": 996,
+      "fingerprint": "9f2d85230399ffac959b35afdcf6b00b5e07c53d153644d33c40a703cb31e909",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 76,
+      "audienceRelevance": 87,
+      "judgment": "Accesul neautorizat la comenzile farmaciei expune informații sensibile."
+    },
+    {
+      "index": 997,
+      "fingerprint": "deaf2d02e1106d8787189f8992975c957b44f592c46e8d016ae60bd29240b370",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 39,
+      "audienceRelevance": 35,
+      "judgment": "Scrisoarea angajaților guvernamentali reclamă austeritatea continuată."
+    },
+    {
+      "index": 998,
+      "fingerprint": "1b2cf91015599b07ddd28e9ab4645915d24903c11bc396365175eb78e00c4b87",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 75,
+      "audienceRelevance": 64,
+      "judgment": "Investițiile Jindal promise și repornirea producției depind de preluare."
+    },
+    {
+      "index": 999,
+      "fingerprint": "8e8140f561b7681443dfb1a4f1005d278b2f5af86f384d8b0939b0b6e1395cfe",
+      "assessedAt": "2027-01-02T06:15:29.382Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 78,
+      "audienceRelevance": 72,
+      "judgment": "Pachetul fiscal amestecă derogări și suspendări cu efecte divergente."
+    },
+    {
+      "index": 1000,
+      "fingerprint": "d945bbb39254b4be2b101736ee24d98249e268266283f64f1b2907d029467b2e",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 68,
+      "audienceRelevance": 55,
+      "judgment": "Retragerea altor ofertanți nu finalizează vânzarea Liberty."
+    },
+    {
+      "index": 1001,
+      "fingerprint": "d45ef9650d34c00f1803fd99a34d6fbb223c84d5fe01600eea4bbb9f3fd4c922",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 39,
+      "audienceRelevance": 33,
+      "judgment": "Restanțele virate inegal provoacă nemulțumiri în magistratură."
+    },
+    {
+      "index": 1002,
+      "fingerprint": "12b6115ea265474aa301da1c388a64653167aab3696046d8dc22d83183f78231",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 42,
+      "audienceRelevance": 71,
+      "judgment": "Restricția IATA la două baterii repetă informația pentru bagaje."
+    },
+    {
+      "index": 1003,
+      "fingerprint": "6a1b0ff94982dcba1aafb1c261d0b3fbe594af9effb137f78c0418a68fe2c35c",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 77,
+      "audienceRelevance": 74,
+      "judgment": "Sinteza medicală amestecă beneficii distincte și indică alt plafon inițial față de relatarea specifică."
+    },
+    {
+      "index": 1004,
+      "fingerprint": "3838d0e457f2fed77067685840e576e28bf122dd753f5594e6fbd6467b28af78",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 71,
+      "audienceRelevance": 79,
+      "judgment": "Polițele RCA mai scumpe cresc costul deținerii autoturismelor."
+    },
+    {
+      "index": 1005,
+      "fingerprint": "e08fe1a0c9f68e2bb57663fb994d5704008d692bd8d29b36d697044897dd41c6",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "candidate",
+      "positivity": 77,
+      "impact": 79,
+      "audienceRelevance": 78,
+      "judgment": "Trasabilitatea lemnului poate proteja păduri; verific excepțiile și calendarul EUDR direct în regulament."
+    },
+    {
+      "index": 1006,
+      "fingerprint": "52a9aae6e52ca3ea29705579159212385a0b6e3819eaab2d0b28befa87e1ef05",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 65,
+      "audienceRelevance": 56,
+      "judgment": "Predictibilitatea bugetului e utilă instituțiilor, dar efectele investițiilor urmează."
+    },
+    {
+      "index": 1007,
+      "fingerprint": "7392400daf2cd9953859d5b72ed8b48789808cf62cf6af788b8da3e7d024c0a7",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 56,
+      "audienceRelevance": 71,
+      "judgment": "Majorarea componentei fiscale nu aduce economii la pompă."
+    },
+    {
+      "index": 1008,
+      "fingerprint": "61fe6547b4f9112d0129f62ce8254e065240f787cf95ba5d84063a72508f3795",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 29,
+      "audienceRelevance": 36,
+      "judgment": "Consilierul onorific pentru AI abia își începe mandatul."
+    },
+    {
+      "index": 1009,
+      "fingerprint": "c4c0f6b3af0064488269f4288dfa5efa294ab4cbd084008f3a09f22fca5d8dba",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 43,
+      "audienceRelevance": 47,
+      "judgment": "Cererea privind pensiile funcționarilor parlamentari nu este decizie adoptată."
+    },
+    {
+      "index": 1010,
+      "fingerprint": "4a805aa150e52c4f158a8de0b87863cb3f8c94fe343dc0677369e8fe5db5eafb",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 48,
+      "audienceRelevance": 50,
+      "judgment": "Negocierea fondurilor europene și combaterea dezinformării sunt priorități declarate."
+    },
+    {
+      "index": 1011,
+      "fingerprint": "d8c7cb1dc17b78166ee2fa5e6222475f07452798a0174a3f56f5dd1905185b5a",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 78,
+      "audienceRelevance": 83,
+      "judgment": "Autorizația pe toată secțiunea montană Cornetu–Tigveni e un reper precis pentru legătura peste Carpați."
+    },
+    {
+      "index": 1012,
+      "fingerprint": "36484e74283f780f04bacd99c9b43f0b218f56b7c115bbe61a5cac977701d6ff",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 69,
+      "audienceRelevance": 71,
+      "judgment": "Promisiunile fiscale ale premierului acoperă prea multe etape și categorii diferite."
+    },
+    {
+      "index": 1013,
+      "fingerprint": "2e92d4c40c1ca2d3e678ea1aacd8a7520c9acac391372eb4d95679e862ae1e9e",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 66,
+      "audienceRelevance": 70,
+      "judgment": "Creșterea șomajului înregistrat contrazice o îmbunătățire a pieței muncii."
+    },
+    {
+      "index": 1014,
+      "fingerprint": "c735cf77e05e94a2155a5bfec1dd26212f92c7e800530c65a0cbbf5b70607728",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 47,
+      "audienceRelevance": 45,
+      "judgment": "Volumul subscrierilor raportat de ASF poate reflecta polițe scumpite."
+    },
+    {
+      "index": 1015,
+      "fingerprint": "2432d966524d356d55a35b701113fe919c2d7e2025702bb7450a2a360c039e1d",
+      "assessedAt": "2027-01-02T06:15:29.383Z",
+      "decision": "candidate",
+      "positivity": 82,
+      "impact": 84,
+      "audienceRelevance": 86,
+      "judgment": "Fișa aniversară UE permite cifre comparabile despre transformarea economiei fără atribuiri cauzale excesive."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 566,
+      "fingerprint": "7636c9d7327f697518d6e32a5476d3aa190203db16ab47fff0aa7076905e9b1c",
+      "assessedAt": "2027-01-02T06:10:02.259Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 85,
+      "audienceRelevance": 79,
+      "judgment": "Revendicarea Moscovei despre NATO amplifică îngrijorările de securitate națională."
+    },
+    {
+      "index": 567,
+      "fingerprint": "68955d36adc1b23d2fbb0513dca9d74cfa56c89a6973ad55632bf62d994aaef0",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 41,
+      "audienceRelevance": 83,
+      "judgment": "Revizuirea abonamentelor uitate e utilă oricând, fără dezvoltare nouă în ianuarie."
+    },
+    {
+      "index": 568,
+      "fingerprint": "e960a480b8c31abe46b174f5acc0a064aaf9e200a9127f2e24ab8792081bb116",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 37,
+      "audienceRelevance": 38,
+      "judgment": "Critica numirii la comisia europeană continuă disputa dintre partide."
+    },
+    {
+      "index": 569,
+      "fingerprint": "3ac6b83f4a38394cf58896b008354dfedec6b5e55a859c40a57226dbd37e35af",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 31,
+      "audienceRelevance": 53,
+      "judgment": "Bilanțul tricolorilor încheiat pe ultimul loc oferă speranțe fără rezultat."
+    },
+    {
+      "index": 570,
+      "fingerprint": "744abbd4fef718087d75a4e00502322e86ccef9b524f87fad8b1f6429788e244",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 27,
+      "audienceRelevance": 28,
+      "judgment": "Întreruperea transmisiei vieneze în Ucraina privește un conflict cultural."
+    },
+    {
+      "index": 571,
+      "fingerprint": "f4778439523a047c80b9a1899a3da7bb1fb1bf95ab3860a36ce0bb033eea97c7",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 44,
+      "audienceRelevance": 21,
+      "judgment": "Telefonul dintre Putin și Díaz-Canel nu oferă o ieșire din criză."
+    },
+    {
+      "index": 572,
+      "fingerprint": "092e105fb5eba50d9278b81db4fee73d8da8168987c3e30f238af41857fb9132",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 17,
+      "audienceRelevance": 19,
+      "judgment": "Stabilitatea meselor de terasă e un detaliu de achiziție pentru restaurante."
+    },
+    {
+      "index": 573,
+      "fingerprint": "0067059ab558dfb606da70865ad77d148147beb528b5ce2b364809562e3426a7",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 32,
+      "audienceRelevance": 39,
+      "judgment": "Prezentarea cursurilor unui furnizor nu precizează facilități noi de calificare."
+    },
+    {
+      "index": 574,
+      "fingerprint": "7bf2a211ca81d6540b0d547c2485cb06f4ecbbe1dc31a9d8acdfadbbba2e3969",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 64,
+      "audienceRelevance": 74,
+      "judgment": "Aplicația CNAIR poate recupera bani pentru rovinietele nefolosite; trebuie delimitate vehiculele eligibile."
+    },
+    {
+      "index": 575,
+      "fingerprint": "d858aeeec3d7075cae622881274fab67b4bbda2bffee2d6a3f65a5496f32348c",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "candidate",
+      "positivity": 94,
+      "impact": 77,
+      "audienceRelevance": 87,
+      "judgment": "Quasarul observat cu Euclid leagă cercetarea românească de o întrebare fascinantă despre Univers."
+    },
+    {
+      "index": 576,
+      "fingerprint": "317812732fafc9a9847e13506cf6afb96f8e8f0d7b019a1604b6d217c4363460",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 32,
+      "audienceRelevance": 29,
+      "judgment": "Replica ironică a fostului premier nu schimbă natura plângerii penale."
+    },
+    {
+      "index": 577,
+      "fingerprint": "f8f208520783a7aba0e4a5bfcd075687ff7932eeaf8a9a420601e3e7f30a5318",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 68,
+      "audienceRelevance": 24,
+      "judgment": "Înarmarea miliției din Irak subminează eforturile de dezarmare."
+    },
+    {
+      "index": 578,
+      "fingerprint": "e47490f2785cfee35aa086e3f18ab4ef7ed50e99ea04845e2f9071af4dc1c5da",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 23,
+      "audienceRelevance": 39,
+      "judgment": "Sfaturile despre vizibilitatea în căutările AI sunt marketing de specialitate."
+    },
+    {
+      "index": 579,
+      "fingerprint": "8521abce8650cff3d436ab50c3a582d5ec0cb5a9f0443aab285085cebec8499d",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 57,
+      "audienceRelevance": 60,
+      "judgment": "Incidentul din mediul de testare Google anunță pierdere de cod."
+    },
+    {
+      "index": 580,
+      "fingerprint": "f3b4bfeee9e35151ae642fef4b83f82d632b04724b4a1c2dcb004afd7ce058e0",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 15,
+      "audienceRelevance": 37,
+      "judgment": "Promisiunea unui birou la mansardă nu oferă un exemplu realizat."
+    },
+    {
+      "index": 581,
+      "fingerprint": "cc4f51e929eb635a5f20270efe1762f107a6fcb9c6f5fd560400ada361bc41e1",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 62,
+      "audienceRelevance": 64,
+      "judgment": "Detaliile accesului la Gemini nu înlătură incertitudinea privind paguba."
+    },
+    {
+      "index": 582,
+      "fingerprint": "744056c508cecc2734d9c16a28a425cb7f9da83280ef3e1a4642b29782455ec4",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 64,
+      "audienceRelevance": 73,
+      "judgment": "Colectarea ascunsă de date în Claude ridică probleme de confidențialitate."
+    },
+    {
+      "index": 583,
+      "fingerprint": "15ebd7f288506f2d44d92c9fe2508f8dca0c936b13ae7b2e95e5cfc29ba0c6ca",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 72,
+      "audienceRelevance": 56,
+      "judgment": "Incursiunile aeriene disputate adâncesc tensiunile pe flancul european."
+    },
+    {
+      "index": 584,
+      "fingerprint": "396a64e1b39b34ff92241ba1b2ec047de8daff048c943512bbf236aa4154701d",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 79,
+      "audienceRelevance": 64,
+      "judgment": "Sprijinul românesc are scop defensiv, însă achizițiile militare sunt încă așteptate."
+    },
+    {
+      "index": 585,
+      "fingerprint": "e99e1a62aff5dec633697335aef5dde8b48fd7166c6666b511233eb241bdb81f",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 62,
+      "audienceRelevance": 26,
+      "judgment": "Justificarea atacurilor americane e contestată, fără pas concret spre pace."
+    },
+    {
+      "index": 586,
+      "fingerprint": "87a9b153d35dff889a8c9f5ff37f13af14e53259bcb37fe39a54066088d3f0e0",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 69,
+      "audienceRelevance": 69,
+      "judgment": "Analiza despre influența din justiție descrie consolidarea unei probleme instituționale."
+    },
+    {
+      "index": 587,
+      "fingerprint": "7a9d4e697b77e81232fcf312073adb25fc5825aa1a7d02d9c3ffff0202983527",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 52,
+      "audienceRelevance": 26,
+      "judgment": "Reacția liderilor mondiali la bombardament nu oferă garanții de detensionare."
+    },
+    {
+      "index": 588,
+      "fingerprint": "193dff784e298716339989b6aa67a1d086c2e313413c8b61cef666d98f40b1ca",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 35,
+      "audienceRelevance": 48,
+      "judgment": "Solidaritatea publicistului contează simbolic în disputa penală încă deschisă."
+    },
+    {
+      "index": 589,
+      "fingerprint": "09255978391e9ccf3279fadc39a56e0b1c63d9d6dfe00426160e1627bcfabff9",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 44,
+      "audienceRelevance": 47,
+      "judgment": "Lista intelectualilor vizați de plângere nu indică protejarea efectivă a exprimării."
+    },
+    {
+      "index": 590,
+      "fingerprint": "837d2611a23c8744c48405125a53a2681e46977bd468240807cdda285388cded",
+      "assessedAt": "2027-01-02T06:10:02.260Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 54,
+      "audienceRelevance": 73,
+      "judgment": "Privirea generală asupra AI și matematicii privilegiază predicțiile față de o descoperire explicată."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 891,
+      "fingerprint": "4b5d1ecb893983eddc8ef000aa787e475272553363a1df0c6e1d9a78d67e8f5a",
+      "assessedAt": "2027-01-02T06:14:15.108Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 44,
+      "audienceRelevance": 62,
+      "judgment": "Seminarele fiscale din ianuarie sunt utile, dar periodice și specializate."
+    },
+    {
+      "index": 892,
+      "fingerprint": "eccca054fa9ccd35061fb1cb183c54c9e26ac2c7d9275dd901314c1c7e6b0914",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 14,
+      "audienceRelevance": 26,
+      "judgment": "Fragmentul de discurs al lui Wang mizează pe provocare verbală."
+    },
+    {
+      "index": 893,
+      "fingerprint": "b525838bd3084cf789b8da27505707e364595019958a1bc554cd62f0f3f5beca",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 35,
+      "audienceRelevance": 46,
+      "judgment": "Blocarea accesului la Claude descrie un litigiu competitiv între firme."
+    },
+    {
+      "index": 894,
+      "fingerprint": "6e0e0f1970c327c87c67efbf03bcf01bff026ad584f19e91f56f00c6d2a69a94",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 61,
+      "audienceRelevance": 28,
+      "judgment": "Posibilele noi intervenții americane sporesc tensiunile militare."
+    },
+    {
+      "index": 895,
+      "fingerprint": "f9ab7aa75579c3816222cec1ce4cc749cc467094c3ec7718eefd5728c03d8b64",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 75,
+      "impact": 59,
+      "audienceRelevance": 41,
+      "judgment": "Apărarea site-urilor letone e performantă, fără componentă românească identificată."
+    },
+    {
+      "index": 896,
+      "fingerprint": "8d5963b3de4842526fa128da0090e145e4d5de4ab64f10dded7ba759664e0484",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 25,
+      "audienceRelevance": 26,
+      "judgment": "Asigurările premierului despre armonia coaliției nu probează rezultate."
+    },
+    {
+      "index": 897,
+      "fingerprint": "218529b275bae954a7e42e2cb5e10c0b30b8f8b532ad2eebcd54801e767c4559",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 60,
+      "audienceRelevance": 31,
+      "judgment": "Salvările londoneze sunt remarcabile, dar incendiul a provocat numeroase spitalizări."
+    },
+    {
+      "index": 898,
+      "fingerprint": "960f822e9e45b613b5737108807e5cd96f8126f78160c435889ba5f7ba1c6f67",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 2,
+      "audienceRelevance": 6,
+      "judgment": "Scenariile zodiacale pentru petrecerea trecută nu au suport factual."
+    },
+    {
+      "index": 899,
+      "fingerprint": "fa4ca3b0f23f3bcb35e79683e4ca0a55525aa554c63ac53b746a5c0f074f9ccd",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 56,
+      "audienceRelevance": 42,
+      "judgment": "Tânărul din Quebec încă nu a obținut sprijin pentru viață independentă."
+    },
+    {
+      "index": 900,
+      "fingerprint": "fe8d344606971692af2b9b4c1fc687cf6ee602d87ca542b8f5ed037759fe7408",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 39,
+      "audienceRelevance": 28,
+      "judgment": "Încetarea alertei din Tulcea încheie un episod punctual de risc."
+    },
+    {
+      "index": 901,
+      "fingerprint": "5857f6afd361671a69dbf4e3bbd456203abf29368cdabfe51d357a82d9f0b7cf",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 18,
+      "audienceRelevance": 20,
+      "judgment": "Vremea prognozată pentru miezul nopții nu mai ajută cititorii."
+    },
+    {
+      "index": 902,
+      "fingerprint": "ae8a78ebf25e97cd4e05ecaecf1ac9de3a642e1ccfd043f8e351d837cdd5449d",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 58,
+      "audienceRelevance": 72,
+      "judgment": "Reducerea mai mică de acciză poate scumpi motorina."
+    },
+    {
+      "index": 903,
+      "fingerprint": "9ecf570ec54da69c126797abbc874e791f527ff490a5bd15ec9035d7a8edb2b4",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 5,
+      "audienceRelevance": 13,
+      "judgment": "Monedele purtate de Revelion sunt superstiție despre prosperitate."
+    },
+    {
+      "index": 904,
+      "fingerprint": "68815221445840ca5de3f7d6ba3eceb38b5a52bd31f6f437f1ebffa4834f91a3",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 80,
+      "impact": 36,
+      "audienceRelevance": 60,
+      "judgment": "Precizarea filialei Mosaic ajută la atribuirea premiului Carada deja selectat pentru analiză."
+    },
+    {
+      "index": 905,
+      "fingerprint": "346d3ecd343bd51a6875a0ac1ee63eb035567191281caa949396edd8b35412bc",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "candidate",
+      "positivity": 76,
+      "impact": 61,
+      "audienceRelevance": 65,
+      "judgment": "Autorizația pentru Rosenthal combină protecția seismică și patrimoniul, fără a sugera lucrări terminate."
+    },
+    {
+      "index": 906,
+      "fingerprint": "5581c9681d86340f7529cf2cb9cbc8c612d6526110461c3b8547dd55b11e333d",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 91,
+      "impact": 43,
+      "audienceRelevance": 53,
+      "judgment": "Performanța britanicei de 11 ani e excepțională, dar avem povești locale mai apropiate."
+    },
+    {
+      "index": 907,
+      "fingerprint": "e36258609620db4b56a0ec2d2ba5a7e6994e335d00ac1d661d324baf77aa2ad2",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 61,
+      "audienceRelevance": 89,
+      "judgment": "Verificarea stocurilor ar economisi drumuri, însă sistemul abia urmează să fie digitalizat."
+    },
+    {
+      "index": 908,
+      "fingerprint": "ba0129af553cd683591b62c485a31a71ae504e4283020959be6c79eb009409e7",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 34,
+      "audienceRelevance": 41,
+      "judgment": "Al zecelea titlu blitz întărește palmaresul lui Carlsen fără legătură locală."
+    },
+    {
+      "index": 909,
+      "fingerprint": "6cc6452f174a25c7a17eac9e0082f203c8c64d233ae5440be63f6c152d3a5fa6",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 79,
+      "audienceRelevance": 78,
+      "judgment": "Accesul la pompe prin farmacii merită separat de restul anunțurilor și verificat pentru eligibilitate."
+    },
+    {
+      "index": 910,
+      "fingerprint": "dab7c2f9d12e12df096391fa0c9d13551ad60ee2de59665e86ae497929858841",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 34,
+      "audienceRelevance": 43,
+      "judgment": "Documentele despre propaganda comunistă explică o criză geopolitică istorică."
+    },
+    {
+      "index": 911,
+      "fingerprint": "511472f63b0932ac7d291438f3f9f34cb6fba4397a3cd671614cd21e266e194e",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 64,
+      "audienceRelevance": 60,
+      "judgment": "Micșorarea contingentului de muncitori străini reflectă cerere mai redusă."
+    },
+    {
+      "index": 912,
+      "fingerprint": "a1fcf1d4d3bda2128ce9affb2ce7b510a52163bca9b2bae5e4e8cb4372ce4dce",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 77,
+      "impact": 71,
+      "audienceRelevance": 62,
+      "judgment": "Pragul anunțat pentru compensare necesită contextul indexării veniturilor și al beneficiarilor."
+    },
+    {
+      "index": 913,
+      "fingerprint": "071c8f9df1aa29cb15ed4cedd0e5c10e96624f032f6a6c30d167c4d435769480",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 57,
+      "audienceRelevance": 56,
+      "judgment": "Restricțiile Snapchat sunt viitoare și aria lor geografică rămâne neclară."
+    },
+    {
+      "index": 914,
+      "fingerprint": "8c7f5d11547ec4c0caa3818f29893c86781007b2b551439f5b0e9457e54c0ea0",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 77,
+      "audienceRelevance": 73,
+      "judgment": "Ordonanța combină derogări condiționate și un calendar salarial încă îndepărtat."
+    },
+    {
+      "index": 915,
+      "fingerprint": "5fd368006f062d2dde1d5f296b90d7b28c824619828e462a1801ebd0f3a1f1c2",
+      "assessedAt": "2027-01-02T06:14:15.109Z",
+      "decision": "reject",
+      "positivity": 84,
+      "impact": 68,
+      "audienceRelevance": 44,
+      "judgment": "Trenul direct Beijing–Shanghai scurtează o călătorie fără legătură cu mobilitatea locală."
+    }
+  ]
+}

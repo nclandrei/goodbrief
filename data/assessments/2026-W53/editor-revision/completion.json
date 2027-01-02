@@ -1,0 +1,30 @@
+{
+  "completedAt": "2027-01-02T09:34:48.121Z",
+  "elapsedMs": 12761721,
+  "inputHash": "16c3a054afa6ffb12fa119668d0e44575856295bce1f61dec5e66040552efc98",
+  "assessmentHash": "0b8517b73c4db7eb393b99126d86442e5028f52b3534f0e37ee972349294a124",
+  "proofHash": "0cd0dae72f2297e8c0187a26e03c47af37e2daacf16a81ee7fe34431deab3d18",
+  "input": 1641,
+  "excluded": 16,
+  "assessed": 1625,
+  "missing": 0,
+  "missingIndices": [],
+  "candidates": 89,
+  "verified": 17,
+  "supplemented": 221,
+  "excerptFailures": [],
+  "reviewerThread": "T-01a2d512-123c-7214-92ab-15c45111559c",
+  "reconsider": [
+    494,
+    607,
+    792,
+    815,
+    1003,
+    1044,
+    1178,
+    1183,
+    1195,
+    1210,
+    1309
+  ]
+}

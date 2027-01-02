@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1616,
+      "fingerprint": "7d5379c6ccb5e8aed7b040ba56a6cbbcd5c8058f70a314775a19e60d82073247",
+      "assessedAt": "2027-01-02T06:24:03.489Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 83,
+      "audienceRelevance": 41,
+      "judgment": "Documentul american invocă un posibil pericol militar, fără evoluții constructive."
+    },
+    {
+      "index": 1617,
+      "fingerprint": "8b45825f3bc7be97f5b8c0cc26aeecda62aa464488b6eb2071ea98d743e90006",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 87,
+      "audienceRelevance": 48,
+      "judgment": "Declarația despre durata atacurilor îndepărtează perspectiva unui acord diplomatic."
+    },
+    {
+      "index": 1618,
+      "fingerprint": "67df51704b4712c600a4a66002ca2aa0e1ea287470f965763a531076179b40c2",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 95,
+      "audienceRelevance": 69,
+      "judgment": "Sinteza represaliilor în Golf descrie extinderea războiului după eșecul negocierilor."
+    },
+    {
+      "index": 1619,
+      "fingerprint": "64b5ed80f6d69534ec60545043d89c04f938d996b9576dc201fa46e941a31066",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "candidate",
+      "positivity": 82,
+      "impact": 72,
+      "audienceRelevance": 81,
+      "judgment": "Experimentul privind descompunerea PFAS poate explica o problemă din obiecte cotidiene; de verificat exact ce s-a demonstrat în laborator."
+    },
+    {
+      "index": 1620,
+      "fingerprint": "e3a2c087662cef05360a70e24f1346d6da74fb7773cd5f03e8f26483798e0d68",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 70,
+      "audienceRelevance": 29,
+      "judgment": "Relatarea despre familia lui Jalili aduce alte pierderi umane în bombardamente."
+    },
+    {
+      "index": 1621,
+      "fingerprint": "1623ce857adbafe6ff09bd5d16cd356fa2953437f4e924c7845e1ad2db21852e",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 65,
+      "audienceRelevance": 33,
+      "judgment": "Disputa despre scopul atacurilor israeliene nu indică o reducere efectivă a violenței."
+    },
+    {
+      "index": 1622,
+      "fingerprint": "515132166d29cdc84a3330ee80ba3e7a9e9432e6568419c6a791029589940324",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 67,
+      "audienceRelevance": 34,
+      "judgment": "Acuzația Casei Albe despre un posibil asasinat alimentează conflictul politic și militar."
+    },
+    {
+      "index": 1623,
+      "fingerprint": "6d9ef5469446f9d4066fbfe3bc74f434976490c4e9aee495beb3d37b50f0fb5f",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 88,
+      "audienceRelevance": 53,
+      "judgment": "Alertele de adăpostire din Dubai și Kuweit privesc un pericol imediat pentru populație."
+    },
+    {
+      "index": 1624,
+      "fingerprint": "d0472cad6ea614c153042daa79be09dd9e999224229bd65b3f64ad4bd8611347",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 80,
+      "audienceRelevance": 36,
+      "judgment": "Puterea muniției folosite de americani nu e o realizare de celebrat în contextul ofensivei."
+    },
+    {
+      "index": 1625,
+      "fingerprint": "8eb3a829dd24a6159029ea75037bf5d5fc52866b108926b6c18ec3c350b9e2f0",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 36,
+      "audienceRelevance": 24,
+      "judgment": "Aterizarea din Florida a trimis cinci oameni la spital; rămâne un incident aviatic."
+    },
+    {
+      "index": 1626,
+      "fingerprint": "ff2d42f3a54aa3f0e93ef9a9dd10c6b5eb0b3ff991a2b260c5f980d1161514e3",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 73,
+      "audienceRelevance": 72,
+      "judgment": "Avertismentele pentru turiști merită consultate direct la autorități, în funcție de evoluția crizei."
+    },
+    {
+      "index": 1627,
+      "fingerprint": "0b16bf1806fce2eaef6432baef3c8eea6e79e4a3609d198f12e8baec776b09b4",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 49,
+      "audienceRelevance": 23,
+      "judgment": "Absența publică a liderului de la Teheran alimentează speculații despre starea lui."
+    },
+    {
+      "index": 1628,
+      "fingerprint": "717595343251f9edaf9d38a47251586e5d0089417eb7be624b3918a27ec901db",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "candidate",
+      "positivity": 84,
+      "impact": 58,
+      "audienceRelevance": 46,
+      "judgment": "Campania de două decenii pentru un colț verde în Edinburgh e un exemplu civic original, cu legătură literară și impact local scoțian."
+    },
+    {
+      "index": 1629,
+      "fingerprint": "7702561154dd9dd7569bf0302405d9fbd53326dd5678df166a24b2e89c2c6aad",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 28,
+      "impact": 47,
+      "audienceRelevance": 28,
+      "judgment": "Criticile din Congres la adresa intervenției nu opresc operațiunile militare."
+    },
+    {
+      "index": 1630,
+      "fingerprint": "2d6c0eaa643fb5589787882f9d1d1e1aafc158da8a364f7b12d80c9d53e1be36",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 57,
+      "audienceRelevance": 36,
+      "judgment": "Recomandarea Departamentului de Stat îi privește direct pe americanii care pleacă în Golf."
+    },
+    {
+      "index": 1631,
+      "fingerprint": "ae3921750e83d61829a3f0fa1d7aaf3aed3ed105c80a156721c3a44ddc5ca4b0",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 86,
+      "audienceRelevance": 40,
+      "judgment": "Amenințarea distrugerii infrastructurii iraniene însoțește confirmarea atacului de către Trump."
+    },
+    {
+      "index": 1632,
+      "fingerprint": "36fe6ec09789e4e0dd4d5c9c4e34ce3f47963fa0b7dd6786a6504b00b3c2c44c",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 83,
+      "audienceRelevance": 62,
+      "judgment": "Închiderea spațiului aerian și mobilizarea spitalelor sunt măsuri de criză în două state."
+    },
+    {
+      "index": 1633,
+      "fingerprint": "8c3111e252a321f23efc523e56be119ae7ec171e7b679c5e3d2c897e4abb7398",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 69,
+      "audienceRelevance": 32,
+      "judgment": "Căutările printre blocurile prăbușite la Mashhad nu au încă un bilanț al supraviețuitorilor."
+    },
+    {
+      "index": 1634,
+      "fingerprint": "63cb926192979e828430a73e7b2814a1af6c420a991f40d96c1f591a25e296b2",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 89,
+      "audienceRelevance": 51,
+      "judgment": "Cronologia de la miezul nopții reia ofensiva și presupunerile privind moartea liderului."
+    },
+    {
+      "index": 1635,
+      "fingerprint": "6f1406d3750935976fc79a058081f7e99eefc3d8086d6e19b32b5f1831330e56",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 86,
+      "audienceRelevance": 47,
+      "judgment": "Schimbul de lovituri dintre Iran și Israel este miezul acestei scurte relatări."
+    },
+    {
+      "index": 1636,
+      "fingerprint": "4910a1e7a641ed369ae54498228d23faedb66f6343e64d78c0daa7e63689858e",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 42,
+      "audienceRelevance": 64,
+      "judgment": "Reflecția despre așteptările părinților poate ajuta la introspecție, dar nu descrie o intervenție cu rezultate."
+    },
+    {
+      "index": 1637,
+      "fingerprint": "698d5e2cd8817c302c46d252f7d3dfb3023f16d155dc21636aad4a8aa483cd25",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 81,
+      "impact": 63,
+      "audienceRelevance": 49,
+      "judgment": "Colecta din ușă în ușă oferă un model de solidaritate, însă tradiția norvegiană ține de octombrie."
+    },
+    {
+      "index": 1638,
+      "fingerprint": "6de6fabc4c7ecd7da8302131af9c73623e1686bfe4928161764315538173fa35",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 27,
+      "audienceRelevance": 55,
+      "judgment": "Jurnalul londonez contrazice bilanțurile idealizate de pe internet și descrie în primul rând singurătatea."
+    },
+    {
+      "index": 1639,
+      "fingerprint": "a6ed0e8bc23a6d6da4eaea84d10a2a3e62dcc66937ab2f43cf5d890233a22ca7",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 76,
+      "audienceRelevance": 37,
+      "judgment": "Ipoteza folosirii fentanilului e o acuzație în contextul reluării războiului."
+    },
+    {
+      "index": 1640,
+      "fingerprint": "81b217bd20740f5a2076c1a31a6a28f1a66e7e5f5e897ec117b905f4ddea88f7",
+      "assessedAt": "2027-01-02T06:24:03.490Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 55,
+      "audienceRelevance": 74,
+      "judgment": "CNAIR descrie când intenționează să recruteze pentru tuneluri, fără angajări începute sau termen de recepție confirmat."
+    }
+  ]
+}

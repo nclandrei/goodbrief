@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 91,
+      "fingerprint": "554cc382493a8b1bfb493c27a648ad2bdd7b9ad05b4609a15e8bbe8fe2c7b040",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 61,
+      "audienceRelevance": 46,
+      "judgment": "Incendiu la uzina de rachete în plin război."
+    },
+    {
+      "index": 92,
+      "fingerprint": "276d0c0a02a7b4cb661ea8ba200751cfa7f881ce86bcf0c7dde1aa751688b5f3",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 41,
+      "audienceRelevance": 29,
+      "judgment": "Macron condamnă intervenția, avariile rămân."
+    },
+    {
+      "index": 93,
+      "fingerprint": "cb413f1ca84e54534643f8e8bd5f4f3d4986c7d1dc918a6b9eea855497609dec",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 67,
+      "audienceRelevance": 60,
+      "judgment": "Violență mortală după accidentul din Piața Unirii."
+    },
+    {
+      "index": 94,
+      "fingerprint": "1203f743aba77455e041314f8bdfaf77fd7608b43e30ea7e68e2f0794204b44d",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 52,
+      "audienceRelevance": 32,
+      "judgment": "Statutul Taiwanului reaprinde disputa diplomatică."
+    },
+    {
+      "index": 95,
+      "fingerprint": "7e9d38a2f2f322c308036f28a5e4eedaa2b34973acbfb23e4c384f3e3c199007",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 75,
+      "audienceRelevance": 85,
+      "judgment": "Amenințările SVR vizează direct România."
+    },
+    {
+      "index": 96,
+      "fingerprint": "877e86d5b605997b3dbcf6344d047cc1d1f04aa9b47b0d517c704fb101177047",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 65,
+      "audienceRelevance": 32,
+      "judgment": "Dispăruți sub ruinele blocului din Leverkusen."
+    },
+    {
+      "index": 97,
+      "fingerprint": "d5bb9576183dc2db0e38d17c6b5f7780f0c47ccff5b76fff15697b9bd102e9ba",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 53,
+      "audienceRelevance": 51,
+      "judgment": "Analiză electorală despre ascensiunea extremei drepte."
+    },
+    {
+      "index": 98,
+      "fingerprint": "8b21262d1140c055f5d94a132bb936a006fc1142ed1dea5d08e37a0389795536",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 31,
+      "audienceRelevance": 24,
+      "judgment": "Apeluri la calm fără rezultat pe teren în Cuba."
+    },
+    {
+      "index": 99,
+      "fingerprint": "12af5729ad14d645ddd348c71d8db91f6b1a3156913d58a2ee4c952906e54372",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 68,
+      "audienceRelevance": 29,
+      "judgment": "Căutările din Germania confirmă deja un deces."
+    },
+    {
+      "index": 100,
+      "fingerprint": "ffe206159a7ab29d2a963e20bb49a1f1efd514962056f6f3f2aae100efe6aa5f",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 70,
+      "audienceRelevance": 28,
+      "judgment": "Raidul asupra șantierului naval amplifică ostilitățile."
+    },
+    {
+      "index": 101,
+      "fingerprint": "869095f453221d1a65c01198bb5b9ad03ddeb7039b4fec4b0fe4d321966adbc4",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 48,
+      "audienceRelevance": 54,
+      "judgment": "Independența justiției sârbe rămâne de demonstrat."
+    },
+    {
+      "index": 102,
+      "fingerprint": "85a53801abcc1c26a9afdbb0d31ccfe2b11df6c7afe975cb7f53bbc5488af47d",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 34,
+      "audienceRelevance": 53,
+      "judgment": "Opinie alarmistă despre propaganda legată de Deveselu."
+    },
+    {
+      "index": 103,
+      "fingerprint": "f8c41d33a3eb543187f77f7621b2e3ac12ab6b75b304ab86c3a099ab2dda8029",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 45,
+      "audienceRelevance": 28,
+      "judgment": "Editorial despre motivele folosirii forței la Havana."
+    },
+    {
+      "index": 104,
+      "fingerprint": "890c5bc5bae7712b67d252df286dd79bbda0377d91e657c49c177fd5c96993ee",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 65,
+      "audienceRelevance": 26,
+      "judgment": "Comunicat de război despre distrugerea bazei cubaneze."
+    },
+    {
+      "index": 105,
+      "fingerprint": "b911f4ddb1218b374db9679c4278a2216853d8fbf47ad1a659d31cc2d31426cd",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 45,
+      "audienceRelevance": 64,
+      "judgment": "Restituirea banilor e individuală, relatarea pornește de la fraudă."
+    },
+    {
+      "index": 106,
+      "fingerprint": "0a62455029f1d3b707b958beb3c923e690339872e023e4261e9454bb0dc78ac2",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 53,
+      "audienceRelevance": 53,
+      "judgment": "Scumpirea parcării și cozile domină relatarea timișoreană."
+    },
+    {
+      "index": 107,
+      "fingerprint": "1a7ffa214507d39719fe4c905a42702a84b6dfb4ef1c959f3ab76041ff9a8a87",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "candidate",
+      "positivity": 94,
+      "impact": 90,
+      "audienceRelevance": 85,
+      "judgment": "Echipe din mai multe spitale au făcut transplanturi în zilele de Crăciun."
+    },
+    {
+      "index": 108,
+      "fingerprint": "db0d62dbe7bc94e54dffa8cfaefcb29c29843f0c95cb2844e993ee8e8cd4a015",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 35,
+      "audienceRelevance": 25,
+      "judgment": "Incendiul din Gorj distruge un restaurant."
+    },
+    {
+      "index": 109,
+      "fingerprint": "170260d56b8e2e5c2a52e0941d03d7958a8eb84ddb76d2ec566098a2a18f06c8",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 47,
+      "audienceRelevance": 53,
+      "judgment": "Calendar administrativ anual, fără locuri suplimentare la creșă."
+    },
+    {
+      "index": 110,
+      "fingerprint": "2b1acdc556b8374a1948d530a5a32f6582aef030fea07ec9e50ce10a10e6e266",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 43,
+      "audienceRelevance": 23,
+      "judgment": "Explozie fatală a unei butelii în Argeș."
+    },
+    {
+      "index": 111,
+      "fingerprint": "6e23d48e6725f45b08ca96109d5231d2046238d517c5c05b4fb7e39b16eb1bd8",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 49,
+      "audienceRelevance": 84,
+      "judgment": "Concediile reportate sunt explicate, fără drepturi noi."
+    },
+    {
+      "index": 112,
+      "fingerprint": "b9d825281e1328d5c5648d82f6be964b6c470fb0710773f88af326fb7cb64164",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 42,
+      "audienceRelevance": 29,
+      "judgment": "Accident mortal cu ATV în munții Vâlcii."
+    },
+    {
+      "index": 113,
+      "fingerprint": "ba3f2bcded8f0ffed6c952e9b6c772af1777c8d9dd2735aaf4c0844c16ea42f5",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 29,
+      "audienceRelevance": 19,
+      "judgment": "Retorica despre violența din Cuba apără raidul."
+    },
+    {
+      "index": 114,
+      "fingerprint": "5c3c75e9d116aac2a765b49c8d13da4e73ccc14f332f103027c892867614c659",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 24,
+      "audienceRelevance": 31,
+      "judgment": "Schimbare obișnuită pe banca tehnică la CFR."
+    },
+    {
+      "index": 115,
+      "fingerprint": "6f0a100d35b6d7ef6e3cf45c15f4f5c5953ead29a5697f6ae9e7fb9b19621a09",
+      "assessedAt": "2027-01-02T06:03:59.933Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 39,
+      "audienceRelevance": 22,
+      "judgment": "Imaginile bombardamentului predomină asupra promisiunii de calm."
+    }
+  ]
+}

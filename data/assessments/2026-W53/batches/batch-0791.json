@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 791,
+      "fingerprint": "c3f376c63876d220c1a6b6c2ef5b30727c8bee5d27d99db7c5667da4d0ea5b63",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 13,
+      "audienceRelevance": 18,
+      "judgment": "Autopromovarea Protevelionului privește o emisiune deja difuzată."
+    },
+    {
+      "index": 792,
+      "fingerprint": "3c50815ea522eba9432b0b06c3658a0345dbebd9f65ee380c90cba7d275e6ba4",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 75,
+      "impact": 79,
+      "audienceRelevance": 69,
+      "judgment": "Bilanțul moldovean e încurajator, dar agregă pași europeni din întregul an."
+    },
+    {
+      "index": 793,
+      "fingerprint": "ab2b6e6156da54991bdaa9ec048985350c0ea523e7871d7bbd6e3aa4719665d6",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 30,
+      "audienceRelevance": 52,
+      "judgment": "Versiunea beta Android Auto promite remedieri încă netestate public la scară largă."
+    },
+    {
+      "index": 794,
+      "fingerprint": "daf796c0e0e294c14f114ac9987c4dcfe7709e4fcba7b1204f455f940e9bdb60",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 35,
+      "audienceRelevance": 26,
+      "judgment": "Răsturnarea autogunoierei cu răniți indică pericolul alcoolului la volan."
+    },
+    {
+      "index": 795,
+      "fingerprint": "14b79adbed684aa506d54649ddba9fc4a47480612509ef5ed8be0502197be30f",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 51,
+      "audienceRelevance": 23,
+      "judgment": "Promisiunea schimbării regimului cubanez urmează intervenției militare."
+    },
+    {
+      "index": 796,
+      "fingerprint": "899109afff97872dfe100d7ce40f59c11e77be5ed56bf52d1bda7d1a5699f9b9",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 18,
+      "audienceRelevance": 41,
+      "judgment": "Sfaturile pentru friptură slabă generalizează preferințele alimentare."
+    },
+    {
+      "index": 797,
+      "fingerprint": "9a6875b95d97b69d6a8a6fca7b5fcbe94d08cf2eb5b5c1ef88b18d8b50256d2f",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 34,
+      "audienceRelevance": 56,
+      "judgment": "Opinia despre lumina de seară nu susține recomandări clinice privind depresia."
+    },
+    {
+      "index": 798,
+      "fingerprint": "8079385d45deae75beb09a4e7d5642775580620dfea90cba010d4a382d7ef30d",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 48,
+      "audienceRelevance": 31,
+      "judgment": "Mașina radiată și numerele false explică gravitatea încălcărilor din Traian."
+    },
+    {
+      "index": 799,
+      "fingerprint": "e30cfe223fbb0c9853ff95f4a2f1b7764e6757f1aab75597390ad5ae27ba5e39",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 30,
+      "audienceRelevance": 21,
+      "judgment": "Interpretarea motivelor lui Trump nu constituie rezultat politic verificabil."
+    },
+    {
+      "index": 800,
+      "fingerprint": "6c0d53a5c7f5431c5e43157fc969312a5f02d516211bc459cb8c687f05bcd54e",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 77,
+      "audienceRelevance": 54,
+      "judgment": "Scenariul nuclear orbital e un avertisment strategic NATO."
+    },
+    {
+      "index": 801,
+      "fingerprint": "62005e3f865d4b6d201d345fc631f867ca8b53802a7077d89c9a67b829ea4bb4",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 52,
+      "audienceRelevance": 28,
+      "judgment": "Criticile europene la ONU reiau problema legalității intervenției în Cuba."
+    },
+    {
+      "index": 802,
+      "fingerprint": "98f1649df62b02defea22fbcd6ee0301aeec2553bfc6a0c7baa15ccc466c0dbb",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 82,
+      "audienceRelevance": 77,
+      "judgment": "Cererea repetată de retragere a extinderii NATO afectează securitatea României."
+    },
+    {
+      "index": 803,
+      "fingerprint": "d14ae6e8e6dcc0306e34f1a9672112e4f43bb65acafabe9ea5743e443f618c57",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 32,
+      "audienceRelevance": 24,
+      "judgment": "Încărcătorul incendiat la Chicago a provocat arsuri unui pasager."
+    },
+    {
+      "index": 804,
+      "fingerprint": "0678b30472c10500d8757c518d5068747c27e235345a7817a80a3f3d81ccf6d2",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 68,
+      "audienceRelevance": 73,
+      "judgment": "Spitalele restrâng accesul pe fondul agravării sezonului gripal."
+    },
+    {
+      "index": 805,
+      "fingerprint": "514a4838e81b87d4e38a431185332a07d85245a276e79ae9b63fce7993a854bb",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 14,
+      "audienceRelevance": 17,
+      "judgment": "Maximele de miercuri sunt informații meteo deja consumate."
+    },
+    {
+      "index": 806,
+      "fingerprint": "eccb24d11901801e6ebe07622bda3f89f2d50b53d4589aac3992048f6c2dfba7",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 11,
+      "audienceRelevance": 32,
+      "judgment": "Explicația găurilor din biscuiți e tehnică culinară familiară."
+    },
+    {
+      "index": 807,
+      "fingerprint": "2e36e033c3deed3368539957f612c2a6bd08e2435579defd81e857d0cf6a780f",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 25,
+      "audienceRelevance": 29,
+      "judgment": "Procesul pierdut explică redenumirea restaurantelor, fără beneficiu public."
+    },
+    {
+      "index": 808,
+      "fingerprint": "38f9b16b61efc5b31bb1c2de4880af4486d38b85b9a3c8e0ca3dbe46c53ce9d4",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 52,
+      "audienceRelevance": 38,
+      "judgment": "Trei victime critice marchează bilanțul sever al coliziunii din Bacău."
+    },
+    {
+      "index": 809,
+      "fingerprint": "e4adb3ffa57510ee5a54493d4bbda4d7b079d8c195b290ca3a16e4b8da8b1ef0",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 34,
+      "audienceRelevance": 23,
+      "judgment": "Cauza incendiului fatal din apartament este încă ipotetică."
+    },
+    {
+      "index": 810,
+      "fingerprint": "82944fa6b1997ddec3e2235181f4f8cb5dd2299be9af4772e4875ff0502707a1",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 53,
+      "audienceRelevance": 35,
+      "judgment": "Nominalizarea din Spania deschide negocieri de coaliție incerte."
+    },
+    {
+      "index": 811,
+      "fingerprint": "6abbd95991f948d6a0172a9231be769fecb6b5386980992a5c96bec7518bf1e9",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 59,
+      "audienceRelevance": 23,
+      "judgment": "Evacuările din Hawaii indică amploarea incendiului de vegetație."
+    },
+    {
+      "index": 812,
+      "fingerprint": "99e457141e5467b0d3fb54be3cf03c30c4f5dd899e70c7d74b9b4aa1ca7d40b7",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 53,
+      "audienceRelevance": 44,
+      "judgment": "Captura de petarde e legată de ancheta unei explozii devastatoare."
+    },
+    {
+      "index": 813,
+      "fingerprint": "3c8071a0f1a18cd02495ccb5a28cb75dc9ec6e4b699d501070cdaba1b199bcbe",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 71,
+      "audienceRelevance": 74,
+      "judgment": "Dimensiunea diasporei oferă context aniversar, fără indicator direct al bunăstării."
+    },
+    {
+      "index": 814,
+      "fingerprint": "a8fa9433dd88994ca0f410c646f75dab4cd3487b72b56f235a500869b0ef610c",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 65,
+      "audienceRelevance": 48,
+      "judgment": "Dozarea exactă reduce risipa potențială, dar măsura vizează doar farmaciile belgiene."
+    },
+    {
+      "index": 815,
+      "fingerprint": "ae415253724823a9d16b57a414448e4a3e0b5d5acdd8288084796268c94cd7c9",
+      "assessedAt": "2027-01-02T06:12:57.700Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 65,
+      "audienceRelevance": 83,
+      "judgment": "Explicația despre banda blocată reia votul pentru fermoar, cu accent pe amenzi."
+    }
+  ]
+}

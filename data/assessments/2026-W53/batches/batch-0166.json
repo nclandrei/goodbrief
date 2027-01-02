@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 166,
+      "fingerprint": "e05dd7ff0e56f4ba94aad57b85dc4dba4964b583a4f069d1010b47e18b7feeb0",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 39,
+      "audienceRelevance": 38,
+      "judgment": "Număr de vizitatori pentru un târg încheiat."
+    },
+    {
+      "index": 167,
+      "fingerprint": "98784b878b086cfcccc60876d21d3376634922ba556a4129f82986cb78fb494e",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 32,
+      "audienceRelevance": 60,
+      "judgment": "Vacanțe la Șureanu, fără facilitate nouă pe pârtie."
+    },
+    {
+      "index": 168,
+      "fingerprint": "53b16e2aee947135f2023d4c2ffc7d7558b5e9f969b89c81eccfb6cb9050fee5",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 31,
+      "audienceRelevance": 24,
+      "judgment": "Reia conflictul dintre Trump și Fed."
+    },
+    {
+      "index": 169,
+      "fingerprint": "e908f1f877e18eb8b1c72d35ea11df4e083eecc9a638e3a5c9e1087e7dfac32c",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 9,
+      "audienceRelevance": 17,
+      "judgment": "Retrospectivă construită din scandaluri mondene."
+    },
+    {
+      "index": 170,
+      "fingerprint": "667f9d91c4461de77c47f9dd11faf8b6a6a426c6e25e73986fdb9059d18b97a9",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 22,
+      "audienceRelevance": 20,
+      "judgment": "Vremea din 28 decembrie nu mai ajută cititorul."
+    },
+    {
+      "index": 171,
+      "fingerprint": "7751e9f64f0c0afa701beda4d9df4b740580a70ea3dfe221b3742670fe972653",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 63,
+      "audienceRelevance": 41,
+      "judgment": "Incendiu cu patru victime la Sighișoara."
+    },
+    {
+      "index": 172,
+      "fingerprint": "77f925cc787dfebd88c933052d0ab2226fb2c107c5bc5586da1e6ed8eed1384a",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 49,
+      "audienceRelevance": 36,
+      "judgment": "Familie rănită grav în explozia din Suceava."
+    },
+    {
+      "index": 173,
+      "fingerprint": "27c5295cd513df4b4de2caf61cdde172ef6475415c8e907ac120469b89bc3798",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 26,
+      "audienceRelevance": 19,
+      "judgment": "Terasa din Mamaia a ars din nou."
+    },
+    {
+      "index": 174,
+      "fingerprint": "f0e417e9698a5df5341206875ad8dfd5b5acb1b8c880553e4f10d772c139826e",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 68,
+      "audienceRelevance": 18,
+      "judgment": "Bilanț tragic al concertului din Camerun."
+    },
+    {
+      "index": 175,
+      "fingerprint": "b6fb60300c32f9a02af292e3c6a0444e16977389c505130cf94ae0c4fa470016",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "candidate",
+      "positivity": 80,
+      "impact": 40,
+      "audienceRelevance": 51,
+      "judgment": "Colindul feciorilor clujeni ține vie o tradiție locală de un secol."
+    },
+    {
+      "index": 176,
+      "fingerprint": "43be201d5e807aac0b4130ac13d70ec4fbefd2b6967fd93d4b761ea4abe1e3a7",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "candidate",
+      "positivity": 79,
+      "impact": 87,
+      "audienceRelevance": 84,
+      "judgment": "Aniversarea aderării merită relatată prin investiții vizibile în comunități."
+    },
+    {
+      "index": 177,
+      "fingerprint": "7716aafa4e0fa9fdcf984434708a6fcdb0ca7ee192e2ce878b0ea70c469872af",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 55,
+      "audienceRelevance": 36,
+      "judgment": "Gripa se extinde pe litoralul bulgăresc."
+    },
+    {
+      "index": 178,
+      "fingerprint": "9b9ba4d3c8bf0a95e3b04492a42c98425a8f971339be9168ec99186793b35ba4",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 40,
+      "audienceRelevance": 17,
+      "judgment": "Interdicții lituaniene pentru furturi repetate, miză locală redusă."
+    },
+    {
+      "index": 179,
+      "fingerprint": "10948eb40dfd4ff7af4c2d8ce39b0621f0da84798fe6e4270961378168f863c0",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 53,
+      "audienceRelevance": 31,
+      "judgment": "Același impas privind cipurile destinate Chinei."
+    },
+    {
+      "index": 180,
+      "fingerprint": "f2c0565da914a9f85f48ffe763ea67141aadbd532e15f4e23bca91f564011803",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 23,
+      "audienceRelevance": 20,
+      "judgment": "Despărțirea de Pîrvu evocă promovarea deja obținută."
+    },
+    {
+      "index": 181,
+      "fingerprint": "dea089a8f7e7cce78aad33d8559de8510a7475262d5ecca16f6af7184e3f3677",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 42,
+      "audienceRelevance": 24,
+      "judgment": "Trump invocă spionajul după atacarea insulei."
+    },
+    {
+      "index": 182,
+      "fingerprint": "b95b65b4d4f4da99c730474e57d64007dedb32038ded09e7ff5d77c883413356",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 65,
+      "audienceRelevance": 49,
+      "judgment": "Subvenția scade, călătoriile din Deltă vor costa mai mult."
+    },
+    {
+      "index": 183,
+      "fingerprint": "5e80e4ee100aee1896d0504c706438d581b46141468423caca2b842ee9d1f5d6",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 49,
+      "audienceRelevance": 42,
+      "judgment": "Plata retroactivă pentru urmași depinde de votul Parlamentului."
+    },
+    {
+      "index": 184,
+      "fingerprint": "8cf9b333bbfed818e7765320b3170aa5429d4533a8823cd7e6ba71c1718a9e9b",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 52,
+      "audienceRelevance": 25,
+      "judgment": "Havana contestă inclusiv existența negocierilor."
+    },
+    {
+      "index": 185,
+      "fingerprint": "7a55dd149f6e6446ca8acc8d2db444bd71e3bba86231a0cf00ddc442f5864d89",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 27,
+      "audienceRelevance": 32,
+      "judgment": "Csoma comentează tactica AUR, fără soluție bugetară."
+    },
+    {
+      "index": 186,
+      "fingerprint": "d608b41245f09d260552c7767cf40ac04d6f6471d243c1241958539dee94bbcf",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 67,
+      "audienceRelevance": 79,
+      "judgment": "Scenariu de represalii împotriva stațiilor radar românești."
+    },
+    {
+      "index": 187,
+      "fingerprint": "4edfdefdd70ed20a403115c07d3a3798d23a01acabcccb4414e03cca0719d1df",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 51,
+      "audienceRelevance": 22,
+      "judgment": "Normalizarea siriano-israeliană rămâne îndepărtată."
+    },
+    {
+      "index": 188,
+      "fingerprint": "d4e4288360457929205de33b042ceed4c96ae4024b47135bde21015afe4d27ff",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 81,
+      "audienceRelevance": 72,
+      "judgment": "Explică refinanțarea investițiilor din tranșa deja reținută."
+    },
+    {
+      "index": 189,
+      "fingerprint": "73891a7315a6a34ba051ce8eb62de17bbe1ec0b577a2d47c28f04a23f70d9fd5",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 74,
+      "audienceRelevance": 60,
+      "judgment": "Fereastra de clarificări nu deblochează încă banii suspendați."
+    },
+    {
+      "index": 190,
+      "fingerprint": "ef2bb3631d9f25860486fecf0112518222d936437cebd0412eb64b94a1befbc8",
+      "assessedAt": "2027-01-02T06:04:51.769Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 31,
+      "audienceRelevance": 13,
+      "judgment": "Sprijinul columbian pentru bombardamente adâncește ruptura."
+    }
+  ]
+}

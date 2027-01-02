@@ -1,0 +1,77 @@
+{
+  "weekId": "2026-W53",
+  "sendDate": "2027-01-04",
+  "candidatesConsidered": [
+    "4 ianuarie: Louis Braille și alfabetul în relief",
+    "5 ianuarie: vitele își spun unde sunt ascunse comorile",
+    "5 ianuarie: firul de busuioc sub pernă",
+    "Clopoțeii cu care se umblă cu Chiraleisa în ajunul Bobotezei",
+    "6 ianuarie: fântânile împodobite cu brad în Oltenia, spre Sfântul Ion",
+    "7 ianuarie: Udatul Ionilor în Transilvania",
+    "7 ianuarie: primele observații ale lui Galileo despre luminile de lângă Jupiter",
+    "8 ianuarie: Stephen Hawking și găurile negre",
+    "Robin și mama lui în rezervația de zimbri din Hațeg",
+    "Tramvaiele pentru care Bucureștiul a obținut finanțare",
+    "Monedele găsite în pădure de detectoristul din Alba"
+  ],
+  "themes": [
+    {
+      "id": "taina-comorilor",
+      "name": "Taina comorilor",
+      "hookType": "tradition",
+      "hook": "Se spune că în noaptea de 5 spre 6 ianuarie, în ajunul Bobotezei, vitele își șoptesc unde sunt îngropate comorile.",
+      "evidence": [
+        {"claim": "Credința populară despre vitele care își destăinuie locul comorilor în ajunul Bobotezei.", "url": "https://cimec.ro/etnografie2/sarbatori-si-obiceiuri-traditionale/sarbatori-si-obiceiuri-de-iarna/ajunul-bobotezei-ziua-crucii"},
+        {"claim": "Ajunul este pe 5 ianuarie, Boboteaza pe 6, iar în poveste animalele vorbesc despre comori la miezul nopții.", "url": "https://www.icr.ro/pagini/obiceiuri-de-boboteaza-si-sfantul-ion-la-romani"}
+      ],
+      "concept": "Ce-ar fi dacă am putea trage cu urechea la o asemenea conversație? Înainte să citim despre cele două tezaure din Alba, vedem cum zâmbetul GB se aprinde la licărirea unui ban.",
+      "headerArt": {
+        "style": "Linogravură populară în roșu, indigo și auriu",
+        "scene": "Two friendly cattle with red woven collars lean towards each other above the dark green smiling GB square and a buried pot of coins in the middle band. A snowy Romanian village is still in the background.",
+        "motion": "GB tilts to listen. A coin flashes, lighting its smile, then the light fades as GB rocks upright. The background stays still.",
+        "logoRole": "The smiling green GB square listens in on a secret between the cows.",
+        "alt": "Două vaci își șoptesc un secret, iar sub sigla GB sclipesc câțiva galbeni."
+      },
+      "palette": {"page": "#f7efe1", "accent": "#982d1f", "band": "#142035", "bandText": "#fff1d2"},
+      "garland": "◆ · ✦ · ◆"
+    },
+    {
+      "id": "robin",
+      "name": "Nas în nas cu Robin",
+      "hookType": "news",
+      "hook": "La Hațeg, Robin, puiul de zimbru din ediția de luni, nu se dezlipește de mama lui.",
+      "evidence": [
+        {"claim": "Mediafax citează Romsilva despre puiul din rezervația de la Hațeg și îl identifică pe Robin.", "url": "https://www.mediafax.ro/life-inedit/robin-cel-mai-nou-membru-al-turmei-de-zimbri-din-hateg-nu-se-dezlipeste-de-mama-sa-23867750"}
+      ],
+      "concept": "Robin își întinde botul să vadă cine a venit în poiană. Hârtia decupată în straturi dă profunzime pădurii, iar mama rămâne chiar lângă el.",
+      "headerArt": {
+        "style": "Dioramă din hârtie decupată în tonuri de scorțișoară și salvie",
+        "scene": "A cinnamon European bison calf nestled beside its shaggy mother reaches for a dark green GB block with a cream smile in the middle band. The layered paper beech forest behind them stays still.",
+        "motion": "The calf tilts its head to nudge GB. The logo tips and rights itself when the calf draws back. The forest and mother stay still.",
+        "logoRole": "The dark green GB logo tips over a little at the touch of Robin's nose.",
+        "alt": "Lângă mama lui, puiul de zimbru Robin atinge cu botul sigla GB."
+      },
+      "palette": {"page": "#f3efe4", "accent": "#44542b", "band": "#393e22", "bandText": "#fff6df"},
+      "garland": "❧ · ❦ · ☙"
+    },
+    {
+      "id": "langa-jupiter",
+      "name": "Trei lumini lângă Jupiter",
+      "hookType": "date",
+      "hook": "Pe 7 ianuarie 1610, Galileo a văzut lângă Jupiter trei puncte de lumină pe care le-a luat la început drept stele.",
+      "evidence": [
+        {"claim": "NASA descrie observația din 7 ianuarie 1610, cele trei puncte și prima interpretare a lui Galileo.", "url": "https://www.nasa.gov/history/415-years-ago-astronomer-galileo-discovers-jupiters-moons"}
+      ],
+      "concept": "O copertă de revistă de astronomie, cu o lunetă galbenă pe o culme albastră. Privirea merge de la lentilă la cele trei lumini, iar ultima știre ne întoarce la cerul din acest an.",
+      "headerArt": {
+        "style": "Rizografie de revistă științifică în albastru ultramarin și galben",
+        "scene": "The smiling GB character at a brass telescope on a mountain looks towards a striped Jupiter and three points of light in the middle band. Printed blue ridges and sky stay still.",
+        "motion": "GB leans in as the telescope extends, the points of light gleam and the telescope slides back. Jupiter and the background stay still.",
+        "logoRole": "The green GB square is the little astronomer peering through the telescope.",
+        "alt": "GB privește prin lunetă spre Jupiter și trei puncte luminoase."
+      },
+      "palette": {"page": "#eaf0fc", "accent": "#203e97", "band": "#132d73", "bandText": "#fff2cb"},
+      "garland": "✦ · ● · ✦"
+    }
+  ]
+}

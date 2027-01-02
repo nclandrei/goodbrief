@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 141,
+      "fingerprint": "ec37490a21f57aee41269b41b820e95bd905567a4c732cd43bc2f4430e03a423",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 48,
+      "audienceRelevance": 25,
+      "judgment": "Calcul politic din spatele raidului din Caraibe."
+    },
+    {
+      "index": 142,
+      "fingerprint": "212a6cc7d4c4c5e67fb13ec56d7124ce2fd2945d874e1d5413261abaed7c7be5",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 36,
+      "audienceRelevance": 54,
+      "judgment": "Clasamentul pașapoartelor nu indică rute noi pentru români."
+    },
+    {
+      "index": 143,
+      "fingerprint": "13013ef2a7b75739fa00b7e7098a2378ea894a652ae8a970d8574f8d214f0eb5",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 54,
+      "audienceRelevance": 45,
+      "judgment": "Reținere după omorul din blocul bucureștean."
+    },
+    {
+      "index": 144,
+      "fingerprint": "707d154743b4d97f46c9b6cf7d9d3995fc33e2b0c4df779030f231bd0639d670",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 43,
+      "audienceRelevance": 28,
+      "judgment": "Kremlinul anunță tensiuni suplimentare cu SUA."
+    },
+    {
+      "index": 145,
+      "fingerprint": "388acceee3d54c8d5e829e3df00dc0685d70e8639a924c8bb90ca35b91ecbb2d",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 17,
+      "audienceRelevance": 32,
+      "judgment": "Protecția proprietății lui Altman e o soluție privată."
+    },
+    {
+      "index": 146,
+      "fingerprint": "902500b64ac053d1265024a0a28286e424c9318997c6aee3e4c728bc3be1256f",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 28,
+      "audienceRelevance": 37,
+      "judgment": "Lipsa charterelor nu confirmă siguranța turiștilor."
+    },
+    {
+      "index": 147,
+      "fingerprint": "7d8889570ae8ed6b0b272b71e1b75a24105ffa5db6670a0b9ef1e65f227d94a6",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 44,
+      "audienceRelevance": 39,
+      "judgment": "Acuzații privind pierderea fondurilor armatei voluntare."
+    },
+    {
+      "index": 148,
+      "fingerprint": "d8f6bbc5ae9dc9122d184b8cc64f510fb4a326a35df8c2bf2ba5121579c78b49",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "candidate",
+      "positivity": 66,
+      "impact": 71,
+      "audienceRelevance": 78,
+      "judgment": "Posibilă obligație de redistribuire a hranei, de verificat ce adaugă legii actuale."
+    },
+    {
+      "index": 149,
+      "fingerprint": "aef0798788506f767991191da673fc43bd7240761c4395a90882f6e535da2856",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 8,
+      "audienceRelevance": 25,
+      "judgment": "Calendarul anului comun nu e noutate editorială."
+    },
+    {
+      "index": 150,
+      "fingerprint": "425bbf728a50d6dc9083cf4e2ef111ccaf41fa87ac79f670157934d4ea51c78d",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 17,
+      "audienceRelevance": 32,
+      "judgment": "Mister istoric britanic fără descoperire recentă precizată."
+    },
+    {
+      "index": 151,
+      "fingerprint": "cef3687b621467d5884bc7c8f368de3d79fd1cfe19c9be8991578ae299a7beb7",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 76,
+      "audienceRelevance": 79,
+      "judgment": "Reia avertismentul rusesc despre radare."
+    },
+    {
+      "index": 152,
+      "fingerprint": "6b878e71b9bcbf8401a736ec8501e2db086102cfa9b769bb7c471dd87d9805bc",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 47,
+      "audienceRelevance": 60,
+      "judgment": "Vot tehnic anterior, nu acces confirmat la condus asistat."
+    },
+    {
+      "index": 153,
+      "fingerprint": "fa5b8454b502f8581bcbbe15e8e8794ef7916d88f42b65dd5d9887aca23df42b",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 14,
+      "audienceRelevance": 43,
+      "judgment": "Istoria panettone revine sezonier fără fapt nou."
+    },
+    {
+      "index": 154,
+      "fingerprint": "4c5b2890581e4c3d3e113aca2e9faf9084a1a0f8a79c19d2fccdddae0267e54d",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 32,
+      "audienceRelevance": 18,
+      "judgment": "Protest oficial cubanez după bombardament."
+    },
+    {
+      "index": 155,
+      "fingerprint": "8a085a2673a18f809d98e48007b997fa3d9045cb0fe1246d7dd2f989c078f1fb",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 12,
+      "audienceRelevance": 22,
+      "judgment": "Luxul din buncăr exploatează temeri apocaliptice."
+    },
+    {
+      "index": 156,
+      "fingerprint": "09f25596f4715f304659ce30978779926f6fed61801ce527d570fc74c13c0b89",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 33,
+      "audienceRelevance": 23,
+      "judgment": "Geografia strategică explică tensiunile din Caraibe."
+    },
+    {
+      "index": 157,
+      "fingerprint": "b6c4763e16e18cf42afb871ed3015cc95cb183d4a96c13c17869637f84fe409b",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 35,
+      "audienceRelevance": 43,
+      "judgment": "Circulația cerebrală la vârstnici nu probează beneficii generale ale afinelor."
+    },
+    {
+      "index": 158,
+      "fingerprint": "5f7335f4bf78584c6307011fc19b6d5433d5c16c4cfea309ec3542135f200975",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 37,
+      "audienceRelevance": 39,
+      "judgment": "Invitația prezidențială la București rămâne protocolară."
+    },
+    {
+      "index": 159,
+      "fingerprint": "320d1f5dd45ccf14b52017e09c7ac2039e8dd1079439dca1b68fe0c78951df22",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 50,
+      "audienceRelevance": 21,
+      "judgment": "Execuțiile japoneze readuc în atenție masacrul."
+    },
+    {
+      "index": 160,
+      "fingerprint": "f747a96f354ba4dca1e82d4ef3aec6061a988eca255aac712587fac843539d39",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 32,
+      "audienceRelevance": 22,
+      "judgment": "Restricții preventive în Anvers deja expirate."
+    },
+    {
+      "index": 161,
+      "fingerprint": "eeee281a4ea5319b40335f13e056c86fc33654f65a69e133ad0402ae957d8c70",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 44,
+      "audienceRelevance": 55,
+      "judgment": "Explicație hormonală, fără acces nou la tratament pediatric."
+    },
+    {
+      "index": 162,
+      "fingerprint": "cabba8fea69af8d9ffa96cf95e6bbfc10765433ab4918fc88b57d580304422a4",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 53,
+      "audienceRelevance": 45,
+      "judgment": "Pietone grav rănite în centrul Capitalei."
+    },
+    {
+      "index": 163,
+      "fingerprint": "cd2d7040d54d273ae9adfa689d293c66bf2ea0c19646125b1804d7a1642599df",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 84,
+      "impact": 77,
+      "audienceRelevance": 44,
+      "judgment": "Trenul direct Beijing–Shanghai e remarcabil, dar departe de naveta locală."
+    },
+    {
+      "index": 164,
+      "fingerprint": "c679176404e1584e5d0e1844a2c21de310ae56ef6921d4c7ba969ec5580d2ce0",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 66,
+      "audienceRelevance": 28,
+      "judgment": "Anunțul operațiunii americane confirmă recursul la forță."
+    },
+    {
+      "index": 165,
+      "fingerprint": "07dea62f96765ada334f11808fe2d29eb6ef19834378a21293b29a85943228f6",
+      "assessedAt": "2027-01-02T06:04:35.472Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 38,
+      "audienceRelevance": 62,
+      "judgment": "Test auto înainte de lansare, mult limbaj de brand."
+    }
+  ]
+}

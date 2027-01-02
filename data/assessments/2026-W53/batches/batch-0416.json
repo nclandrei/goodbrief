@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 416,
+      "fingerprint": "ed0388d27e32d7cb8c8079cdbd3fb6b0f744701b00d15b3824d0815a95116070",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 11,
+      "audienceRelevance": 18,
+      "judgment": "Fotografii cu Max, continuarea anecdotei papale."
+    },
+    {
+      "index": 417,
+      "fingerprint": "ab49e4d2a3590725d32b8228fbf468afbfcc00a95785976dacb85aaf0287c362",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 17,
+      "audienceRelevance": 27,
+      "judgment": "Recomandările turistice pentru noaptea dintre ani au expirat."
+    },
+    {
+      "index": 418,
+      "fingerprint": "93bd05e1283cf9b09f100b7322c95a6f3b074be56749cb7e92c881bbb2a1b3a1",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 27,
+      "audienceRelevance": 29,
+      "judgment": "Rebrandingul italian nu schimbă magazinele românești."
+    },
+    {
+      "index": 419,
+      "fingerprint": "f6ecbed54ee4b35cf03ff61b00277e5410f4a7e8a18859d0b6b94e6d05fb876f",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 33,
+      "audienceRelevance": 36,
+      "judgment": "Asociere speculativă între joc și agresiunile din București."
+    },
+    {
+      "index": 420,
+      "fingerprint": "50bfd4bb739e17e3efad80da9a212e776897fc6350bb059cdd442322583c2c81",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 43,
+      "audienceRelevance": 54,
+      "judgment": "Genetica unei singure centenare nu oferă cheia longevității."
+    },
+    {
+      "index": 421,
+      "fingerprint": "5dc30cd25e8ab4d3ebbf9db288dc6b047ceb7411ef8a705b8caa894b8cf7d3f3",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 43,
+      "audienceRelevance": 25,
+      "judgment": "Înscăunare religioasă mongolă cu implicații diplomatice."
+    },
+    {
+      "index": 422,
+      "fingerprint": "40ed4c8bd6cc91c8f62e69562a511b14d57e692aea6c049ab1998168e2e7618d",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 27,
+      "audienceRelevance": 16,
+      "judgment": "Repetă dezmințirea Kremlinului privind avertizarea."
+    },
+    {
+      "index": 423,
+      "fingerprint": "280a2dfa2b1ff3b0b3b488b466293f40acb5024bae0a361dfcab635b68791420",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 45,
+      "audienceRelevance": 32,
+      "judgment": "Achiziție militară finlandeză ca răspuns la incursiune."
+    },
+    {
+      "index": 424,
+      "fingerprint": "3baba32f21eab2a279d84634a22a178b683e72398723470868d2cd7fddf62f9c",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 50,
+      "audienceRelevance": 23,
+      "judgment": "Bombardamentele rămân amenințare în negocierile cubaneze."
+    },
+    {
+      "index": 425,
+      "fingerprint": "bc1a8d6e64620fc9de8c46322844885a49dfd7fc8cc6f5db3a468cd8d0f22b51",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 46,
+      "audienceRelevance": 38,
+      "judgment": "Depășire fatală în Gorj cu permis suspendat."
+    },
+    {
+      "index": 426,
+      "fingerprint": "179cec77c25674865fc119c505f5050046c9bdab570f5f348e86b171c7ca3142",
+      "assessedAt": "2027-01-02T06:07:32.233Z",
+      "decision": "candidate",
+      "positivity": 75,
+      "impact": 73,
+      "audienceRelevance": 88,
+      "judgment": "Alternarea mașinilor la blocaje a trecut prin Parlament, verific promulgarea."
+    },
+    {
+      "index": 427,
+      "fingerprint": "ec26e6a2a97d201457d5b0c35c62185f1c3c119a94d767cea3ba8a8cd17d35f0",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 44,
+      "audienceRelevance": 61,
+      "judgment": "Mecanism metabolic posibil, fără recomandare clinică sigură."
+    },
+    {
+      "index": 428,
+      "fingerprint": "d9ffe55e4b1771b82e374485d5d1ca027c8f4a02c1a27d5baee9272d55c626b2",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 41,
+      "audienceRelevance": 49,
+      "judgment": "Amenzile ANPC arată nereguli la meniurile festive."
+    },
+    {
+      "index": 429,
+      "fingerprint": "0d84ec09080ebbdbea05e8aef2c750c78c4a7b2503487a123f39b52df4aa0f4f",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 20,
+      "audienceRelevance": 28,
+      "judgment": "Pregătiri pentru zodiacul chinezesc, interes sezonier limitat."
+    },
+    {
+      "index": 430,
+      "fingerprint": "deb4aee49401e01af07f3f350dd526eddfe215bd1154e06858cbd5f9e6e275b4",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 68,
+      "audienceRelevance": 68,
+      "judgment": "Sondaj despre consumul de droguri, fără rezultat preventiv."
+    },
+    {
+      "index": 431,
+      "fingerprint": "e120a159a006735eca1f4e2450001520c4436d3d4eb6e91dbe012748a230abe9",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 18,
+      "audienceRelevance": 28,
+      "judgment": "Confuzia funerară e tratată ca spectacol."
+    },
+    {
+      "index": 432,
+      "fingerprint": "71e70dc9e1d0502014085e82fb440bfd229edf40ae90614a4755b3ae5f619349",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 49,
+      "audienceRelevance": 67,
+      "judgment": "Cerințele pentru trotinete rapide sunt abia depuse."
+    },
+    {
+      "index": 433,
+      "fingerprint": "dfbc3c2557ed817ed689e3cb9b462c54426ee2b986c91df1a444a704b3f3cd4f",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 25,
+      "audienceRelevance": 28,
+      "judgment": "Insulte în Parlament și vot întrerupt."
+    },
+    {
+      "index": 434,
+      "fingerprint": "862187f3c15ff082069a49b67499a01b8b919e8d90c6319d1281113999c7746e",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 48,
+      "audienceRelevance": 46,
+      "judgment": "Banii pentru premieri recompensează rezultate deja cunoscute."
+    },
+    {
+      "index": 435,
+      "fingerprint": "383cbee53332f7ba95e98168c71abb4b471882d25b660462404beec5d9af5bba",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 10,
+      "audienceRelevance": 16,
+      "judgment": "Autopromovare TV prin cifre de audiență."
+    },
+    {
+      "index": 436,
+      "fingerprint": "df4219a28a38da1fff1766eae2687fd588da741882420e490ae0281f1bd46159",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "candidate",
+      "positivity": 73,
+      "impact": 59,
+      "audienceRelevance": 72,
+      "judgment": "Încălzire modulară instalată rapid în Germania, de verificat costurile reale."
+    },
+    {
+      "index": 437,
+      "fingerprint": "bac65ec699adb6524c34b86076be11a3baa4e51dadd6dd649db0e44d07d3a006",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 17,
+      "audienceRelevance": 25,
+      "judgment": "Lansare de format TV comercial importat."
+    },
+    {
+      "index": 438,
+      "fingerprint": "e66ca686ab40e880ef14337a73d44d08509fef9eb9f069084ad19127e02763a4",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 1,
+      "audienceRelevance": 3,
+      "judgment": "Predicțiile atribuite Babei Vanga nu au suport factual."
+    },
+    {
+      "index": 439,
+      "fingerprint": "65c6aabdcef4243dffa96f25c75783be6cb140b686f3be9a8383f347ecba776a",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 31,
+      "audienceRelevance": 25,
+      "judgment": "Ancheta terasei arse implică acum minori."
+    },
+    {
+      "index": 440,
+      "fingerprint": "23013fd88b842aae2325b3754c090c3afb999359dffdd857e29ff240eef4b8bc",
+      "assessedAt": "2027-01-02T06:07:32.234Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 26,
+      "audienceRelevance": 48,
+      "judgment": "Clasament de cumpărături auto fără beneficiu public nou."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 391,
+      "fingerprint": "8df0129ec3b4c3325d7e2a238a92ea189cfb2c7d3c6421c6c4272a3e6de615ea",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 39,
+      "audienceRelevance": 31,
+      "judgment": "Semnalizarea franceză de incendiu e doar în analiză."
+    },
+    {
+      "index": 392,
+      "fingerprint": "8b7f5003bb14479abc6258d4b9dcebc211db4e95a5236ab6a6de7a3b18e95202",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 86,
+      "impact": 47,
+      "audienceRelevance": 43,
+      "judgment": "Voluntariat frumos la poșta germană, sezon trecut fără legătură locală."
+    },
+    {
+      "index": 393,
+      "fingerprint": "59f104d4b1708d3c8448ef84529dac0e7c4e97921f599618bfbdb3df140fb72c",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 65,
+      "audienceRelevance": 60,
+      "judgment": "Avertizare FDA despre riscul ocular al tratamentelor."
+    },
+    {
+      "index": 394,
+      "fingerprint": "be9374b2b007a1f3b3d1d9c7b1b064b9bf2848fc5df277b943f50fbbe1d3726d",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 46,
+      "audienceRelevance": 52,
+      "judgment": "Scade încrederea investitorilor în ciuda speranțelor de creștere."
+    },
+    {
+      "index": 395,
+      "fingerprint": "0178cfd111e1f1bb28a980dae15907ca9f1f075394f9c771dcc92117024a5e65",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 68,
+      "audienceRelevance": 72,
+      "judgment": "Zece misiuni defensive ilustrează agravarea riscurilor la frontieră."
+    },
+    {
+      "index": 396,
+      "fingerprint": "81465475a4fd8c91c1dc7b131c4d605baf81c1d62d1ac0694632b130357e7b34",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 43,
+      "audienceRelevance": 27,
+      "judgment": "Refuzul sprijinului militar nu duce la acord de pace."
+    },
+    {
+      "index": 397,
+      "fingerprint": "1f42c6de1c172a156432dda8f8147f3361dea081eaddf657989e429b3faa1206",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 71,
+      "audienceRelevance": 57,
+      "judgment": "Cercetătorii pierd temporar accesul la reviste."
+    },
+    {
+      "index": 398,
+      "fingerprint": "2f2933a97d2ba92494cfe5b078f37cb1abbef11ed7b939136e15bdf09adf9e2c",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 54,
+      "audienceRelevance": 38,
+      "judgment": "Pilot autonom destinat aplicațiilor militare."
+    },
+    {
+      "index": 399,
+      "fingerprint": "1c63be1f030a669c57e3aea191713a256a9767852ed6a611466c2618abd1f735",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 38,
+      "audienceRelevance": 22,
+      "judgment": "Demolare ratată cu pagube, chiar fără răniți."
+    },
+    {
+      "index": 400,
+      "fingerprint": "b5c666c5661ee14be948149f707a5b7b8dd83d09afea269cce44e09585d4f371",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 64,
+      "audienceRelevance": 62,
+      "judgment": "Ținte lângă Insula Șerpilor declanșează alte alerte."
+    },
+    {
+      "index": 401,
+      "fingerprint": "54e75b8c2ef59b8725f272e4922456c36d0ec0199f6b276744c87cfd24b6d955",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 55,
+      "audienceRelevance": 56,
+      "judgment": "Bilanț politic mixt la Chișinău, fără pas nou precis."
+    },
+    {
+      "index": 402,
+      "fingerprint": "542b72da45fd6f7375d6b49638ece54618ca951397d7023b143f783f8d47767c",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "candidate",
+      "positivity": 82,
+      "impact": 68,
+      "audienceRelevance": 78,
+      "judgment": "România invitată de onoare la Frankfurt, caut noutatea despre autorii basarabeni."
+    },
+    {
+      "index": 403,
+      "fingerprint": "3b16009b4d5898c584bd1fa648e04eee65d8767d083cdc480d8fc38c6b29ffe3",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 25,
+      "audienceRelevance": 28,
+      "judgment": "Istorie a tensiunilor cubaneze fără evoluție favorabilă."
+    },
+    {
+      "index": 404,
+      "fingerprint": "b752b3bc29bd57907e9d6a119f3d10be6683ce5b3cb322d2a2e14616b116979e",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 30,
+      "audienceRelevance": 62,
+      "judgment": "Teaser despre socializare ce ascunde concluzia studiului."
+    },
+    {
+      "index": 405,
+      "fingerprint": "b872fdcde231e4ebcd5851e5fabcdb34d2d05c92dfd99404fb66331467707a3b",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 28,
+      "audienceRelevance": 30,
+      "judgment": "Reflecție despre puterile limitate ale președintelui francez."
+    },
+    {
+      "index": 406,
+      "fingerprint": "76b5b8590fcc7d6e9e5f3cbabb4e40ae72e1c9a58b50424aa06a7ccf3494fda7",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "candidate",
+      "positivity": 83,
+      "impact": 51,
+      "audienceRelevance": 66,
+      "judgment": "Mulțumirea pacientului poate da chip echipei medicale, de verificat data salvării."
+    },
+    {
+      "index": 407,
+      "fingerprint": "52bed87a46b1d6a7dfc483f759723e0c14049075bb592221f215a3b76f3be37c",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 50,
+      "audienceRelevance": 53,
+      "judgment": "Portret elogios, relansarea combinatelor rămâne pariu."
+    },
+    {
+      "index": 408,
+      "fingerprint": "44b13726c120ff2289654767cd7325a26a41e06ee6f071c3cc53fcdf2e494ee7",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 22,
+      "audienceRelevance": 43,
+      "judgment": "Urare pedagogică fără metodă deja încercată la clasă."
+    },
+    {
+      "index": 409,
+      "fingerprint": "6ec35c5aec039c41eb856cd3d06409dbd8697110ea1e91f81c772bdd0fe6e329",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 46,
+      "audienceRelevance": 77,
+      "judgment": "Ghid general de sănătate pentru familie, nu acces nou."
+    },
+    {
+      "index": 410,
+      "fingerprint": "b59ffa4e511f98fa74cafa56c9a39a6caa1d877d7a7946f1781cf672d867cb77",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 19,
+      "audienceRelevance": 38,
+      "judgment": "Previziune speculativă a lui Musk despre dispariția banilor."
+    },
+    {
+      "index": 411,
+      "fingerprint": "d3bbc02394c3099003985b44bf4d54f6b7ae6a35ddcc52462e0fb1c4efe0fa0b",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 67,
+      "audienceRelevance": 78,
+      "judgment": "Calendar de posibile inaugurări rutiere, lipsesc certitudinile."
+    },
+    {
+      "index": 412,
+      "fingerprint": "eb7a85b1f67a0c5c2ff7b1a9453c6a3600d95af78fba17c266d567ad9c34a9b1",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 15,
+      "audienceRelevance": 37,
+      "judgment": "Dolmades sunt subiect de rețetar permanent."
+    },
+    {
+      "index": 413,
+      "fingerprint": "ae52d6e22bd9226dbbc3d7a89845dd11c2a0fa3b55c0cd6d8d0d6e02294916cf",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 28,
+      "audienceRelevance": 62,
+      "judgment": "Percepția timpului la maturitate e temă recurentă."
+    },
+    {
+      "index": 414,
+      "fingerprint": "90512385b2a86728e4533e718aaa0e1962c12ae0965eb8b2d328bd2c212bdf66",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 37,
+      "audienceRelevance": 31,
+      "judgment": "Speculații despre mobilul agresorului din Capitală."
+    },
+    {
+      "index": 415,
+      "fingerprint": "acd5c4c2fc415be50553ba2b5208c0d9fa3616873e79d4b2868d0ceccdd8926b",
+      "assessedAt": "2027-01-02T06:07:13.877Z",
+      "decision": "reject",
+      "positivity": 33,
+      "impact": 37,
+      "audienceRelevance": 41,
+      "judgment": "Prognoza neobișnuit de caldă vizează prima zi deja trecută."
+    }
+  ]
+}

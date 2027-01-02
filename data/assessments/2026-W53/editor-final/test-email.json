@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "test",
+  "proofHash": "51259aec41e98bfd379413f3eec6b11aff535b9df8fc23b97fb079510bee51a0",
+  "htmlHash": "b45dfae9186e20e3f4a27fd5b7939275afb1411f00f8d7bcbb0d992d4051df17",
+  "draftHash": "fefb0b78d5fa3bf42da92143c624c54e86088442761f27ed32d872b68c49bb0d",
+  "deliverySha256": "0fb9069e0c3a9e3cab5374761b5923ca188ecc81202eadcebff69679b9bc118d",
+  "themeHeaderSha256": "71a1379f936d5f58a8f1396aa70c6084c38a162d9a2357fc24ab8c4fe853f391",
+  "headerInline": true,
+  "recipientHash": "498bc57ab7cbf934779ca50599a32a858aab3753c5584de8533cc950475c5b6a",
+  "recipientCount": 1,
+  "attemptedAt": "2027-01-02T11:23:59.845Z",
+  "status": "accepted",
+  "acceptedAt": "2027-01-02T11:24:00.580Z",
+  "emailId": "01a2d624-689b-7da2-87de-3d1ddaf1fbc7"
+}

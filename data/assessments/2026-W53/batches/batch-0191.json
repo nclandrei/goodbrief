@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 191,
+      "fingerprint": "4d463cdb6b2d223335ccba12f51e88dfbf6ab04254280c73c6531be80d7157d4",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 18,
+      "audienceRelevance": 19,
+      "judgment": "Accidentarea lui Dimarco afectează lotul Inter."
+    },
+    {
+      "index": 192,
+      "fingerprint": "0635a11b71cfac7fdd70f7ab3c441a8ce6389693c6dce32500edf5d223c6d658",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 43,
+      "audienceRelevance": 38,
+      "judgment": "Suspiciuni de favoritism la Electrocentrale Craiova."
+    },
+    {
+      "index": 193,
+      "fingerprint": "16c8253c50b302ca894b8635cd20c49e59a94fbbc4c6a2d16e8eb65b17285988",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 46,
+      "audienceRelevance": 47,
+      "judgment": "Oferta de dialog a lui Putin nu aduce armistițiu."
+    },
+    {
+      "index": 194,
+      "fingerprint": "7908fd9407b6d91c7e1484ce6ea7505e85ac5fd1862ee445e9b5860965b3e9c2",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 72,
+      "audienceRelevance": 66,
+      "judgment": "Scenariu fiscal pesimist condiționat de deficit."
+    },
+    {
+      "index": 195,
+      "fingerprint": "01484643f1382561d3712b70ce18cf63fd5bec5ebe8304cdd25850249f5aa128",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 25,
+      "audienceRelevance": 31,
+      "judgment": "Perkovic abia preia antrenamentele la Cluj."
+    },
+    {
+      "index": 196,
+      "fingerprint": "f84f378f2e2565aa5f0af8c2d7cfaa57bd53142dd37c7c129c6e50b971cab93a",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 61,
+      "audienceRelevance": 70,
+      "judgment": "Vaccinarea e recomandată, nu apare o facilitate suplimentară."
+    },
+    {
+      "index": 197,
+      "fingerprint": "af069dc52e3fb2cce302c9c8b4db5deb0f7697712d4159d7b07bd9db8a66f648",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 55,
+      "audienceRelevance": 21,
+      "judgment": "Decizia Havanei închide canale diplomatice."
+    },
+    {
+      "index": 198,
+      "fingerprint": "65bfb12d993a8a56154d135cd2c0d04399f9940a0b2c04c1ce9afa5fc1d62151",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 59,
+      "audienceRelevance": 43,
+      "judgment": "ISU explică incendiul fatal prin izolarea coșului."
+    },
+    {
+      "index": 199,
+      "fingerprint": "212f1999e9af7cdbf92ccf2f4594c7266001ee2e3633056c0d2c1604a4c92779",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 43,
+      "audienceRelevance": 29,
+      "judgment": "Reacțiile internaționale denunță folosirea forței."
+    },
+    {
+      "index": 200,
+      "fingerprint": "5880feedbfdbeaae6f6cac88eed8c485378e1de95ce7e522c85472c056e956e9",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 68,
+      "audienceRelevance": 76,
+      "judgment": "Activele din septembrie nu măsoară câștigul individual la pensie."
+    },
+    {
+      "index": 201,
+      "fingerprint": "af1c903cc725c89f8452021cf7d5eb30ec41645440e5f1a651f6e6314e6d511e",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 67,
+      "audienceRelevance": 69,
+      "judgment": "Decalaj costisitor de o zi pe piața electricității."
+    },
+    {
+      "index": 202,
+      "fingerprint": "82c8b90cdf9f78e5d7ec829a48ab11a949587c851ffaa6b2119f84d461004a31",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 61,
+      "audienceRelevance": 60,
+      "judgment": "Datoria la 100% e proiecție condițională, nu rezultat."
+    },
+    {
+      "index": 203,
+      "fingerprint": "b95e9d3887aa34569f114b7bcfd931577271476e201ad71453fc3103b44978b2",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 42,
+      "audienceRelevance": 17,
+      "judgment": "Autoevaluare triumfalistă după loviturile aeriene."
+    },
+    {
+      "index": 204,
+      "fingerprint": "c8b4551d7c93f87821565acdb7cc860e295f833363268fb9444963fb7e72a008",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 53,
+      "audienceRelevance": 25,
+      "judgment": "Noi amenințări după ruptura diplomatică americano-cubaneză."
+    },
+    {
+      "index": 205,
+      "fingerprint": "152b7eaece86ad5148a65863072498e177abbcb3e49d235040faa222eab56e15",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 38,
+      "audienceRelevance": 19,
+      "judgment": "Schumer reproșează ocolirea legislativului american."
+    },
+    {
+      "index": 206,
+      "fingerprint": "dbb29f64ce88adc1ddf1edf38979dff0dfe946a6573d8cef17eb4280d73374e1",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 58,
+      "audienceRelevance": 73,
+      "judgment": "Grila auto rămâne, suprataxa depinde de localitate."
+    },
+    {
+      "index": 207,
+      "fingerprint": "b6b3161373c9605508e47ea02e4a0a5f150b39273a7d4848b6fd41f982bbfe2c",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 67,
+      "audienceRelevance": 58,
+      "judgment": "Restanțe fiscale mari, bilanț din trimestrul trei."
+    },
+    {
+      "index": 208,
+      "fingerprint": "e348f6fa186ee8b077ca02ecd70b3e1c146439cc63897eaefca0c5fcaf1f0f1a",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 41,
+      "audienceRelevance": 38,
+      "judgment": "Vot controversat pe stingerea datoriilor Eximbank."
+    },
+    {
+      "index": 209,
+      "fingerprint": "f53ecaf10648af8deed968b5ba5e4571187a4fe2610c5d2304bb3996356856ba",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 21,
+      "audienceRelevance": 36,
+      "judgment": "O patiserie pe A1 e o deschidere comercială minoră."
+    },
+    {
+      "index": 210,
+      "fingerprint": "f4af3f5864fc4a41bc8caf8cdb12f6845e7b9d83b6f8c7ce6483308ce7a41105",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 25,
+      "audienceRelevance": 44,
+      "judgment": "Material plătit despre istoria monedelor."
+    },
+    {
+      "index": 211,
+      "fingerprint": "e83581980cc509e4f12ce2b836b07673fa96862b9f7f0cf78887f3e390b5a0ba",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "candidate",
+      "positivity": 65,
+      "impact": 59,
+      "audienceRelevance": 67,
+      "judgment": "Creșterea voucherelor ar conta pentru vacanțe, verific eligibilitatea și actul."
+    },
+    {
+      "index": 212,
+      "fingerprint": "86c71f2248fa1b25cbfb7c69b01968f1665473bfdae5bb3b3b2bdc8d19c7c3fa",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 32,
+      "audienceRelevance": 54,
+      "judgment": "Previziuni PwC despre rentabilitate, fără rezultat măsurat."
+    },
+    {
+      "index": 213,
+      "fingerprint": "eb7a5d2ccddef8243f4188ce1c8f75a68bfb4a9edd8eab2e36a64027f219240a",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 42,
+      "audienceRelevance": 46,
+      "judgment": "Selecție pentru pregătirea listării, nu finanțare obținută."
+    },
+    {
+      "index": 214,
+      "fingerprint": "02d41dd1795e8c2a5409547ea93665f9b2ebcfcf3c2823b4cbb6c0d6c5ef7880",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 41,
+      "audienceRelevance": 53,
+      "judgment": "Studiu al industriei muncii temporare pe contracte vechi."
+    },
+    {
+      "index": 215,
+      "fingerprint": "66d6f6262ffa57ac34a1d624891a6d203b97047e580651a02d26a2fa06877b97",
+      "assessedAt": "2027-01-02T06:05:07.515Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 49,
+      "audienceRelevance": 43,
+      "judgment": "Comunicat partizan despre reluarea proiectului bancar."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "weekId": "2026-W53",
+  "generatedAt": "2027-01-02T09:29:46.000Z",
+  "selected": [
+    {
+      "id": "0ff2d5026bf9f8d2",
+      "title": "Cei 100 de lei cu Eugeniu Carada au câștigat concursul de bancnote comemorative din 2026",
+      "summary": "Pe bancnota albastră, lângă portretul lui Carada, se vede Sala Ghișeelor din vechiul palat al BNR. În concursul organizat de International Bank Note Society, ediția pentru colecționari a strâns de peste două ori mai multe puncte decât bancnota de pe locul doi.",
+      "category": "wins",
+      "positivity": 83,
+      "impact": 38,
+      "audienceRelevance": 65
+    },
+    {
+      "id": "8a5c0cbaaedf9562",
+      "title": "Un detectorist din Alba a revenit cu arheologii în pădurea unde a găsit două tezaure",
+      "summary": "În august, Kolozsvari Csaba a găsit în aceeași pădure două tezaure, unul cu peste 260 de monede romane. A doua zi a predat primăriei ce găsise. În decembrie s-a întors cu arheologii de la muzeul din Alba Iulia, care au mai scos la lumină câteva piese.",
+      "category": "local-heroes",
+      "positivity": 91,
+      "impact": 66,
+      "audienceRelevance": 81
+    },
+    {
+      "id": "ad068d71bc921420",
+      "title": "Cercetătorii au recuperat peste 70% din pământurile rare dintr-o probă de nămol roșu",
+      "summary": "Din prelucrarea bauxitei rămâne un nămol roșu care conține, printre altele, elemente folosite la fabricarea magneților. În laborator, cercetătorii au găsit o cale de a le separa în trei etape. Urmează să afle dacă metoda funcționează și la scară mai mare.",
+      "category": "green-stuff",
+      "positivity": 85,
+      "impact": 73,
+      "audienceRelevance": 74
+    },
+    {
+      "id": "21078c1f19a005fb",
+      "title": "La Hațeg, un pui de zimbru stă mereu lângă mama lui",
+      "summary": "Romsilva spune că puiul din rezervația din pădurea Slivuț e sănătos și curios. Îi va ține companie Romanița, care a împlinit șase luni. Rezervația a pornit în 1958 cu o singură pereche de zimbri adusă din Polonia.",
+      "category": "green-stuff",
+      "positivity": 95,
+      "impact": 60,
+      "audienceRelevance": 83
+    },
+    {
+      "id": "2f199d8561915a73",
+      "title": "Kamasi Washington vine la Cluj, la Jazz in the Park",
+      "summary": "Între 25 și 27 iunie, la Cluj-Napoca îl poți asculta și pe Marcus Miller, basistul din „Just the Two of Us”. Revine la festival alături de Lisa Fischer.",
+      "category": "quick-hits",
+      "positivity": 79,
+      "impact": 52,
+      "audienceRelevance": 85
+    },
+    {
+      "id": "1e8142a3a3d43ab9",
+      "title": "Harghita a ales 45 de preparate reprezentative, de la Angajabur la Dalauzi",
+      "summary": "După un sondaj în rândul publicului, 12 bucătari locali au ajutat la alegerea celor 34 de mâncăruri și 11 deserturi. Printre ele găsești Angajabur, o ciorbă armenească cu paste umplute, și Dalauzi, un desert cu miere și nucă.",
+      "category": "quick-hits",
+      "positivity": 91,
+      "impact": 73,
+      "audienceRelevance": 88
+    },
+    {
+      "id": "f2cc97b9361a1ee6",
+      "title": "În februarie și martie poți vedea Marte cu ochiul liber",
+      "summary": "Pe 19 februarie, Marte va fi cel mai aproape de Pământ și va străluci în constelația Leul, nu departe de Jupiter. Dacă e înnorat atunci, ai timp și în martie: planeta se va vedea la fel de bine.",
+      "category": "quick-hits",
+      "positivity": 78,
+      "impact": 48,
+      "audienceRelevance": 77
+    }
+  ],
+  "wrapperCopy": {
+    "greeting": "La mulți ani!",
+    "intro": "Ce încape pe o bancnotă de 100 de lei? Sala Ghișeelor din Palatul Vechi al BNR. De la ea ajungem la peste 260 de monede romane găsite de un detectorist din Alba.",
+    "signOff": "Să ai un an cu timp pentru ce-ți place!\nGood Brief",
+    "shortSummary": "Bancnota premiată de 100 de lei, două tezaure găsite în aceeași pădure și jazz la Cluj cu Kamasi Washington."
+  }
+}

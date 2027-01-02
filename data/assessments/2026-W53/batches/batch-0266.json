@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 266,
+      "fingerprint": "c4b5084665178ee4fe815f5ead1f7b89b1be72a57e7e591cbb09d53881043553",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 58,
+      "audienceRelevance": 44,
+      "judgment": "Trei morți la intrarea în adăpostul din Șostka."
+    },
+    {
+      "index": 267,
+      "fingerprint": "d7efe76edf9bbe24ab192e9dd86d6777e19c752f1d035df206fafce431fd6c48",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 24,
+      "audienceRelevance": 44,
+      "judgment": "Reîntâlnirea cu Boloni ține de gala unei vedete."
+    },
+    {
+      "index": 268,
+      "fingerprint": "0e979ce39d0a08e5d18771adb543366eaa54640f5ce154b10a9d84c317d2dc35",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 18,
+      "audienceRelevance": 32,
+      "judgment": "Replica insultătoare a deputatului amplifică polemica."
+    },
+    {
+      "index": 269,
+      "fingerprint": "867be766773b1defbc222388dd1833bdd6905eddad01eda90e06650f98e024ce",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 1,
+      "audienceRelevance": 7,
+      "judgment": "Predicții zodiacale neverificabile și expirate."
+    },
+    {
+      "index": 270,
+      "fingerprint": "98a073f49c07db2d7034d835aa641b20b1c3a3aa70ca531c200c651640cc86d2",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 49,
+      "audienceRelevance": 62,
+      "judgment": "Diplomatul rus întreține disputa despre NATO."
+    },
+    {
+      "index": 271,
+      "fingerprint": "abb95c3f5a13813e9f102b6d16a9eaaaf7fecebf6d608d6b9349f032f5ed6c0b",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 35,
+      "audienceRelevance": 49,
+      "judgment": "Teleconferința despre gripă nu indică resurse noi."
+    },
+    {
+      "index": 272,
+      "fingerprint": "5c25a3597df3a58ab2e2090d5d8ff7a7fa30732f6298fe3a01a48e0a33e143d9",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 66,
+      "audienceRelevance": 52,
+      "judgment": "Avertizare ucraineană privind un atac masiv."
+    },
+    {
+      "index": 273,
+      "fingerprint": "45e577117516bfdd84fb1bc20d2aaed5d57fb654c9d55fb3761461a2d3b345a5",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "candidate",
+      "positivity": 74,
+      "impact": 51,
+      "audienceRelevance": 64,
+      "judgment": "Osul denisovan oferă detalii anatomice inedite pentru rubrica scurtă."
+    },
+    {
+      "index": 274,
+      "fingerprint": "d7efee61d4b9c297131f86f1d96fc68b0684d69712c55aeba8fb022cfe93a035",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 42,
+      "audienceRelevance": 45,
+      "judgment": "Regulile pirotehnice vin prea târziu pentru Revelion."
+    },
+    {
+      "index": 275,
+      "fingerprint": "63dec6e3359722c89e02da816bfa53812b4ebcb4353e86d9400fce0452997abe",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 29,
+      "audienceRelevance": 32,
+      "judgment": "Disponibilitate consulară standard în context de criză."
+    },
+    {
+      "index": 276,
+      "fingerprint": "73d7e3c6c2f180605f5250ecc56af5176ee57f0cd800c29e40385fca931a3afc",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 52,
+      "audienceRelevance": 43,
+      "judgment": "Ancheta unui posibil omor în familie."
+    },
+    {
+      "index": 277,
+      "fingerprint": "8880401fb981d2428189a4e5ccd0733bf104e7842ca012a2fa80b3a842f909e0",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 68,
+      "audienceRelevance": 55,
+      "judgment": "Alocări disparate din rezervă, accent pe armament."
+    },
+    {
+      "index": 278,
+      "fingerprint": "8ab8fa2211392623076e9624db6668f1f18d3bfefa5588208384685112294d86",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 42,
+      "audienceRelevance": 36,
+      "judgment": "Dublu deces violent în Berceni, fără soluție preventivă."
+    },
+    {
+      "index": 279,
+      "fingerprint": "9d2bd79234a8df88b6b425e3f80c850fa06b9ac4966c8a39528515d24bf150fe",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 76,
+      "audienceRelevance": 46,
+      "judgment": "Schimb de prizonieri anticipat, lipsește confirmarea întoarcerii."
+    },
+    {
+      "index": 280,
+      "fingerprint": "4ba5255ada784eabaecfc5aa4ac05c133456bf9111d9fa61161e85048a0a5c7b",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 42,
+      "audienceRelevance": 39,
+      "judgment": "Agenda guvernului precedă deciziile de finanțare."
+    },
+    {
+      "index": 281,
+      "fingerprint": "1bca0892113b6ea7f6fd1f6093cef30e9d7b9dc9ceb16d57d41c5fe554ff016d",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 31,
+      "audienceRelevance": 55,
+      "judgment": "Bloggerul recomandă Harghita după distincția deja obținută."
+    },
+    {
+      "index": 282,
+      "fingerprint": "29f27887afb0a97919b447595f0964e0b242f8a437d8c40c948924f3edf9d173",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "candidate",
+      "positivity": 76,
+      "impact": 75,
+      "audienceRelevance": 81,
+      "judgment": "Control public al transporturilor de pietriș, verific dacă proiectul a avansat."
+    },
+    {
+      "index": 283,
+      "fingerprint": "ecc82c3fabe92a6e8704dc9231bc75092606aab53217661f43b46b6f7b67be68",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "candidate",
+      "positivity": 64,
+      "impact": 72,
+      "audienceRelevance": 84,
+      "judgment": "Compararea costurilor curentului ar deveni mai simplă, ordin încă în dezbatere."
+    },
+    {
+      "index": 284,
+      "fingerprint": "ebe6f290e144897a2f011df76477117a8cd14b75839b1af34bc04ac1ae6b1896",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 31,
+      "impact": 37,
+      "audienceRelevance": 29,
+      "judgment": "Solicitarea Comisiei de reținere nu încheie criza."
+    },
+    {
+      "index": 285,
+      "fingerprint": "e2cf0932b3e91d8564fcb222022540765e04a137ca0bd91bb7954da040c0ca92",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 58,
+      "audienceRelevance": 44,
+      "judgment": "Locuințele scumpe împing londonezii spre alte regiuni."
+    },
+    {
+      "index": 286,
+      "fingerprint": "259a4575b7353400fc65910867046eac939798e82adeb29829060b06998ea3ce",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 30,
+      "audienceRelevance": 47,
+      "judgment": "Recomandări sponsorizate despre finanțarea PFA."
+    },
+    {
+      "index": 287,
+      "fingerprint": "4df3023aefcff5033262e660abc722306ab31f7f8165beb6188033de451c9bc2",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 29,
+      "audienceRelevance": 39,
+      "judgment": "Primăria doar explorează dispersarea târgului viitor."
+    },
+    {
+      "index": 288,
+      "fingerprint": "cb0065e3dc306f9875bb991e504b2b01612cf0629086b92c6764f502c7846d82",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 29,
+      "audienceRelevance": 34,
+      "judgment": "Absența solicitărilor consulare nu exclude pericolul."
+    },
+    {
+      "index": 289,
+      "fingerprint": "6bf4c4ffeabd3db0adad318e4e7497ec63a26b3687c71342d8263fa11eaec3c5",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 28,
+      "audienceRelevance": 19,
+      "judgment": "Contestarea acuzațiilor de ilegalitate nu dezamorsează conflictul."
+    },
+    {
+      "index": 290,
+      "fingerprint": "b6f69b88a21b06f82c3b0b2dc884d05bb62e9b716d319ef4f686f6a53de848e9",
+      "assessedAt": "2027-01-02T06:05:54.220Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 50,
+      "audienceRelevance": 43,
+      "judgment": "Explicația tehnică a incursiunii finlandeze rămâne unilaterală."
+    }
+  ]
+}

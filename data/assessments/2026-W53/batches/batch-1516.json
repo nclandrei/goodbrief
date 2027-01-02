@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1516,
+      "fingerprint": "470f1f6bbc668c3bacb8d69f127100b3461fd229caf3852992b7495a09eb9adf",
+      "assessedAt": "2027-01-02T06:22:05.356Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 29,
+      "audienceRelevance": 29,
+      "judgment": "Extinderea Popeyes e anunț comercial despre restaurantele proprii."
+    },
+    {
+      "index": 1517,
+      "fingerprint": "8d401d8a3f73989cd22fc55380b8e72248fc2da12747c9e854b87ff6be2f65af",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 40,
+      "audienceRelevance": 40,
+      "judgment": "Statutul special pentru pensionarii comercianți a fost numai depus."
+    },
+    {
+      "index": 1518,
+      "fingerprint": "edf2ac135c7ab036146fbd0cc9388ede6980a11b2ee8944e1990dbca7018dd20",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 45,
+      "audienceRelevance": 80,
+      "judgment": "Controlul temperaturii e util iarna, însă recomandările de economie sunt generale."
+    },
+    {
+      "index": 1519,
+      "fingerprint": "35dc800642a3316086212b5bba1bdb258edc1897776e385f51749c8afbcec136",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 68,
+      "audienceRelevance": 39,
+      "judgment": "Exploziile iraniene însoțesc informații incerte despre o tentativă de asasinat."
+    },
+    {
+      "index": 1520,
+      "fingerprint": "233e52bbdadab0b1ae96db96fa8b9eaa58fbc4779b299ecc4bf6d0d4d3def2c1",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 39,
+      "audienceRelevance": 28,
+      "judgment": "Alternativa funerară californiană nu are aplicare locală sau bilanț ecologic demonstrat aici."
+    },
+    {
+      "index": 1521,
+      "fingerprint": "7d9004e9504a6765325ce88476ed560a49379a685031c6b9821801db783d6482",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 67,
+      "audienceRelevance": 52,
+      "judgment": "Reluarea alertelor la Kiev marchează finalul scurtei pauze."
+    },
+    {
+      "index": 1522,
+      "fingerprint": "4b4bd15a34bf0455536503da2fd859b913f7a45a188071d7533b0a39a17008db",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 23,
+      "audienceRelevance": 36,
+      "judgment": "A treia prezentare Grammy a artistei e noutate de divertisment extern."
+    },
+    {
+      "index": 1523,
+      "fingerprint": "c4013cf6c9aefa552efcf19a33ceacc1e8f26f931000b3a0fde8bc39b2b3e697",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 23,
+      "audienceRelevance": 36,
+      "judgment": "Vicepremierul adaugă un mesaj festiv seriei despre aderare."
+    },
+    {
+      "index": 1524,
+      "fingerprint": "45ec207aeffe3aa68e3ee4297bc3a6386419554f4b146d7e9d9b3051e5c0e370",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 50,
+      "audienceRelevance": 54,
+      "judgment": "Compromiterea datelor clienților a întrerupt activitatea farmaciilor afectate."
+    },
+    {
+      "index": 1525,
+      "fingerprint": "41400ac964ee96e170839e36becde139e240be9cb5164e03f510eed5216bf63e",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "candidate",
+      "positivity": 85,
+      "impact": 76,
+      "audienceRelevance": 75,
+      "judgment": "Misiunea maramureșeană are acum rezultat confirmat după 27 de ore; trebuie menționată și rănirea salvatorului."
+    },
+    {
+      "index": 1526,
+      "fingerprint": "0b7b8d0da23a041c0e4100bacefa64a3820d3674008765bf101bce68f692fda0",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 44,
+      "audienceRelevance": 24,
+      "judgment": "Apelul opoziției venezuelene nu stabilește calendarul alegerilor cerute."
+    },
+    {
+      "index": 1527,
+      "fingerprint": "9fb6727f1ceef408b90e218c1b6601598b50f967dd83eaaed01309e0a8881354",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 2,
+      "audienceRelevance": 6,
+      "judgment": "Conflictele sentimentale prezise zodiilor nu sunt actualitate verificabilă."
+    },
+    {
+      "index": 1528,
+      "fingerprint": "f77f8b85d20018dd4bdecd6c163a54c382c5b0c5f618c437bb32dd5575240066",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 51,
+      "audienceRelevance": 19,
+      "judgment": "Ofensiva columbiană se măsoară în victime ale bombardamentului."
+    },
+    {
+      "index": 1529,
+      "fingerprint": "46073d462b9f12d7a0e1a4f5b323d93d72a6be343df4fc76bae5b3484c690e97",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 30,
+      "audienceRelevance": 19,
+      "judgment": "Castro cere unitate fără soluție concretă crizei cubaneze."
+    },
+    {
+      "index": 1530,
+      "fingerprint": "cfc9aaf288589ef3a4165bd1bbc6bb1da81b6693db14a37df56f763068ba0bf4",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 47,
+      "audienceRelevance": 28,
+      "judgment": "Retragerea diplomaților britanici indică degradarea securității la Teheran."
+    },
+    {
+      "index": 1531,
+      "fingerprint": "adf16ddd221f156811892d449913fcef1bc4939114308b26ea983677ef08053e",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 33,
+      "audienceRelevance": 34,
+      "judgment": "Agresiunea migrantului la Tecuci a necesitat îngrijiri spitalicești."
+    },
+    {
+      "index": 1532,
+      "fingerprint": "c34f63f45c93f04366ba136da4860c297c019a8cf900813ed4c731bc81019b50",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 59,
+      "audienceRelevance": 49,
+      "judgment": "Protecția minorilor față de chatboți este reglementată doar în statul New York."
+    },
+    {
+      "index": 1533,
+      "fingerprint": "099ea97cacfbbb32fa243d8b42000f78c39eacd75eb05a195495fa41ae7256a0",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 28,
+      "audienceRelevance": 41,
+      "judgment": "Intervenția UDMR amintește contribuții istorice la integrare."
+    },
+    {
+      "index": 1534,
+      "fingerprint": "2d5a12ee3c335e40a513fef85ca0adccb655a8be5f095dd383007e0877ee19b8",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 13,
+      "audienceRelevance": 24,
+      "judgment": "Chifteaua gigantică din Michigan e o glumă festivă locală."
+    },
+    {
+      "index": 1535,
+      "fingerprint": "f334e286d2a40b2ea47389260dfef6d69ec901124fd6c85459be87d30639a60f",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 47,
+      "audienceRelevance": 29,
+      "judgment": "Mai puține traversări ale Canalului nu indică singure migranți mai protejați."
+    },
+    {
+      "index": 1536,
+      "fingerprint": "20f1cb137a71047cf67a8fa6a06b58da9c0f6cde73032004700b5a38a784c467",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 17,
+      "audienceRelevance": 22,
+      "judgment": "Ceremonia budistă de renaștere e curiozitate religioasă îndepărtată."
+    },
+    {
+      "index": 1537,
+      "fingerprint": "6ddab1465b17fff81b47228e23a5313395736bf4502b87c51c5b16e54374bdab",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 56,
+      "audienceRelevance": 63,
+      "judgment": "Clienții Animax riscă fraude după incidentul furnizorului extern."
+    },
+    {
+      "index": 1538,
+      "fingerprint": "3cbc3373f30e6fa6fe7e31663d3c84d4bd54daed25ae09867751392a940e49cb",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 46,
+      "audienceRelevance": 44,
+      "judgment": "Breșa Michelin poate perturba serviciile grupului industrial."
+    },
+    {
+      "index": 1539,
+      "fingerprint": "29cdd6decce0d518e5261a182ccb5ee0e742b1316ddf141a30afd9e4518b47cb",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 37,
+      "audienceRelevance": 29,
+      "judgment": "Manifestația de pe Galata are estimări contradictorii ale participării."
+    },
+    {
+      "index": 1540,
+      "fingerprint": "17988fc9dc4d7a6e43ccc21dbc587326b8da318a587c36b7418e4814a9589378",
+      "assessedAt": "2027-01-02T06:22:05.357Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 32,
+      "audienceRelevance": 63,
+      "judgment": "Presa din 1927 oferă analogii interesante, predominant despre nemulțumiri persistente."
+    }
+  ]
+}

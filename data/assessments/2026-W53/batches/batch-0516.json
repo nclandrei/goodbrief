@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 516,
+      "fingerprint": "816ef2bb38ddf358d5145af186f9bc65887b25ee1d5d91875976a95658faf512",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 38,
+      "audienceRelevance": 78,
+      "judgment": "Mediile Vola din anii trecuți nu promit aceleași tarife pe rute comparabile acum."
+    },
+    {
+      "index": 517,
+      "fingerprint": "a580b286607ff61501d72e705daa1c7f306be2a9d801ffb3911da192205e1292",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 54,
+      "audienceRelevance": 45,
+      "judgment": "Recordul de subscrieri Fidelis privește o ofertă deja închisă."
+    },
+    {
+      "index": 518,
+      "fingerprint": "82ca41f3050d837daabf9d887df963fbdae8c6daccbc9dad171b84b6a8282953",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 25,
+      "audienceRelevance": 22,
+      "judgment": "Mutarea sediilor Michelin schimbă adresa birourilor, fără investiție productivă nouă."
+    },
+    {
+      "index": 519,
+      "fingerprint": "b6b42162538b84a7eb17b639f3988ce7f11a31ebab34d8f6e42e50b5e94ce5ee",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 51,
+      "audienceRelevance": 63,
+      "judgment": "Lista contabilului ajută firmele să respecte termene, dar nu aduce simplificări."
+    },
+    {
+      "index": 520,
+      "fingerprint": "76218a202cb302cbc4d52495efd3cd39ff633d3441ba20a2c6200c15cc2a8bd2",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 76,
+      "audienceRelevance": 58,
+      "judgment": "Calendarele diferite pentru pensii și alocații dau o veste mixtă de indexare."
+    },
+    {
+      "index": 521,
+      "fingerprint": "bb3c9b5c200d0d095913a0cd12af40ab3d5dbba60973f4f64f6c1c67e64fcb9b",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 73,
+      "audienceRelevance": 88,
+      "judgment": "Furtul datelor Carrefour rămâne grav chiar dacă parolele au fost cruțate."
+    },
+    {
+      "index": 522,
+      "fingerprint": "c28f3fba3de4c761f737537853d3f478fccfd2851c21b87c0d0788333355c784",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 25,
+      "impact": 55,
+      "audienceRelevance": 49,
+      "judgment": "Prognozele de creștere coexistă cu deteriorarea dominantă a climatului investițional."
+    },
+    {
+      "index": 523,
+      "fingerprint": "689181b57ffa41929e268be2522b6b7d09a00b3626a41d2cadfb10fee1dd2566",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "candidate",
+      "positivity": 71,
+      "impact": 66,
+      "audienceRelevance": 64,
+      "judgment": "Practicile testate pentru incluziunea elevilor autiști merită căutate în raportul OCDE."
+    },
+    {
+      "index": 524,
+      "fingerprint": "10472090af7437bcb36c655feaff5c8631baad76cf41f31e266a97a8981fe7c6",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 44,
+      "audienceRelevance": 66,
+      "judgment": "Apelul lui Kopacz pentru empatie nu descrie o facultate care a schimbat pregătirea."
+    },
+    {
+      "index": 525,
+      "fingerprint": "da27f67585ff6ddab539a172d2f458a707378e7be44461a0bf1c276a0347308e",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 46,
+      "audienceRelevance": 45,
+      "judgment": "Naveta între școli rămâne o povară fără reglementarea cerută de profesor."
+    },
+    {
+      "index": 526,
+      "fingerprint": "2cce188e301819334dabb51bc963e30d0839282bfd55166e87e85e8e72ecf08b",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 61,
+      "audienceRelevance": 51,
+      "judgment": "Amploarea cursurilor de robotică atrage, însă bilanțul plătit amestecă înscrieri și spectacol."
+    },
+    {
+      "index": 527,
+      "fingerprint": "bed602ef6b8de101233f311847d8bdad651b3837d1fe7e6889c128dc5f2577f8",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 39,
+      "audienceRelevance": 32,
+      "judgment": "Predicția despre înlocuirea profesorilor cu bone exprimă frustrare sindicală."
+    },
+    {
+      "index": 528,
+      "fingerprint": "3b0dc251c4df743827e50058f2f2b2397a3f19897dc9f5470f06b803e7f77d0c",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 32,
+      "audienceRelevance": 50,
+      "judgment": "Comitetul pentru Frankfurt 2028 încă nu a pus cărți românești în mâinile cititorilor."
+    },
+    {
+      "index": 529,
+      "fingerprint": "b9e67d824fd06cf7160263bdb817a33eaa51983a96b577bf1e0ce2b9203e05b0",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 48,
+      "audienceRelevance": 62,
+      "judgment": "Datele de consum de la festivaluri semnalează riscuri fără soluții prezentate."
+    },
+    {
+      "index": 530,
+      "fingerprint": "dbee90c8adc8fe5819b6303806f3151867013de17b30613b4fd790883b18e351",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 40,
+      "impact": 34,
+      "audienceRelevance": 53,
+      "judgment": "Structura de vârstă a muncii temporare nu indică îmbunătățirea angajării tinerilor."
+    },
+    {
+      "index": 531,
+      "fingerprint": "1c347d1c39ceefd4cafcc9e1b1157366571625de0f72722cdb4fb0ca14766921",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 27,
+      "audienceRelevance": 21,
+      "judgment": "Inspecțiile pentru grade au relevanță administrativă restrânsă la profesorii bucureșteni."
+    },
+    {
+      "index": 532,
+      "fingerprint": "ec6e9b2992ab451d70f7141718ed434a9b6e769de2329e05c12675ed86721900",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 46,
+      "audienceRelevance": 56,
+      "judgment": "Prima carte ar încuraja lectura, dar declarația televizată nu confirmă lansarea."
+    },
+    {
+      "index": 533,
+      "fingerprint": "2631b6175aca5b929bd938d8275e5c3aad3bf6266ad9421c4bb890ede8ddf5a0",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 41,
+      "audienceRelevance": 48,
+      "judgment": "Trei clase într-o sală oferă un portret uman, centrat aici pe dificultatea predării."
+    },
+    {
+      "index": 534,
+      "fingerprint": "d70dc41bc20fa291a6d6686f46e3427ed91b4a3bf9776a811b4a838bf2327e2a",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 36,
+      "audienceRelevance": 44,
+      "judgment": "Argumentul pentru salarii didactice decente nu e însoțit de o majorare."
+    },
+    {
+      "index": 535,
+      "fingerprint": "d57c38b085a141a90d35f302081f661c61753b1b9346ab5b42689e205a1d3ea1",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 21,
+      "audienceRelevance": 47,
+      "judgment": "Retrospectiva telefonului Samsung e o recenzie pentru cumpărători de vârf."
+    },
+    {
+      "index": 536,
+      "fingerprint": "076db30bbdd08e6ff92f63513232dc7907fc155f2c2e32102377af76eb2b06f5",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 44,
+      "audienceRelevance": 60,
+      "judgment": "Creșterea numărului de clienți online măsoară consumul, fără un câștig clar pentru ei."
+    },
+    {
+      "index": 537,
+      "fingerprint": "0db30939b0a561b143925753f3c16f91f3844ec4acbaa09128007010e0e63133",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 46,
+      "audienceRelevance": 60,
+      "judgment": "Lista rundelor de investiții recapitulează finanțări diferite deja anunțate în cursul anului."
+    },
+    {
+      "index": 538,
+      "fingerprint": "4d36d435ab776b8d79df4d32f6731890d6593d9f045bbd4e0507cfb8b4609ddd",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 35,
+      "audienceRelevance": 57,
+      "judgment": "Indiciile audio fac povestea hackathonului captivantă, dar utilitatea după concurs rămâne neclară."
+    },
+    {
+      "index": 539,
+      "fingerprint": "085029867ab2b30471f5cab0f7f88f48a15ff8e4702aff187e72ceb8eee88549",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 18,
+      "audienceRelevance": 32,
+      "judgment": "Interviul Global Payments promovează serviciile companiei pentru comercianți."
+    },
+    {
+      "index": 540,
+      "fingerprint": "a84d18534ba94ef944ea9ec436c5892359b51d8d77f2d5278d4d5e85c9e96b31",
+      "assessedAt": "2027-01-02T06:09:20.350Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 46,
+      "audienceRelevance": 57,
+      "judgment": "Planurile companiilor nou intrate în IT nu echivalează cu locuri de muncă create."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1091,
+      "fingerprint": "a66d18e51bba0eb082157a7a161c0242f770ed5c16e4b729beb50e6d6a53065f",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 59,
+      "audienceRelevance": 31,
+      "judgment": "Reorientarea comerțului canadian spre China reflectă tensiunile cu SUA."
+    },
+    {
+      "index": 1092,
+      "fingerprint": "c56efc3335e7f077b16822665f799141a05f8c2997c58d94c06e8e7d769cfce3",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 70,
+      "audienceRelevance": 36,
+      "judgment": "Scenariul invadării Taiwanului evidențiază riscuri strategice crescute."
+    },
+    {
+      "index": 1093,
+      "fingerprint": "a4d1164c7832b27f0921f7103af8e1de1a39c16ecd9dac0644084b38f6ae7f9a",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 26,
+      "audienceRelevance": 31,
+      "judgment": "Datele INFP localizează seismul resimțit lângă Brăila."
+    },
+    {
+      "index": 1094,
+      "fingerprint": "33c03ea1c9ba5984847678cec173cfec93b5951cbe9a20c787cd9b42669c2dde",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 64,
+      "audienceRelevance": 23,
+      "judgment": "Evacuările turiștilor nu încheie căutările sub zăpada din Gurez."
+    },
+    {
+      "index": 1095,
+      "fingerprint": "5f37778082180fec605ca3013022cb41609927ce473e06ba1ecaffb4cc4cb30c",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 68,
+      "audienceRelevance": 60,
+      "judgment": "Barilul european mai scump reflectă incertitudinea militară din Orient."
+    },
+    {
+      "index": 1096,
+      "fingerprint": "9690ae9d4a0eea3197bfb6211e437741f63d0e67d1f446782517bca606f1bafa",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 74,
+      "audienceRelevance": 76,
+      "judgment": "Analiza securității României inventariază amenințări pentru anul următor."
+    },
+    {
+      "index": 1097,
+      "fingerprint": "201cced558e58b8d1592273f3b64d7d6b8fe6a0ded3e945f0a66b0724d9f74b3",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 60,
+      "audienceRelevance": 48,
+      "judgment": "Inflația de două cifre domină bilanțul economic moldovean."
+    },
+    {
+      "index": 1098,
+      "fingerprint": "03b5bc13c5cdc00354272553cbaec61e45fcdc868f866352625758d6db94adb6",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 70,
+      "impact": 71,
+      "audienceRelevance": 76,
+      "judgment": "Comparația cu Bulgaria e pertinentă, dar fișa UE oferă indicatori locali mai clari."
+    },
+    {
+      "index": 1099,
+      "fingerprint": "cea41f021fb23a7889a26eb1e23da91e7b0f538f8688055652e74b6c31ec8936",
+      "assessedAt": "2027-01-02T06:16:39.730Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 41,
+      "audienceRelevance": 45,
+      "judgment": "Percepția violenței în spațiul public accentuează conflictul din jurul plângerilor."
+    },
+    {
+      "index": 1100,
+      "fingerprint": "a6a5ee4c833887514434f3175fa387037a4b1f2287ed945454809ec3af46314d",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 25,
+      "audienceRelevance": 46,
+      "judgment": "Afirmația absolută despre poftă simplifică excesiv comportamentul alimentar."
+    },
+    {
+      "index": 1101,
+      "fingerprint": "8c9b4a5314b135440a5a1c95819f509a2fb14f1f387429a05dc54d3bebacc2a7",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 78,
+      "audienceRelevance": 81,
+      "judgment": "A treia săptămână de creștere a gripei confirmă alarma sanitară."
+    },
+    {
+      "index": 1102,
+      "fingerprint": "a4d4f64b1e60a1f7f08b988c3c2e4428695172757b7cbbf1c6abe793f2dd1397",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 46,
+      "audienceRelevance": 47,
+      "judgment": "Preluarea tehnologiei smart grid nu arată rețele efectiv modernizate."
+    },
+    {
+      "index": 1103,
+      "fingerprint": "0869c0dc134d0cf87ed8998f0ea36a9d9f766c9e052c4b7f0fa6ce27938fa406",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 29,
+      "audienceRelevance": 44,
+      "judgment": "Reiterarea ambițiilor europene prezidențiale nu adaugă un rezultat măsurabil."
+    },
+    {
+      "index": 1104,
+      "fingerprint": "bc7d484e99dd0cb0c9361236a3370e5b378d10ae02ef280caa36e1d8f09097ec",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 12,
+      "audienceRelevance": 24,
+      "judgment": "Vita Wellington e sugestie de meniu pentru o ocazie trecută."
+    },
+    {
+      "index": 1105,
+      "fingerprint": "ad06572c5cef578ba426ebab621e4b449e5e3f994599359f987151aaec430c48",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 1,
+      "impact": 52,
+      "audienceRelevance": 47,
+      "judgment": "Reacția comunității rome descrie șocul unei crime împotriva unui copil."
+    },
+    {
+      "index": 1106,
+      "fingerprint": "a45d3486a6f2099c99665f0f415fa15b965ef330e52ef9d1be92c771b8ece5c1",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 23,
+      "audienceRelevance": 23,
+      "judgment": "Programele speciale ale mallurilor se termină înaintea newsletterului."
+    },
+    {
+      "index": 1107,
+      "fingerprint": "8aea5c14403300fa28a4370543b922681e3f480e2108a572d61ce6537c02dfca",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 34,
+      "audienceRelevance": 27,
+      "judgment": "Amenințarea adolescentului din Giurgiu a declanșat o anchetă penală."
+    },
+    {
+      "index": 1108,
+      "fingerprint": "92b90adc28406d57554e9897ce8288a5148ad991dd19363ea79877823ba573d0",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 37,
+      "audienceRelevance": 31,
+      "judgment": "Curajul portarului nu schimbă deznodământul tragic al accidentului nautic."
+    },
+    {
+      "index": 1109,
+      "fingerprint": "47780acc8bc7567d8d4a8a20dc4fd299a99e9c7d8196c3b0c398108188e1ac98",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 15,
+      "audienceRelevance": 32,
+      "judgment": "Prognoza populară cu foi de ceapă repetă o tradiție rurală."
+    },
+    {
+      "index": 1110,
+      "fingerprint": "3eeb6647bbb3f2b4acefbf5aafefa4fd751a8bc7f17e6770fd08ce14a5190282",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 9,
+      "audienceRelevance": 21,
+      "judgment": "Meniul prosperității se bazează pe credințe de Anul Nou."
+    },
+    {
+      "index": 1111,
+      "fingerprint": "5716f24b1603e5bb0e13dd9b482e4f9b0d34d68bc1281b44643bbdc2f4e2988b",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 79,
+      "audienceRelevance": 75,
+      "judgment": "Recordurile eoliene și solare coexistă cu electricitate europeană foarte scumpă."
+    },
+    {
+      "index": 1112,
+      "fingerprint": "356fed328e2add01c8ad9f9eddb099bfc2aa168069323f0b5663ef876c1617e5",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 8,
+      "audienceRelevance": 17,
+      "judgment": "Simbolistica peștelui și a creveților e divertisment culinar sezonier."
+    },
+    {
+      "index": 1113,
+      "fingerprint": "a1d992927d560190280d1d3443f0a40148bb31b56d011eadb775187cdb5aa2a0",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 45,
+      "audienceRelevance": 40,
+      "judgment": "Infecțiile COVID raportate în Sibiu sunt în ascensiune."
+    },
+    {
+      "index": 1114,
+      "fingerprint": "10788cc80f1d358f6a125ee76f50801167e269fe70780dadcd896205263649e8",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 67,
+      "impact": 18,
+      "audienceRelevance": 34,
+      "judgment": "Recordurile Guinness neobișnuite oferă spectacol fără miză comunitară evidentă."
+    },
+    {
+      "index": 1115,
+      "fingerprint": "a6ccaa5def821808b5c9db653843c82c5b0b1d99e7c209dc6f329ac40121e53b",
+      "assessedAt": "2027-01-02T06:16:39.731Z",
+      "decision": "reject",
+      "positivity": 59,
+      "impact": 44,
+      "audienceRelevance": 41,
+      "judgment": "Vânzarea fără autorizație pentru pensionari e doar inițiativă parlamentară."
+    }
+  ]
+}

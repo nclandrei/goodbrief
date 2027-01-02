@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 116,
+      "fingerprint": "2f377ab799b4e61983b05996fd5574842e1264eed699a2602f35a9ee6f67864d",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 68,
+      "audienceRelevance": 77,
+      "judgment": "SVR amenință viitoarele amplasamente radar."
+    },
+    {
+      "index": 117,
+      "fingerprint": "62832ca4f8e8ae6f8c24f0719bd32e2b5ac36481cec98854db199dacd010263a",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 45,
+      "audienceRelevance": 24,
+      "judgment": "Dispută la Washington privind consultarea Congresului."
+    },
+    {
+      "index": 118,
+      "fingerprint": "214328ec75b4b0d3823a808df0d231b977f0fa7221761e082d79d6d1ef4cc2e2",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 62,
+      "audienceRelevance": 74,
+      "judgment": "Avertisment medical despre îmbolnăvirile de sărbători."
+    },
+    {
+      "index": 119,
+      "fingerprint": "ccb5868c4bc824c0f1c0a3f92d30016d61f71fdb8b9fc5b8509a41aa8b525494",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 35,
+      "impact": 27,
+      "audienceRelevance": 24,
+      "judgment": "Prevenția de la Ruginoasa privea ziua de 31."
+    },
+    {
+      "index": 120,
+      "fingerprint": "26dbed44a8e6a08e0cd6066a3fa7e81db2aba517f402acedb30282fa676c6997",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 47,
+      "audienceRelevance": 55,
+      "judgment": "Comparația italiană pe 15 ani nu arată accesibilitatea actuală."
+    },
+    {
+      "index": 121,
+      "fingerprint": "c634bf18fadfc5a04a467effb0fd0c20329294367432950f7e40e87ad1791f5f",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 48,
+      "audienceRelevance": 41,
+      "judgment": "Distribuirea pensiilor depinde de programul poștei."
+    },
+    {
+      "index": 122,
+      "fingerprint": "cae49c1e3dc592b62885e8fd2ce612cd2e2275ae0b63f7273e252e1c6b070a3f",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 49,
+      "audienceRelevance": 47,
+      "judgment": "Imagini cu pietoni răniți pe trecere."
+    },
+    {
+      "index": 123,
+      "fingerprint": "de857c801a20f48b1af0c1212d8879e3a1037464901074def698a8e91b2f7a99",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 51,
+      "audienceRelevance": 49,
+      "judgment": "Riscuri bugetare proiectate peste mai multe scrutinuri."
+    },
+    {
+      "index": 124,
+      "fingerprint": "6da1ad879095ac074838aebe265a52c487a5d4d4bd53c00f14d1eebf17e288dd",
+      "assessedAt": "2027-01-02T06:04:18.081Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 30,
+      "audienceRelevance": 34,
+      "judgment": "La Zalău lipsesc avizele, nu e o inițiativă ecologică."
+    },
+    {
+      "index": 125,
+      "fingerprint": "7198708134da3c2570cfa57dd2f6df4cea034df674fb5e53783cdf0508e5113e",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 6,
+      "audienceRelevance": 13,
+      "judgment": "Plata pariului cu camionul e o glumă privată."
+    },
+    {
+      "index": 126,
+      "fingerprint": "e20d5048b6821ec554929d371ab29fa50959782e12f068059e679130db90ff0a",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 22,
+      "audienceRelevance": 24,
+      "judgment": "Disputa succesorală spaniolă pleacă de la insulte."
+    },
+    {
+      "index": 127,
+      "fingerprint": "151e0b33c64189478bc5e09e9fca92ce6b867eb44abb8c770e91322bea6643c3",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 85,
+      "audienceRelevance": 69,
+      "judgment": "Aceleași tranșe PNRR, rotunjite la 4,2 miliarde."
+    },
+    {
+      "index": 128,
+      "fingerprint": "e2852487050c05759bd292d13d27190491d61640880a692662c65953013c6e6f",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 31,
+      "audienceRelevance": 47,
+      "judgment": "Adaptarea nasului la climă e curiozitate fără noutate datată."
+    },
+    {
+      "index": 129,
+      "fingerprint": "c1c8336723a599accdb85f0c4d4e9ca41c4a257e189ee8a52cedd320dbf27022",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 76,
+      "audienceRelevance": 50,
+      "judgment": "Risc letal la Ford, chiar dacă marca recheamă mașinile."
+    },
+    {
+      "index": 130,
+      "fingerprint": "045774349673fff65943c7911a74ea397de7cf04c337b54960331d4a8788c900",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 57,
+      "audienceRelevance": 51,
+      "judgment": "Acuzații de partid în dosarul Eximbank."
+    },
+    {
+      "index": 131,
+      "fingerprint": "28fef8bd7a7fa0fc7a3c03700f6f3e0ab16a74513ed45a4d50460d6a7196243f",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 22,
+      "audienceRelevance": 38,
+      "judgment": "Ghidul Laponiei pentru 2026 și-a depășit sezonul."
+    },
+    {
+      "index": 132,
+      "fingerprint": "85f13c72763a5d6661157335fe9117d7c509ae387c0a1fd2f2c2d570950bedbb",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 10,
+      "audienceRelevance": 15,
+      "judgment": "Promovare de serial pentru o seară trecută."
+    },
+    {
+      "index": 133,
+      "fingerprint": "e8267137f0bee66abb7e4402630bf535aa676940e2838cfb8372f8fc0a11506b",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 33,
+      "audienceRelevance": 46,
+      "judgment": "Prezentare turistică a târgului deja deschis din Craiova."
+    },
+    {
+      "index": 134,
+      "fingerprint": "07655ce1e4cb574cf935ac4d2d4a7772ba22a0e29bdb1ad9246a3d8d21f7bfda",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 56,
+      "audienceRelevance": 22,
+      "judgment": "Armata cubaneză anunță pregătiri de luptă."
+    },
+    {
+      "index": 135,
+      "fingerprint": "1dec4ce97fbae976cf05397123747891e77627b9dd90578c42754ae1ef6e7eef",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 16,
+      "audienceRelevance": 46,
+      "judgment": "Rețeta cu portocale nu aduce o veste actuală."
+    },
+    {
+      "index": 136,
+      "fingerprint": "b1478bea368b275e595e3a9a7d2f687eafaab93beee9d5c7424f620c8343188b",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 32,
+      "audienceRelevance": 43,
+      "judgment": "Prognoza de Revelion e depășită pentru luni."
+    },
+    {
+      "index": 137,
+      "fingerprint": "8d4fc56fec301689e2534e00a260818872c082f612d248cd058b03487e49e4e4",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 36,
+      "audienceRelevance": 67,
+      "judgment": "Explicație despre buletin, nu simplificare legislativă."
+    },
+    {
+      "index": 138,
+      "fingerprint": "5b0c7d0540dda69024fffa6ef2f455131ed522441ada1ca1be88155a347577cc",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 52,
+      "audienceRelevance": 42,
+      "judgment": "Conflict politic asupra contestării bugetului."
+    },
+    {
+      "index": 139,
+      "fingerprint": "b1f1c023715c4f0709544ebbd4a40922ba17a9627fc3f71f1068e2da320d534f",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 17,
+      "impact": 44,
+      "audienceRelevance": 38,
+      "judgment": "Banda închisă la Slănic indică avarie nerezolvată."
+    },
+    {
+      "index": 140,
+      "fingerprint": "f977d26e620d40f4974988d5c0408c862b2283d3aa21e7874282112f3fd8caa4",
+      "assessedAt": "2027-01-02T06:04:18.082Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 35,
+      "audienceRelevance": 28,
+      "judgment": "Ipoteze din ancheta morții unui nou-născut."
+    }
+  ]
+}

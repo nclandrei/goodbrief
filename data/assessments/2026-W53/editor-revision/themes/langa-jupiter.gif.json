@@ -1,0 +1,19 @@
+{
+  "output": "data/assessments/2026-W53/themes/langa-jupiter.gif",
+  "width": 512,
+  "height": 341,
+  "frames": 12,
+  "sourceFrames": 12,
+  "top": 93,
+  "colours": 128,
+  "lossy": 30,
+  "posterColor": "#394b88",
+  "movingShare": 0.171,
+  "bytes": 59966,
+  "firstFrameBytes": 10386,
+  "budget": {
+    "maxBytes": 300000,
+    "maxFirstBytes": 100000
+  },
+  "withinBudget": true
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 291,
+      "fingerprint": "eee6383fb9f9599d031b8312694949328be38b162ffb91438bce4d7d6531a3cb",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 39,
+      "audienceRelevance": 31,
+      "judgment": "Confirmarea doborârii dronei nu explică incidentul Barič."
+    },
+    {
+      "index": 292,
+      "fingerprint": "604a3ad285e3e7ab1caf2e17d66ee50ea1d74acd5678ec323cea80bc13711fcd",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 37,
+      "audienceRelevance": 66,
+      "judgment": "Lectură despre manipulare politică, fără intervenție recentă."
+    },
+    {
+      "index": 293,
+      "fingerprint": "3fe70c76071f42840787f170506fc9e985e5b83567a82bf3f8747f4b03966e5c",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 14,
+      "audienceRelevance": 13,
+      "judgment": "Ironii între președinți în locul unei soluții."
+    },
+    {
+      "index": 294,
+      "fingerprint": "994c6f253a83bcc7d8ab8a91e44dbc834f9f41131cc4ad25efc2fe3c4a6fdbbe",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 46,
+      "audienceRelevance": 61,
+      "judgment": "Ipoteza antiîmbătrânirii nu e beneficiu clinic dovedit."
+    },
+    {
+      "index": 295,
+      "fingerprint": "4ce08de6c008517feabb447e28d9a2a49e03aadd92b5027c4072202fd9103fcd",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 50,
+      "audienceRelevance": 43,
+      "judgment": "Contribuție memorială în Washington, acces local limitat."
+    },
+    {
+      "index": 296,
+      "fingerprint": "cc153486bffe4c47656be7b9db1046d634036f7204215e221d3f3f2e0c7e7e2d",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 44,
+      "audienceRelevance": 20,
+      "judgment": "Asigurări cubaneze amestecate cu retorică de luptă."
+    },
+    {
+      "index": 297,
+      "fingerprint": "0eb4047bce6b89ac504c821608fdbe76e219a77533ebe71bb2c986a56acee932",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 63,
+      "impact": 9,
+      "audienceRelevance": 22,
+      "judgment": "Curiozitate despre câinele primit de Papă."
+    },
+    {
+      "index": 298,
+      "fingerprint": "541c2684c5b853b454ee5195338148a9ee93cce1cac7f21651c8be895abbdd88",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 28,
+      "audienceRelevance": 37,
+      "judgment": "Poziție diplomatică română fără măsură practică."
+    },
+    {
+      "index": 299,
+      "fingerprint": "03ad668fdf083abf3ab0a5eea6859d7529419daed80c7afd9a65976919ef37e3",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 63,
+      "audienceRelevance": 50,
+      "judgment": "Finanțare de armament prin PURL, subiect de război."
+    },
+    {
+      "index": 300,
+      "fingerprint": "2b7e2cc245337fcd32784395f1e489a5978969f2e8c99cb39d841e7cf49a705b",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 49,
+      "audienceRelevance": 35,
+      "judgment": "Aceeași tendință de plecare din Londra."
+    },
+    {
+      "index": 301,
+      "fingerprint": "328674df3ab2855341fa6d6ad54ec53cf788515a7dbd2f50315334dc1ff94ec7",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 8,
+      "audienceRelevance": 19,
+      "judgment": "Bucurie de familie din viața unei actrițe."
+    },
+    {
+      "index": 302,
+      "fingerprint": "4e1a0a1a2b84aeda4d67188fc45fb84be9198d3413f4b7778e712d5e142b411a",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 41,
+      "audienceRelevance": 27,
+      "judgment": "Speculație bursieră legată de atac și minerale."
+    },
+    {
+      "index": 303,
+      "fingerprint": "289f6f6159b2d26d2c288afb998629e74e2436304532972707b237f5f5db9230",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 39,
+      "audienceRelevance": 41,
+      "judgment": "Acuzații neverificate despre deciziile Executivului."
+    },
+    {
+      "index": 304,
+      "fingerprint": "db600cd73da4ae15f77df214ee90d621798d0c349e13ee8046c235010771d9b5",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 2,
+      "audienceRelevance": 8,
+      "judgment": "Prima salarială prezisă astrologic nu e informație financiară."
+    },
+    {
+      "index": 305,
+      "fingerprint": "66bfe379a913bf97f18fc7fca435d04b8c71bb1902bb59ac7dded80866464a80",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 30,
+      "audienceRelevance": 22,
+      "judgment": "Imagini cu arsenalul invocat de Casa Albă."
+    },
+    {
+      "index": 306,
+      "fingerprint": "c8f86ddeb48caa94bb8ea721d0b0554d3940566417d2373cb50fa474cf886be6",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 52,
+      "audienceRelevance": 68,
+      "judgment": "Pilonul III crește în datele vechi din septembrie."
+    },
+    {
+      "index": 307,
+      "fingerprint": "1775722ef71b87c248f9947d6374388767a805981048a38ed6a0dbe552b236c2",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 41,
+      "audienceRelevance": 39,
+      "judgment": "Reia cazul celor două decese din apartament."
+    },
+    {
+      "index": 308,
+      "fingerprint": "a7109f6ced4f42fac2b7cf84706728f11d8137c21ebfe66935fb766523b44e50",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 37,
+      "audienceRelevance": 62,
+      "judgment": "Plafonul pentru plăți auto e doar reamintit."
+    },
+    {
+      "index": 309,
+      "fingerprint": "754e82d031e1ca422702df380111df44a9a826530147950bd55e8a972725a0e1",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 36,
+      "audienceRelevance": 62,
+      "judgment": "Lista de acte de rezervă e sfat permanent."
+    },
+    {
+      "index": 310,
+      "fingerprint": "2bc34c71057c5cc74e0310586236869e324dfd3412f2ef0754a07ab87025ebc0",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 41,
+      "audienceRelevance": 37,
+      "judgment": "Moscova admite responsabilitatea, incidentul rămâne grav."
+    },
+    {
+      "index": 311,
+      "fingerprint": "38fc5c7c57bb7f62a4fcc5a3341680eae3c85f57e3c08aafa2434cb1997d0776",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 45,
+      "audienceRelevance": 41,
+      "judgment": "Alocări din rezervă fără beneficiari concreți descriși."
+    },
+    {
+      "index": 312,
+      "fingerprint": "eef5289f2aee771d4fa04e1e652522e1a6f039c9f4d3da965a51716783ba42b8",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 40,
+      "audienceRelevance": 44,
+      "judgment": "Intervenția la pompa orbitală a rămas neterminată."
+    },
+    {
+      "index": 313,
+      "fingerprint": "9d0daf08fe22c314e172ce59ece461d896756fc4cdc9599db331bc8a49d4da0f",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 57,
+      "audienceRelevance": 41,
+      "judgment": "Premieră balistică folosită în atac pe teritoriu rus."
+    },
+    {
+      "index": 314,
+      "fingerprint": "b29aaccdad211a879eaf8277eaba7d8ea0aab58abf5101a385efbe541f6c5847",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 55,
+      "audienceRelevance": 52,
+      "judgment": "Retrospectivă amplă a economiei culturale coreene."
+    },
+    {
+      "index": 315,
+      "fingerprint": "9269f0e286ef70eddb95141a2fdeef2dbe364bdda4888d5e54b4f4fda3c2477f",
+      "assessedAt": "2027-01-02T06:06:08.260Z",
+      "decision": "reject",
+      "positivity": 0,
+      "impact": 43,
+      "audienceRelevance": 38,
+      "judgment": "Dosar de tentativă de omor la Caracal."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1341,
+      "fingerprint": "6ce399e227f6f9c6a80d3cf721c667b3f69c23111f88a6be698eddac8ef5115e",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 26,
+      "audienceRelevance": 40,
+      "judgment": "Ghidul cartierului Moabit propune vizite, fără dezvoltare urbană recentă."
+    },
+    {
+      "index": 1342,
+      "fingerprint": "0413409b5523b8af4830ca44cb9237b9de03bb11d83d1b1c07a44e2e8dfb6207",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 27,
+      "impact": 24,
+      "audienceRelevance": 24,
+      "judgment": "Analiza comunicării de criză Kering revine la scandalul microfonului."
+    },
+    {
+      "index": 1343,
+      "fingerprint": "40aa4844d1e7d609e21f0b0e3c9bc6d099ce8a1222e8d44717858fe6ac6c19ec",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 60,
+      "impact": 32,
+      "audienceRelevance": 49,
+      "judgment": "Clasamentul stresului urban oferă sugestii generale de relocare externă."
+    },
+    {
+      "index": 1344,
+      "fingerprint": "9781a678e94cbbeab72f194707c6433b5fb72cb23e2872beea0cda7ff29bed1b",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 47,
+      "audienceRelevance": 49,
+      "judgment": "Preluarea Agerpres despre AACR repetă aceleași patru localități eligibile."
+    },
+    {
+      "index": 1345,
+      "fingerprint": "afb08f3fd6b167ac3fff0db82cae27cd4b8182e6b4dc1b934d443bca3d3b8c68",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 64,
+      "audienceRelevance": 59,
+      "judgment": "Avansul Brent reflectă temeri legate de atacurile posibile."
+    },
+    {
+      "index": 1346,
+      "fingerprint": "ab8efa89caa23ca6a8dfe1808fff5e07bb896de6b19d9f5ba8fc7247770b90ab",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 60,
+      "audienceRelevance": 51,
+      "judgment": "Achiziția materialelor este preliminară interconectării pe gaz cu Serbia."
+    },
+    {
+      "index": 1347,
+      "fingerprint": "ff5f96301c888f9c0076376013535b8f143833884c0dad5403ed55f173bf4546",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 73,
+      "audienceRelevance": 64,
+      "judgment": "Creșterile de pensii vin la pachet cu înghețarea veniturilor salariale."
+    },
+    {
+      "index": 1348,
+      "fingerprint": "220f70648809a1ecea9637a33a887c07345ae1c4c2221d680a9f4ad80171adbe",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 30,
+      "impact": 50,
+      "audienceRelevance": 60,
+      "judgment": "Posibila contaminare cu ciumăfaie explică retragerea alimentară deja raportată."
+    },
+    {
+      "index": 1349,
+      "fingerprint": "b0086e02d9b49bce0b783805593319fd87301367404aa021cf46e532b5a760fa",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 67,
+      "audienceRelevance": 60,
+      "judgment": "Corectarea excepției din ordonanță evită blocajul, fără locuri didactice suplimentare."
+    },
+    {
+      "index": 1350,
+      "fingerprint": "fb18196c90934d09a5049ca706b4630d88b07024b45769379590885fc27eec49",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 56,
+      "audienceRelevance": 60,
+      "judgment": "Lista fiscală pentru firme combină scutiri vechi și obligații suplimentare."
+    },
+    {
+      "index": 1351,
+      "fingerprint": "52c9d187ee25449a345f37eb95143b417690d5fa89ac54d1cb1b15055e2d11a5",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 41,
+      "audienceRelevance": 37,
+      "judgment": "Statistica vameșilor despre colete nu dovedește reducerea contrabandei."
+    },
+    {
+      "index": 1352,
+      "fingerprint": "55bc523c01a6e94aa173ae6c3597839e1ccdfe8bda6711b119d2fee20c507e39",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 22,
+      "audienceRelevance": 25,
+      "judgment": "Atenționarea Infotrafic despre ceață nu se proiectează până luni."
+    },
+    {
+      "index": 1353,
+      "fingerprint": "e5c08af087757a632c1b2f3af0e25e3ab71a10124a102ae7c5e747d6a8ce261c",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 74,
+      "audienceRelevance": 80,
+      "judgment": "Retrospectiva aderării e largă, prefer o comparație cu indicatori expliciți."
+    },
+    {
+      "index": 1354,
+      "fingerprint": "6544832a945f3fd30df5fc8b528f41236dfa0bf1e484a2a418d7e30a2aa02079",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 57,
+      "audienceRelevance": 29,
+      "judgment": "Represaliile anunțate de Beijing prelungesc conflictul auto."
+    },
+    {
+      "index": 1355,
+      "fingerprint": "2961f0a6f57866ee92e29932e495e2f164c9144cf8fc560d074d413bc7e0950c",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 74,
+      "audienceRelevance": 45,
+      "judgment": "Măsura britanică antifumat schimbă accesul tinerilor de acolo, nu legislația română."
+    },
+    {
+      "index": 1356,
+      "fingerprint": "e0cfd1e1f89b9ac2da08d1d7ca396756fcbb40b5340276b507a06d3ee5bcb9bd",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 15,
+      "audienceRelevance": 28,
+      "judgment": "Numărătoarea celor sărbătoriți de Sfântul Vasile este calendaristică."
+    },
+    {
+      "index": 1357,
+      "fingerprint": "df2f0f8bbe70d04a2b773161a7284374e45a271531f82f3ce5df6f0c2ff617d4",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 17,
+      "audienceRelevance": 17,
+      "judgment": "Cele două câștiguri individuale ar promova loteria în locul progresului comun."
+    },
+    {
+      "index": 1358,
+      "fingerprint": "52aef8d8cc9b7e4f091b832a2338c8f2173dc909d82b042e784a24e7d88027c4",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 22,
+      "audienceRelevance": 17,
+      "judgment": "Pana de curent de lângă iahturi e contrast monden fără miză locală."
+    },
+    {
+      "index": 1359,
+      "fingerprint": "97026c3040a57af931a7ab8b18c1d43ada2aaffd5e8075ddb06d848f4509420a",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 80,
+      "audienceRelevance": 85,
+      "judgment": "Drumurile și libertatea de studiu ilustrează două decenii europene; evit compararea salariilor nominale ca bunăstare."
+    },
+    {
+      "index": 1360,
+      "fingerprint": "b2bb002bca77c180bcc45ef40296072d03e53ccc7fae9d7ef167f4ed611652ef",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 69,
+      "impact": 21,
+      "audienceRelevance": 52,
+      "judgment": "Revenirea la Rusca surprinde emoția copilăriei într-un eseu intim."
+    },
+    {
+      "index": 1361,
+      "fingerprint": "8736021ba1f17262d4a35d00f68eef7ba515dee0e45a594bbb0cc40eed0f1eba",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 30,
+      "audienceRelevance": 34,
+      "judgment": "Comentariul despre ipocrizia față de bombardamente e polemic."
+    },
+    {
+      "index": 1362,
+      "fingerprint": "fd2bb7624f0dbe5e2852499c777500c8da4c6c945a26d1a5d82a97865d287835",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "candidate",
+      "positivity": 78,
+      "impact": 48,
+      "audienceRelevance": 77,
+      "judgment": "Un calendar ceresc observabil din România poate încheia practic ediția dacă verificăm locațiile și datele."
+    },
+    {
+      "index": 1363,
+      "fingerprint": "a0c60768a73bb02453bb26486a87ad1eefaed1b6c18162fef77e38056e53f3f4",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 47,
+      "audienceRelevance": 26,
+      "judgment": "Lipsa dovezilor despre rachetele Havanei repetă controversa justificării militare."
+    },
+    {
+      "index": 1364,
+      "fingerprint": "ecb3466c426ec4396fac73c997abdeeaaebd189504a01a870cb37ef5b94d5ab9",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 64,
+      "impact": 39,
+      "audienceRelevance": 61,
+      "judgment": "Cercetarea decalajului orar explică somnul, fără intervenție nouă validată."
+    },
+    {
+      "index": 1365,
+      "fingerprint": "7dfeea37b6d227d80b12f935d5f02746e58cd375b726766c9ed7639410fc0dd6",
+      "assessedAt": "2027-01-02T06:19:47.308Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 72,
+      "audienceRelevance": 44,
+      "judgment": "Debutul restricției britanice la tutun dublează știrea despre generația 2009."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 616,
+      "fingerprint": "4f022ac5e1314e9abe654342860d0b83a3daca2fbad8fa75678f801fce022f12",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 41,
+      "audienceRelevance": 29,
+      "judgment": "Propunerile electorale ale lui Lisnard depind de un mandat incert."
+    },
+    {
+      "index": 617,
+      "fingerprint": "0e5e9274f06f69ab15315141403fc2b1635a5b66fa85c98f99b0ed0cd8d31928",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 13,
+      "audienceRelevance": 32,
+      "judgment": "Aromele ciocolatei calde alcătuiesc o recomandare sezonieră banală."
+    },
+    {
+      "index": 618,
+      "fingerprint": "f0310db3e5bc72cb89c45512afaf16e11206041e1991a11d6355ec703b01c0f7",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 20,
+      "audienceRelevance": 28,
+      "judgment": "Carnavalul bucureștean de Anul Nou s-a încheiat deja."
+    },
+    {
+      "index": 619,
+      "fingerprint": "c04e8f84e355f133a836d09401da114d7052c789b7d3f66fc6808eec25d5e5db",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 26,
+      "audienceRelevance": 31,
+      "judgment": "Prețurile de sărbători din Sovata nu mai ajută la rezervări."
+    },
+    {
+      "index": 620,
+      "fingerprint": "fc85120e2bc1353e418ba58b1e66ffedf160294fc729c20e8a0e7625dd854f8c",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 56,
+      "audienceRelevance": 29,
+      "judgment": "Reuniunea ONU semnalează încălcări grave ale dreptului internațional."
+    },
+    {
+      "index": 621,
+      "fingerprint": "a09f367930f472be3bf89022c8d08eb5b18c268ad0a4e25b6fd058ab3ef9099e",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "candidate",
+      "positivity": 80,
+      "impact": 81,
+      "audienceRelevance": 83,
+      "judgment": "Legătura medicală înainte de spitalizare are miză mare; verific întinderea sistemului votat."
+    },
+    {
+      "index": 622,
+      "fingerprint": "17b6e58a62d718b8776c0f10c69988d22d9b9bb4762fe92cfeb1315fde927008",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 19,
+      "audienceRelevance": 28,
+      "judgment": "Cabanele ocupate din toamnă ilustrează cererea trecută din Apuseni."
+    },
+    {
+      "index": 623,
+      "fingerprint": "7b59a9328d243189d75364510de823f6deac294def558a78fb594fbad26d1283",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 5,
+      "impact": 53,
+      "audienceRelevance": 39,
+      "judgment": "Mărturiile românilor din Cuba descriu penurie și amenințări militare."
+    },
+    {
+      "index": 624,
+      "fingerprint": "1adde8c0a082b8eb259992c2d30493d91bd0d7e2483d32941c9e1fbf644acabc",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 47,
+      "audienceRelevance": 42,
+      "judgment": "Condamnarea definitivă aduce răspundere, dar relatarea insistă pe violența răpirii."
+    },
+    {
+      "index": 625,
+      "fingerprint": "b5da913b9658d42a3622dbe669c3724171886f3f1f92c43d50b4807a1f1e41af",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 34,
+      "audienceRelevance": 31,
+      "judgment": "Interpretarea psihologică după atacurile din București amplifică detalii traumatizante."
+    },
+    {
+      "index": 626,
+      "fingerprint": "ee657a3235eefd6bcf6ac82ecbf2481a92a475abf6ac4210f35d03629cdced0d",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "candidate",
+      "positivity": 91,
+      "impact": 66,
+      "audienceRelevance": 81,
+      "judgment": "Cele două descoperiri din Alba și predarea lor către primărie îmbină surpriza cu responsabilitatea civică."
+    },
+    {
+      "index": 627,
+      "fingerprint": "dd39b100d15615fcfd124b133f8e4babd3258e6314ee7edaa7499a9d2c49c915",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 53,
+      "impact": 74,
+      "audienceRelevance": 61,
+      "judgment": "Mulțumirile pentru finanțarea PURL reiau tema înarmării defensive a Ucrainei."
+    },
+    {
+      "index": 628,
+      "fingerprint": "97005b6f9b52209afcbbe9d740a8e5152269562921db0cf2dc22816bea098131",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 23,
+      "impact": 46,
+      "audienceRelevance": 77,
+      "judgment": "Majorările taxelor de turist adaugă cheltuieli pentru vacanțe europene."
+    },
+    {
+      "index": 629,
+      "fingerprint": "b817470b82d4f4994766de7f179f652ad421717f70d54ea281e9bc51fa92ebb9",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 55,
+      "audienceRelevance": 81,
+      "judgment": "Verificarea creditelor online e utilă, fără indiciul unui serviciu recent lansat."
+    },
+    {
+      "index": 630,
+      "fingerprint": "f262e3400583b4f17333934739c6cd8f04348cd762a17e3f051d240163ec1bc4",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 20,
+      "audienceRelevance": 20,
+      "judgment": "Producătorul Havana Club doar urmărește consecințele conflictului."
+    },
+    {
+      "index": 631,
+      "fingerprint": "472075c1691f4c1dd7ade8edfddc41681c7743d39116e8ecc8de32c620c316cc",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 73,
+      "audienceRelevance": 69,
+      "judgment": "Schimbarea retragerilor din Pilonul II nu înseamnă automat condiții mai bune."
+    },
+    {
+      "index": 632,
+      "fingerprint": "0c1ecf19338b65c5d626f5944523e6bf121d30a3032f9f8ef28001d91d87bab9",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 53,
+      "audienceRelevance": 52,
+      "judgment": "Calendarul viramentelor din ianuarie nu clarifică prima plată efectiv indexată."
+    },
+    {
+      "index": 633,
+      "fingerprint": "1e322c808012b8e18d7fb3701fd1ccd8a38ea9a183a93ccc643c2fcf1172148a",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 45,
+      "audienceRelevance": 32,
+      "judgment": "Perchezițiile în dosarul Șimand marchează o anchetă încă deschisă."
+    },
+    {
+      "index": 634,
+      "fingerprint": "e40ab61fb5ec2cfe06d37f8e8ce64fbc4300889aa24c10f6625e0d90dd352cf3",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 2,
+      "impact": 36,
+      "audienceRelevance": 28,
+      "judgment": "Confesiunea suspectului de omor e tratată în registru senzaționalist."
+    },
+    {
+      "index": 635,
+      "fingerprint": "db66a5cb1e0df91e02331b3ea2aa7c1fb10ccc6282de4fd85a3d0cd0f0484938",
+      "assessedAt": "2027-01-02T06:10:41.628Z",
+      "decision": "reject",
+      "positivity": 12,
+      "impact": 37,
+      "audienceRelevance": 35,
+      "judgment": "Suspiciunile despre diplomele șefului ANPA așteaptă confirmare judiciară."
+    },
+    {
+      "index": 636,
+      "fingerprint": "2d1e894f2266e9aa0ed7614300339d0111431f29af36295d66d374dde4b46da3",
+      "assessedAt": "2027-01-02T06:10:41.629Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 28,
+      "audienceRelevance": 19,
+      "judgment": "Violența de la balul din Mureș a dus la trei spitalizări."
+    },
+    {
+      "index": 637,
+      "fingerprint": "5ace84b1fdc4be693d569ec57d50d4fcb542b51f49d5fe7ad73817cbdbb03998",
+      "assessedAt": "2027-01-02T06:10:41.629Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 85,
+      "audienceRelevance": 70,
+      "judgment": "Promulgarea fixează bugetul național, fără măsuri concrete de relansare descrise aici."
+    },
+    {
+      "index": 638,
+      "fingerprint": "2635269436ceccb07b165c92058cc98ba00d32211f948c3e837b0b09780a5fe2",
+      "assessedAt": "2027-01-02T06:10:41.629Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 22,
+      "audienceRelevance": 43,
+      "judgment": "Aprecierea căpitanului pentru Chivu e simpatică, dar rămâne un compliment."
+    },
+    {
+      "index": 639,
+      "fingerprint": "111959ab325673695d55dccb73868be5c786c13b99f2186073c1b6a7c9638178",
+      "assessedAt": "2027-01-02T06:10:41.629Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 42,
+      "audienceRelevance": 33,
+      "judgment": "Plângerile contra foștilor demnitari readuc conflictul electoral nerezolvat."
+    },
+    {
+      "index": 640,
+      "fingerprint": "2b201f77ab24009d24a72fa40fd4a49a4af9a61beccbb2064b41eab48730b2c6",
+      "assessedAt": "2027-01-02T06:10:41.629Z",
+      "decision": "reject",
+      "positivity": 4,
+      "impact": 29,
+      "audienceRelevance": 25,
+      "judgment": "Asocierea presupusă dintre violențe și jocuri video invită la speculații."
+    }
+  ]
+}

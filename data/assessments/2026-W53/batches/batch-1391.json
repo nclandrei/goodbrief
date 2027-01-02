@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 1391,
+      "fingerprint": "8023767db3aa7448e4ac2bc57aaeebdb5b01f8111762661c914568bb3ff2d9a1",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 18,
+      "impact": 27,
+      "audienceRelevance": 25,
+      "judgment": "Salariata britanică a pierdut procesul după concediere."
+    },
+    {
+      "index": 1392,
+      "fingerprint": "57cab53c0d486937ad5d83cca642adae6d5715450691b38b80d087cc9839d517",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 72,
+      "impact": 52,
+      "audienceRelevance": 58,
+      "judgment": "Scăderea accidentelor grave într-o zi nu stabilește o tendință de siguranță."
+    },
+    {
+      "index": 1393,
+      "fingerprint": "b2a7709734b540905a8fca167eed9976eb129334668979ac7b4a3b0ab0cca7b7",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 13,
+      "audienceRelevance": 20,
+      "judgment": "Cutremurul slab din Vrancea nu indică schimbări pentru comunitate."
+    },
+    {
+      "index": 1394,
+      "fingerprint": "52dc2edeb4d7f64c94c779781151d50e70dc767a2042fab7a3098b46471d435c",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 32,
+      "audienceRelevance": 45,
+      "judgment": "Colajul mesajelor politice aniversare cedează locul dovezilor despre aderare."
+    },
+    {
+      "index": 1395,
+      "fingerprint": "c59e40cf7a86102ceee63a0f190de248fd0300a93d0479fc251f041cf38c4826",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 71,
+      "impact": 25,
+      "audienceRelevance": 34,
+      "judgment": "Spectacolele internaționale de Revelion sunt rezumat festiv consumat."
+    },
+    {
+      "index": 1396,
+      "fingerprint": "5037522c1f5629513b6de614909dad5c0783c7ff233a358bbabc31597bdec209",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 3,
+      "impact": 83,
+      "audienceRelevance": 40,
+      "judgment": "Epidemia din Congo se agravează fără semne de control."
+    },
+    {
+      "index": 1397,
+      "fingerprint": "0ceb8a638f39a85f6be2c89f1e0917862c52197c98c8474f9acf0182bb27061f",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 13,
+      "impact": 30,
+      "audienceRelevance": 28,
+      "judgment": "Frauda asupra vârstnicei din Florida descrie o pierdere considerabilă."
+    },
+    {
+      "index": 1398,
+      "fingerprint": "3fd351382667f421104cf2e142f44f4bc86205f740362a8aed9ecf271cf7b81b",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 7,
+      "impact": 79,
+      "audienceRelevance": 60,
+      "judgment": "Acuzațiile de încălcare a armistițiului contrazic optimismul inițial."
+    },
+    {
+      "index": 1399,
+      "fingerprint": "1eb0dfd2862411a4fa03d807061ab677fef5ae0ac2c5da4fe8be3f749a6d11cc",
+      "assessedAt": "2027-01-02T06:20:31.036Z",
+      "decision": "reject",
+      "positivity": 76,
+      "impact": 40,
+      "audienceRelevance": 55,
+      "judgment": "Totalitatea eclipsei privește Luxorul, prefer fenomene vizibile de acasă."
+    },
+    {
+      "index": 1400,
+      "fingerprint": "39c8866a186a12d153413586347d221f5fbe8d79ac3e9b18e1bf65fe52f077c7",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 54,
+      "audienceRelevance": 43,
+      "judgment": "Furtuna Eric întrerupe circulația trenurilor franceze."
+    },
+    {
+      "index": 1401,
+      "fingerprint": "749ac5c92a3d64e76efc06b78de324c4fdb3a6000843ba7faa9da79d551e301e",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "candidate",
+      "positivity": 91,
+      "impact": 73,
+      "audienceRelevance": 88,
+      "judgment": "Începutul anului gastronomic în Harghita poate aduce cititorii în ferme și la mesele producătorilor locali."
+    },
+    {
+      "index": 1402,
+      "fingerprint": "1affb1ad83da8403b298e191fb2cabfa461e0349c528867646f19a70c8b4b335",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 64,
+      "audienceRelevance": 70,
+      "judgment": "Analiza eșecurilor aderării oferă contrapondere, nu o reușită distinctă."
+    },
+    {
+      "index": 1403,
+      "fingerprint": "bb79c835b8a2e8b36e254a017af353da2d21d52e782717a0b30ec6843d88561e",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "candidate",
+      "positivity": 76,
+      "impact": 76,
+      "audienceRelevance": 65,
+      "judgment": "Trenurile mai lungi și transportul eficient pot ilustra economii reale de resurse dacă găsim date verificabile."
+    },
+    {
+      "index": 1404,
+      "fingerprint": "741ef908af7563713bd5bbea90bfe6893fa398369478345a676fa51c901840ee",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 14,
+      "impact": 49,
+      "audienceRelevance": 25,
+      "judgment": "Verificarea susținătorilor Cubei ridică probleme de libertate politică."
+    },
+    {
+      "index": 1405,
+      "fingerprint": "cb46a2ab92a2284d25cddf73956480f15634552c1d67edf71c43cfd83ae5029f",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 71,
+      "audienceRelevance": 45,
+      "judgment": "Precizarea dintre vânzare și fumat corectează nuanța unei reguli exclusiv britanice."
+    },
+    {
+      "index": 1406,
+      "fingerprint": "d32fa168e79fe74232e6da1c149ea537795840dd5cb28f600c5e513c62e6e7ff",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 33,
+      "audienceRelevance": 44,
+      "judgment": "Scenariile FT despre conflicte și alegeri sunt pronosticuri incerte."
+    },
+    {
+      "index": 1407,
+      "fingerprint": "666d5cd827098c31a5702cb80982c3aae9a5a41fb9ee851c1890eca875228e3a",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 55,
+      "audienceRelevance": 31,
+      "judgment": "Tarifele pentru mașinile canadiene sporesc barierele între vecini."
+    },
+    {
+      "index": 1408,
+      "fingerprint": "f46f18ea009b2aa034058f08a9dd0e27d4148b29fee5a5a3faeaca91a8c45fec",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 54,
+      "audienceRelevance": 65,
+      "judgment": "Critica decalajului dintre cetățeni și instituții domină analiza europeană."
+    },
+    {
+      "index": 1409,
+      "fingerprint": "3bf41b6191c0310d6f001cf3ef4f9239664546e8b0a59dfc03ccfe8093891fd7",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 49,
+      "audienceRelevance": 42,
+      "judgment": "Discriminarea readusă în discuție printr-o crimă nu are rezolvare prezentată."
+    },
+    {
+      "index": 1410,
+      "fingerprint": "81cde8c62a6ba748b03947376ef0e00cf2a688f96bb402c392725bdb8d56359a",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "candidate",
+      "positivity": 81,
+      "impact": 71,
+      "audienceRelevance": 88,
+      "judgment": "Schimbările cotidiene datorate UE oferă un unghi accesibil dacă verificăm originea fiecărui drept ales."
+    },
+    {
+      "index": 1411,
+      "fingerprint": "3cad580fe92cc6d45ee642cefc76b21d06deca0ad354f1161f3d2598dbcbc20b",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 32,
+      "impact": 43,
+      "audienceRelevance": 31,
+      "judgment": "Provocările externe ale Berlinului sunt o analiză prospectivă pesimistă."
+    },
+    {
+      "index": 1412,
+      "fingerprint": "36c7ac117b03908850ebabd382c75158fb92f7a5851c0029f1dfeb09a1ccc6ad",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 80,
+      "impact": 55,
+      "audienceRelevance": 58,
+      "judgment": "Capitalele culturale oferă motive de călătorie, dar Harghita are legătură locală mai puternică."
+    },
+    {
+      "index": 1413,
+      "fingerprint": "bd147f17c7624db551a5684f18082ef610a5e916f2220aa07da93a2bd7b9d99c",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 40,
+      "audienceRelevance": 39,
+      "judgment": "Proiectul chinez de reglementare AI este într-o fază preliminară."
+    },
+    {
+      "index": 1414,
+      "fingerprint": "0ded7cf5fbea1046461f2fdb9337ac3d1b731e3faf8d9a6108cb5633a6148570",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 49,
+      "impact": 33,
+      "audienceRelevance": 44,
+      "judgment": "Anecdota șpăgii de la Nădlac colorează mesajul unui lider politic."
+    },
+    {
+      "index": 1415,
+      "fingerprint": "c7b96fed3e559bdd47f3c1241d9bd02aa35292aabd99493d126fa0fe55c086ee",
+      "assessedAt": "2027-01-02T06:20:31.037Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 58,
+      "audienceRelevance": 43,
+      "judgment": "Penele de electricitate și întârzierile de zbor extind bilanțul furtunii."
+    }
+  ]
+}

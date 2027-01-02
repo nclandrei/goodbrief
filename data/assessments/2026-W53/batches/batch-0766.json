@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 766,
+      "fingerprint": "352172250680c96aa9cc2845494ce4798ebe939eab23c62e3923d22b42561dc2",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 22,
+      "audienceRelevance": 21,
+      "judgment": "Presupusa sedare a prietenei înaintea jafului descrie abuz de încredere."
+    },
+    {
+      "index": 767,
+      "fingerprint": "3f7bac69368e67463c224ef3e4187e5feb7e57e9f313913ea6305595625c0c1a",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "candidate",
+      "positivity": 96,
+      "impact": 72,
+      "audienceRelevance": 86,
+      "judgment": "Recunoștința unui sat italian face vizibilă munca de îngrijire a unei românce."
+    },
+    {
+      "index": 768,
+      "fingerprint": "426b2f5219bbd0fc8ec345d5912c6db1e9714a8f175ec6eb927851d7d2dd16a5",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 73,
+      "impact": 31,
+      "audienceRelevance": 60,
+      "judgment": "Felicitarea aniversară europeană nu ilustrează direct schimbările ultimilor douăzeci de ani."
+    },
+    {
+      "index": 769,
+      "fingerprint": "b77dfa8ccd91fa3918b3a0faa238ac9981ad17e5ab794a04df0d81a31685a0bd",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 50,
+      "audienceRelevance": 49,
+      "judgment": "Avertismentul bancar de sărbători nu confirmă restabilirea serviciilor."
+    },
+    {
+      "index": 770,
+      "fingerprint": "6c0c912d5b3b21791191b201fef991eaf92ff1505f5af9221fa0c9653b74b4e8",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 11,
+      "impact": 42,
+      "audienceRelevance": 40,
+      "judgment": "Plângerile partidului împotriva personalităților adâncesc polarizarea politică."
+    },
+    {
+      "index": 771,
+      "fingerprint": "36b90bc688ca398882143d2eac24fa58b6a359cf90573f305f956b8a7b1f6339",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 57,
+      "impact": 31,
+      "audienceRelevance": 61,
+      "judgment": "Recomandarea proteinelor cu fibre nu reprezintă o descoperire nutrițională."
+    },
+    {
+      "index": 772,
+      "fingerprint": "93c43aa5dd3462b23e2f53decd1a83cf417739b4e70b7cfdb19c9356f05df736",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 56,
+      "audienceRelevance": 71,
+      "judgment": "Explicația sezonieră despre gripă pierde în fața accesului nou la vaccinare."
+    },
+    {
+      "index": 773,
+      "fingerprint": "80ee331c1ca265bc730bdbd1c523a583fe56a0dcd25f04a1fbbb3d0d5f2a4bd1",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 13,
+      "audienceRelevance": 23,
+      "judgment": "Rețeta de tobă fără gelatină ține de meniul festiv."
+    },
+    {
+      "index": 774,
+      "fingerprint": "de6661472579b6baf8519481cfb7bd84e82b433753b32fe776c166b3f6df015d",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 56,
+      "impact": 33,
+      "audienceRelevance": 63,
+      "judgment": "Hidratarea în răceală e un sfat general de recuperare."
+    },
+    {
+      "index": 775,
+      "fingerprint": "1e817de35604bc5483f9aca6f79e8c4a1d4cf15d00f20c39c413bac560cb63e9",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 10,
+      "audienceRelevance": 18,
+      "judgment": "Frăgezirea șoriciului e un truc de bucătărie pentru sărbători."
+    },
+    {
+      "index": 776,
+      "fingerprint": "bc8098efa476b509b90401e14e05b7ee02babc36a02c0ef382c40bbc5d79c1e0",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 49,
+      "audienceRelevance": 40,
+      "judgment": "Ungaria intenționează abia să fixeze calendarul monedei comune."
+    },
+    {
+      "index": 777,
+      "fingerprint": "ff39b29ea770ea4d0f5d11daf440b661aa21be8280e08f3e45e91ee1c7835e42",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 16,
+      "audienceRelevance": 37,
+      "judgment": "Tradiția despodobirii nu indică o soluție locală pentru reciclarea brazilor."
+    },
+    {
+      "index": 778,
+      "fingerprint": "6f93835ea864c03ed146113c64af40a570fca0d5f1cdcceccc5b91b9e2f0140c",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 10,
+      "impact": 44,
+      "audienceRelevance": 21,
+      "judgment": "Relatarea despre informațiile din 2025 speculează motivul atacului american."
+    },
+    {
+      "index": 779,
+      "fingerprint": "52c4a9236b96d0e3397f75fa141e6ff7c1dec52c9165e28de9f9ecf3db612815",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 43,
+      "impact": 55,
+      "audienceRelevance": 67,
+      "judgment": "Verificările valutare suplimentare nu oferă un avantaj explicit clienților."
+    },
+    {
+      "index": 780,
+      "fingerprint": "c08ba2618ccc6def69c13c095fab899b4d9e855e45b5337b8efe0dbfb9e80522",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 13,
+      "audienceRelevance": 29,
+      "judgment": "Popularitatea desertului cu mere nu transformă rețeta în știre."
+    },
+    {
+      "index": 781,
+      "fingerprint": "a1a500118c30a840439876304fb11e7bcc396d87cf291e7451e507359baccf95",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 56,
+      "audienceRelevance": 72,
+      "judgment": "Cele 1,5 miliarde pentru trenul metropolitan sunt solicitate, nu acordate."
+    },
+    {
+      "index": 782,
+      "fingerprint": "446074a8245256d196e4fc573cf4aa39c608abde043be5a940356d5239d95922",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 42,
+      "audienceRelevance": 34,
+      "judgment": "Mesajul punctual pentru nordul Botoșaniului a vizat un pericol imediat."
+    },
+    {
+      "index": 783,
+      "fingerprint": "1060b81bccdef589e1fe87267c5b9e0b61a24c2cb347e1307bd406331f95ad95",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "candidate",
+      "positivity": 93,
+      "impact": 88,
+      "audienceRelevance": 86,
+      "judgment": "Ridicarea unor tratamente pentru scleroză multiplă mai aproape de casă poate evita drumuri lunare dificile."
+    },
+    {
+      "index": 784,
+      "fingerprint": "7ff773f4fc35753bd7029935c6e50a8da39e2a2d8f1b3e530f64928066a22a7a",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 82,
+      "impact": 37,
+      "audienceRelevance": 65,
+      "judgment": "Votul fanilor pentru Alexandra repetă distincțiile concursului muzical."
+    },
+    {
+      "index": 785,
+      "fingerprint": "cc6f9cd6dbb8240004d0adcc4f1382d00f21b6b22420bff0c4d3f89c82fdccbb",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 79,
+      "impact": 72,
+      "audienceRelevance": 73,
+      "judgment": "Același instrument coronarian pe tomografii necesită distincția dintre predicție și prevenție efectivă."
+    },
+    {
+      "index": 786,
+      "fingerprint": "21c7d85130599b515f9d8df1460ac9c0a8c570f74a49c9239cf6a92c673b5b70",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 35,
+      "audienceRelevance": 65,
+      "judgment": "Asocierea vieții în cuplu cu satisfacția personală nu dovedește cauzalitate."
+    },
+    {
+      "index": 787,
+      "fingerprint": "35f58177cdc5347d91a05adb06139fe174276697ef370096a5fc783ec33dba3d",
+      "assessedAt": "2027-01-02T06:12:36.536Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 31,
+      "audienceRelevance": 53,
+      "judgment": "Titlul pentru bancnota comemorativă reia premiul numismatic național."
+    },
+    {
+      "index": 788,
+      "fingerprint": "8176f10720d9b191c2cc436c53e03042ae8648e7d217b8376656452f301c7176",
+      "assessedAt": "2027-01-02T06:12:36.537Z",
+      "decision": "reject",
+      "positivity": 19,
+      "impact": 32,
+      "audienceRelevance": 21,
+      "judgment": "Scumpirile restrâng masa de sărbătoare a moscoviților."
+    },
+    {
+      "index": 789,
+      "fingerprint": "e4a03eba7123f42c24fef0e561e4d05e362abba906e383f8a80c0766c20a4daa",
+      "assessedAt": "2027-01-02T06:12:36.537Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 24,
+      "audienceRelevance": 23,
+      "judgment": "Reținerea suspectei din Constanța urmează unui furt de la o vârstnică."
+    },
+    {
+      "index": 790,
+      "fingerprint": "dc11c47bff92e721c9dfbdddfa70a42b0181ed5c4e36377846682783b17ec8d6",
+      "assessedAt": "2027-01-02T06:12:36.537Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 36,
+      "audienceRelevance": 31,
+      "judgment": "Confiscarea pirotehnicelor din Oinacu rămâne un incident polițienesc izolat."
+    }
+  ]
+}

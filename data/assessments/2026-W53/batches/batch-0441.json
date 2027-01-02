@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 441,
+      "fingerprint": "b901fc96612afba8402b1afa396167d622dd867e8a5d6e5a8e1b778f9fd59606",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 78,
+      "impact": 55,
+      "audienceRelevance": 63,
+      "judgment": "Descoperirea despre exoplanetă e anunțată la începutul anului trecut."
+    },
+    {
+      "index": 442,
+      "fingerprint": "270c65bbac5ea11bc6da463a088805ae1e4774eb4ebe2ce5dcd0d437bc4980d6",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 37,
+      "impact": 61,
+      "audienceRelevance": 60,
+      "judgment": "Blocajul minier repovestește disputa din Transilvania."
+    },
+    {
+      "index": 443,
+      "fingerprint": "e3c71cee14f91f3fdc05a350b586ca6b19fa1fa9e754f4c5521657514089987f",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 50,
+      "impact": 17,
+      "audienceRelevance": 45,
+      "judgment": "Tendință decorativă bazată pe exemple de vedete."
+    },
+    {
+      "index": 444,
+      "fingerprint": "e74a95fe96853c0e4972485cbe47d397098ffea1cdcacbb5d6a39d135fef28b8",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 8,
+      "audienceRelevance": 15,
+      "judgment": "Reclamă la lalele, fără inițiativă horticolă."
+    },
+    {
+      "index": 445,
+      "fingerprint": "21054e3b7df63f8bf758f8ea4e9db8a3d70671503726ffa75476b3ba0b9466b7",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 52,
+      "impact": 9,
+      "audienceRelevance": 16,
+      "judgment": "Aranjamente de botez promovate contra cost."
+    },
+    {
+      "index": 446,
+      "fingerprint": "85a19b89086f6d51eea6f765a4da9b1d567ecd60bf313f1c38605dacaa6e393e",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 58,
+      "impact": 47,
+      "audienceRelevance": 37,
+      "judgment": "Deszăpezire de rutină după episodul din Maramureș."
+    },
+    {
+      "index": 447,
+      "fingerprint": "694b44929a84e0ede7bad3aa3a8eda3f77c2e15e83ca42683f9bc993f6eedb48",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 41,
+      "audienceRelevance": 40,
+      "judgment": "Fico a solicitat schimburi, nu le-a obținut aici."
+    },
+    {
+      "index": 448,
+      "fingerprint": "bd41dead3e49e1a75524866ee4c9c5b401e74caf1d76b9cbccf989719596be06",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 42,
+      "impact": 46,
+      "audienceRelevance": 40,
+      "judgment": "Amânare parlamentară, nicio rezolvare pentru creanțele băncii."
+    },
+    {
+      "index": 449,
+      "fingerprint": "fc40ae85252fb4a820afbf5cdc0316d4980b6313468e9e6940d187181f027d21",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 20,
+      "impact": 49,
+      "audienceRelevance": 41,
+      "judgment": "Percheziții legate de explozia mortală de la Șimand."
+    },
+    {
+      "index": 450,
+      "fingerprint": "2ea5086204e733277e38ac31d9f2aa91c0a96b2ceeb17551840d9fb48eca4c19",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 69,
+      "impact": 28,
+      "audienceRelevance": 37,
+      "judgment": "Reintegrare după AVC într-un litigiu individual italian."
+    },
+    {
+      "index": 451,
+      "fingerprint": "79ad21160a5901cbcdb527577526b0e9948c2293f9245d0b737a85dbdeed8b20",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 8,
+      "impact": 68,
+      "audienceRelevance": 56,
+      "judgment": "Reia interferențele GPS raportate de companiile britanice."
+    },
+    {
+      "index": 452,
+      "fingerprint": "eb4edd0f5e19bdf6a77c5725a4fa0999d62bc7eecaba909e97734339338de4c4",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 37,
+      "audienceRelevance": 22,
+      "judgment": "Trei guverne cer calm, fără compromis cubano-american."
+    },
+    {
+      "index": 453,
+      "fingerprint": "56431107007ea71aabf614dd6cc2d1b1fb8770af03507a26350b3d000dde0741",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 61,
+      "impact": 23,
+      "audienceRelevance": 53,
+      "judgment": "Lista Steam ține de promoții pentru vacanță."
+    },
+    {
+      "index": 454,
+      "fingerprint": "d1f0ff77896aa7a02eb971c86a66b3cda95f0135633e68a97bbb3235924ad49f",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 9,
+      "impact": 43,
+      "audienceRelevance": 57,
+      "judgment": "Escrocheria cu bancomate cripto rămâne subiect polițienesc."
+    },
+    {
+      "index": 455,
+      "fingerprint": "75a3fa61d1ed3da13ebdb05ecd60b25397b710390b67acb04f5a6fcc88e97c94",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 65,
+      "impact": 23,
+      "audienceRelevance": 35,
+      "judgment": "Distincția lui Ronaldo la Dubai a mai apărut."
+    },
+    {
+      "index": 456,
+      "fingerprint": "606905b1e235db14db80918ad4dcb529e2e6d6dc732fc287dd83af5c075ad316",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 38,
+      "impact": 36,
+      "audienceRelevance": 49,
+      "judgment": "Abaterea termică din ianuarie nu e progres climatic."
+    },
+    {
+      "index": 457,
+      "fingerprint": "778d632eb1face257dcfbcefdc3ca4bcd84cfdfc70f2be6056b8b84d5c2bff59",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 26,
+      "impact": 45,
+      "audienceRelevance": 54,
+      "judgment": "Afirmația absolută despre grăsimile trans naturale e problematică."
+    },
+    {
+      "index": 458,
+      "fingerprint": "8c30ebb837be53fb1cb643007f4e9c8188c7a5d10b8528e163f1f7f95ef5d4da",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 9,
+      "audienceRelevance": 21,
+      "judgment": "Retrospectivă mondenă despre nunți celebre."
+    },
+    {
+      "index": 459,
+      "fingerprint": "010219ae0e9cd0005f15dc8d08b377a1fae0d13a4ba32e32e85a73ac7024708b",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 29,
+      "impact": 13,
+      "audienceRelevance": 25,
+      "judgment": "Seism minor în Vrancea fără evoluție constructivă."
+    },
+    {
+      "index": 460,
+      "fingerprint": "aa02f34a63ee2ba06f166edc7588c4078f52f8ec2ca69e9229ee209508bff8be",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 23,
+      "audienceRelevance": 31,
+      "judgment": "Aglomerația turistică anticipată privea Revelionul."
+    },
+    {
+      "index": 461,
+      "fingerprint": "29d3516107bf694c6f79428abd4ad955624b2f0b21b9fff2c96e6bdde1626962",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 6,
+      "impact": 46,
+      "audienceRelevance": 25,
+      "judgment": "Mărturii despre spaima provocată de explozii în Havana."
+    },
+    {
+      "index": 462,
+      "fingerprint": "b5c6d683ca7f9b1d2db314e9e6531d5e2c401f7d169c8e1106cd9f5f4dd5ac7d",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 17,
+      "audienceRelevance": 34,
+      "judgment": "Rezervările la sushi în Bacău nu descriu o schimbare națională."
+    },
+    {
+      "index": 463,
+      "fingerprint": "129da53b167412d8043048842511fe226638a2f1d5c6015cd69d5981054859a7",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 16,
+      "impact": 36,
+      "audienceRelevance": 20,
+      "judgment": "Condamnări și dispute juridice privind raidurile americane."
+    },
+    {
+      "index": 464,
+      "fingerprint": "4aef3e6a463154f762c32e15620582d9de7eb4e8440057d356015faffb167a5b",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 27,
+      "audienceRelevance": 36,
+      "judgment": "Cronologie funerară din lumea artelor."
+    },
+    {
+      "index": 465,
+      "fingerprint": "739bb4c441ade2bc8d37f60bc18e11a8ae6f17f2512e395164e6bc641fa7c7f9",
+      "assessedAt": "2027-01-02T06:07:49.443Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 23,
+      "audienceRelevance": 21,
+      "judgment": "Prognoză zilnică pentru marțea deja trecută."
+    }
+  ]
+}

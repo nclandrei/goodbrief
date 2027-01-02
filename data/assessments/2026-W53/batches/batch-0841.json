@@ -1,0 +1,254 @@
+{
+  "assessments": [
+    {
+      "index": 841,
+      "fingerprint": "84e528189233e763d6b3956931c344f9918c138eeb37b14ca99962cab24e84b4",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 39,
+      "impact": 48,
+      "audienceRelevance": 42,
+      "judgment": "Autorizația extinsă tuturor zonelor adaugă costuri traficului greu."
+    },
+    {
+      "index": 842,
+      "fingerprint": "e262279eb55a93dcb09e39f1e501716b1508fd12b4a3fd1a0267fb923f6333c8",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 66,
+      "impact": 56,
+      "audienceRelevance": 68,
+      "judgment": "Mai mulți investitori în fonduri nu implică economii mai sigure."
+    },
+    {
+      "index": 843,
+      "fingerprint": "4dd5f97fe1c555ddc45471a3001ceca74897273af1c367bee5ffa111a58125b0",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 37,
+      "audienceRelevance": 62,
+      "judgment": "Mesajul Comisiei despre aderare rămâne în registrul felicitărilor."
+    },
+    {
+      "index": 844,
+      "fingerprint": "33181d91bb169ce0aea6cae24f13dbdc7d91f97c2df953e0e37bafb957dadedb",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "candidate",
+      "positivity": 75,
+      "impact": 66,
+      "audienceRelevance": 81,
+      "judgment": "Regulamentul conturilor de investiții poate conta pentru economisire dacă identificăm drepturile noi și accesul."
+    },
+    {
+      "index": 845,
+      "fingerprint": "950a43d262170244ac233350794a23062bf3ea8b7ce3eba844b91bdb25de21bf",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 44,
+      "impact": 29,
+      "audienceRelevance": 26,
+      "judgment": "Transferul stațiilor Briliant așteaptă analiza concurențială."
+    },
+    {
+      "index": 846,
+      "fingerprint": "5cccf49475bc8b8e5452603a9ffc9fc8bc240a9f96588b5c3f0e9682611f8c53",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 54,
+      "impact": 42,
+      "audienceRelevance": 40,
+      "judgment": "Planul Curții de Conturi măsoară verificări viitoare, nu recuperări."
+    },
+    {
+      "index": 847,
+      "fingerprint": "4bc4cc00422e9fbe74fa17dd4c63a22b63e925ce36daac2ce6e2b610934b010a",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 46,
+      "impact": 41,
+      "audienceRelevance": 58,
+      "judgment": "Turnichetele pregătite de STB urmăresc controlul biletelor, nu îmbunătățirea frecvenței."
+    },
+    {
+      "index": 848,
+      "fingerprint": "4f0ff4523d156bf4f876996fa17a3a9b632156f4d912bb30b95528ff4844943f",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 21,
+      "impact": 72,
+      "audienceRelevance": 72,
+      "judgment": "Autocarele înlocuiesc trenuri suspendate ani de zile în vest."
+    },
+    {
+      "index": 849,
+      "fingerprint": "4f7ce14f7dee9166e777f13bbc32493d958106d6d123959291689cd63668b275",
+      "assessedAt": "2027-01-02T06:13:34.808Z",
+      "decision": "reject",
+      "positivity": 22,
+      "impact": 32,
+      "audienceRelevance": 33,
+      "judgment": "Investitorii magazinului DOR încearcă să limiteze pierderi deja produse."
+    },
+    {
+      "index": 850,
+      "fingerprint": "8ceca414f2582fd4f5197747a9b4236a70f86d8fdff6898c48480de2c3302dc6",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "candidate",
+      "positivity": 85,
+      "impact": 77,
+      "audienceRelevance": 81,
+      "judgment": "Licitația Constanței acoperă atât autobuze electrice, cât și stații; precizez că nu sunt livrate."
+    },
+    {
+      "index": 851,
+      "fingerprint": "e9e510ce4c70900168896cadaad4b267fdd1e8308020c06dea11b3e098ffad46",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 47,
+      "impact": 35,
+      "audienceRelevance": 52,
+      "judgment": "Prognozele Microsoft privind roboții și conducerea firmelor sunt speculative."
+    },
+    {
+      "index": 852,
+      "fingerprint": "5792899c1588676ef7f858c883ae9a3906f796bc6a50cc17a8469882acdb9f00",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 52,
+      "audienceRelevance": 37,
+      "judgment": "Licitația centralizată de gaze nu demonstrează economii la achiziție."
+    },
+    {
+      "index": 853,
+      "fingerprint": "e58735dfffab9dee8e34fe966e91079944c40dcdd7db39a07fdbfdae9352db0a",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 74,
+      "impact": 55,
+      "audienceRelevance": 61,
+      "judgment": "Fabrica de brânzeturi e în pregătire, cu extinderea europeană încă obiectiv comercial."
+    },
+    {
+      "index": 854,
+      "fingerprint": "7768faeabaad6afa9ad2cbceac448c28203836077f00770601d2a6de02073b50",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 68,
+      "impact": 47,
+      "audienceRelevance": 39,
+      "judgment": "Indexarea obținută de drumari privește contractul colectiv al companiei."
+    },
+    {
+      "index": 855,
+      "fingerprint": "ace0ad2391db390bd6141192494e89713a7bc6eb8bdd8c8cee8850eaff2edfde",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 24,
+      "impact": 61,
+      "audienceRelevance": 69,
+      "judgment": "Incidentele raportate în studiul EY evidențiază carențe de control."
+    },
+    {
+      "index": 856,
+      "fingerprint": "7ca9b4c94d49d5054ca842dca14aa8967cd7d90f64c8ce2dd38a93d8bd703471",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 34,
+      "impact": 62,
+      "audienceRelevance": 63,
+      "judgment": "Stocurile de gaz scad sezonier, fără veste distinctă despre securizarea iernii."
+    },
+    {
+      "index": 857,
+      "fingerprint": "39007bcf43017f156f441789874871548acc9446567bf4a43bc1b41d33404d28",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 36,
+      "impact": 71,
+      "audienceRelevance": 62,
+      "judgment": "Reducerea posturilor publice nu dovedește servicii mai eficiente."
+    },
+    {
+      "index": 858,
+      "fingerprint": "d5b834f7ac35128ef56bc158ac33e2c3e45a81ae6d7fabf369f28a7104485b2a",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 62,
+      "impact": 56,
+      "audienceRelevance": 59,
+      "judgment": "Vânzarea bateriei din Mureș schimbă proprietarul, nu capacitatea deja instalată."
+    },
+    {
+      "index": 859,
+      "fingerprint": "389ac74bd6df29ebe8574f4d5ca5fc9c713193aa1a44184e6dedf36ed852307e",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 45,
+      "impact": 45,
+      "audienceRelevance": 66,
+      "judgment": "Optimismul personal din sondaj coexistă cu deteriorarea financiară declarată."
+    },
+    {
+      "index": 860,
+      "fingerprint": "d9d0941aebf997336570bcbdb09b01cf884243a845148b5b9eee2c9993707d23",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 55,
+      "impact": 67,
+      "audienceRelevance": 84,
+      "judgment": "Explicația despre avansuri reia protecții Nordis existente și riscuri persistente."
+    },
+    {
+      "index": 861,
+      "fingerprint": "a15de9203dd0f791a7caf6362ed73f7be1aa73c0bfcb9fa629e3824dfcfafc3e",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "candidate",
+      "positivity": 83,
+      "impact": 38,
+      "audienceRelevance": 65,
+      "judgment": "Posibilă notă scurtă despre designul bancnotei Carada dacă IBNS confirmă categoria exactă."
+    },
+    {
+      "index": 862,
+      "fingerprint": "f65df5c7cbb255cb0e7fcd5174dbf0b7c59b65c5411a0ed05bc234a88daf9ff2",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 51,
+      "impact": 25,
+      "audienceRelevance": 32,
+      "judgment": "Cererea de Maldive descrie alegeri de vacanță deja făcute."
+    },
+    {
+      "index": 863,
+      "fingerprint": "b7c1da8051e9c412e46a62c4a1df72f860a7a917651fcc8ed6877c5acbae03cc",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 15,
+      "impact": 18,
+      "audienceRelevance": 30,
+      "judgment": "Speculațiile despre proviziile lui Altman cultivă anxietate gratuită."
+    },
+    {
+      "index": 864,
+      "fingerprint": "5054cb6a5621c64a866b700a0b65f7fee95a2ea34d8695a40b883f9eee805c33",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 41,
+      "impact": 54,
+      "audienceRelevance": 30,
+      "judgment": "Reducerile de personal din Moldova nu indică rezultatele reformei."
+    },
+    {
+      "index": 865,
+      "fingerprint": "958f1a01b2218a7531cbb55f4d3d2b4b9673e059fe2556efc6f119ac0e8f8c8e",
+      "assessedAt": "2027-01-02T06:13:34.809Z",
+      "decision": "reject",
+      "positivity": 48,
+      "impact": 52,
+      "audienceRelevance": 52,
+      "judgment": "Acordul Napolact lasă deschis efectul asupra fermierilor români."
+    }
+  ]
+}
