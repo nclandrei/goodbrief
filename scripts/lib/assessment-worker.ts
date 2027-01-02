@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { isAbsolute, join, resolve } from 'node:path';
 import { hash, validateAssessment, type AssessmentRun } from './amp-assessment.js';
 import { readJson, saveAssessmentJson } from './assessment-files.js';
-import { editorReviewReady } from './editor-review.js';
+import { editorReviewReady, validateEditorialReview } from './editor-review.js';
 import { validateIndependentProof, type IndependentProof } from '../send-independent-proof.js';
 import type { WeeklyBuffer } from '../types.js';
 
@@ -45,6 +45,7 @@ export function finishAssessment(directory: string, proposal: IndependentProof):
   validateAssessment(run, raw, true);
   const proof = { ...proposal, assessment: run };
   validateIndependentProof(proof, raw);
+  if (run.version === 3) validateEditorialReview(directory, run);
   if (existing && hash(existing) !== hash(proof)) throw new Error('Refusing to replace a different finished proof');
   if (!existing) saveAssessmentJson(join(directory, 'finished-proof.json'), proof);
   if (!existsSync(join(directory, 'completion.json'))) {
@@ -144,9 +145,8 @@ export function assessmentWorkerContext(root: string, threadId: string): string 
   return `Checkpoint-driven Good Brief assessment is armed until ${worker.deadlineAt}. ` +
     `Use the existing run at ${JSON.stringify(worker.directory)}. Assess every missing title and complete RSS excerpt yourself; ` +
     'never generate scores or judgments from rules, templates, another model API, or previous editorial artifacts. ' +
-    'Persist small authored batches. For v2 follow the independent review steps in AGENTS.md: after coverage run rejects for a blind Astra 6.3 High reviewer orb, ' +
-    'use source to retrieve finalists, verify them yourself and choose a varied 7–12-story edition. Write proposal.json and run claims with the same reviewer before staging or finishing. ' +
-    'Resume that reviewer on recovery. Coverage alone is not completion. ' +
+    'Persist small authored batches. Follow AGENTS.md for the frozen ledger version. After coverage run blind rejects, verify finalist sources yourself and write proposal.json. ' +
+    'For v3 run claims, reader and novelty in parallel in separate Astra 6.3 High orbs. Resume each by role. Consolidate all reviews and resolve objections before staging or finishing. ' +
     (worker.goal === 'editor-review'
       ? 'Write editorial-review.json with selectionReasoning, alternativesAndCuts, sourceLimitations and at least 12 distinct spotChecks {index, notes}, including candidates and rejects across the pool. ' +
         'Run weekly-review.ts stage before assess-news.ts finish, so freshness failures can still change the proposal. Inspect the staged proof and newsletter in the browser. ' +

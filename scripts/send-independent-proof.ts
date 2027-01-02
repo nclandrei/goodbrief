@@ -51,6 +51,11 @@ function sourcedArticles(proof: IndependentProof, raw: WeeklyBuffer): Array<Proc
   });
 }
 
+// Older receipts bind the default section order, regardless of proposal order.
+function openingSection(proof: IndependentProof) {
+  return proof.assessment.version === 3 ? proof.selected[0].category : undefined;
+}
+
 export function materializeIndependentDraft(proof: IndependentProof, raw: WeeklyBuffer): NewsletterDraft {
   validateIndependentProof(proof, raw);
   return {
@@ -63,6 +68,7 @@ export function materializeIndependentDraft(proof: IndependentProof, raw: Weekly
     wrapperCopy: proof.wrapperCopy,
     // Only an editor can mark this draft ready for Monday's subscriber delivery.
     validation: { generatedAt: proof.generatedAt, candidateCount: proof.selected.length, flagged: [], status: 'failed' },
+    ...(proof.assessment.version === 3 && { firstSection: openingSection(proof) }),
   };
 }
 
@@ -132,22 +138,72 @@ export function claimPacket(proof: IndependentProof, raw: WeeklyBuffer) {
   return { ...packet, packetHash: hash(packet) };
 }
 
-export function validateIndependentProof(proof: IndependentProof, raw: WeeklyBuffer): void {
+// Neither editorial critic sees scores, the curator's rationale or the fact-checker's evidence.
+export function challengePacket(role: 'reader' | 'novelty', proof: IndependentProof, raw: WeeklyBuffer) {
+  if (proof.assessment.version !== 3) throw new Error('Editorial challenges require a v3 assessment');
+  const { weekId, articles, wrapperCopy } = claimPacket(proof, raw);
+  const order = getNewsletterSectionOrder(openingSection(proof));
+  const copy = articles.map(({ index, title, summary }, i) => {
+    const source = raw.articles[index];
+    if (role === 'novelty') return { index, title, summary, originalTitle: source.title, publishedAt: source.publishedAt, url: source.url };
+    const category = proof.selected[i].category;
+    if (i && order.indexOf(category) < order.indexOf(proof.selected[i - 1].category)) {
+      throw new Error(`Group the proposal in newsletter order before reader review: ${order.join(', ')}`);
+    }
+    return { index, title, summary, category };
+  });
+  const packet = { role, weekId, articles: copy, ...(role === 'reader' ? { wrapperCopy } : { asOf: proof.assessment.asOf }) };
+  return { ...packet, packetHash: hash(packet) };
+}
+
+export function validateChallenge(role: 'reader' | 'novelty', proof: IndependentProof, raw: WeeklyBuffer) {
+  const response = proof.assessment.review?.[role];
+  if (!response) throw new Error(`Independent ${role} review required`);
+  const packet = challengePacket(role, proof, raw);
+  validateReviewRows(packet, response);
+  const { weakest, rows } = response;
+  if (!rows.some(row => row.index === weakest?.index) || typeof weakest.notes !== 'string' || weakest.notes.trim().length < 30 ||
+      rows.some(row => row.notes.trim() === weakest.notes.trim()) || [...rows, weakest].some(row => !['keep', 'revise'].includes(row.verdict))) {
+    throw new Error(`Invalid ${role} review or missing critique of the weakest story`);
+  }
+  return response;
+}
+
+// A valid objection belongs in the consolidation report. It cannot authorize a proof.
+export function validateClaims(proof: IndependentProof, raw: WeeklyBuffer) {
   const packet = claimPacket(proof, raw);
   const review = proof.assessment.review;
-  if (!review) return; // Historical, already frozen v1 assessments.
-  if (!review.facts) throw new Error('Independent claim review required');
+  if (!review?.facts) throw new Error('Independent claim review required');
   validateReviewRows(packet, review.facts);
   const { rows, wrapper } = review.facts;
-  if (wrapper?.verdict !== 'supported' || typeof wrapper.notes !== 'string' || wrapper.notes.trim().length < 30) {
+  const validVerdict = (v: string) => v === 'supported' || (proof.assessment.version === 3 && v === 'revise');
+  if (!wrapper || !validVerdict(wrapper.verdict) || typeof wrapper.notes !== 'string' || wrapper.notes.trim().length < 30) {
     throw new Error('Independent review must support the wrapper copy');
   }
   for (const row of rows) {
     const article = packet.articles.find(a => a.index === row.index)!;
-    if (row.verdict !== 'supported' || !Array.isArray(row.quotes) || !row.quotes.length ||
+    if (!validVerdict(row.verdict) || !Array.isArray(row.quotes) || !row.quotes.length ||
         row.quotes.some(q => typeof q !== 'string' || q.trim().length < 20 || !article.sourceText.includes(q))) {
       throw new Error(`Unsupported claim or missing publisher quote: ${row.index}`);
     }
+  }
+  return review.facts;
+}
+
+export function validateIndependentProof(proof: IndependentProof, raw: WeeklyBuffer): void {
+  if (proof.assessment?.version === 1) {
+    claimPacket(proof, raw);
+    return;
+  }
+  const facts = validateClaims(proof, raw);
+  if (facts.wrapper.verdict !== 'supported' || facts.rows.some(row => row.verdict !== 'supported')) {
+    throw new Error('Unresolved factual objection: revise the proposal before proceeding');
+  }
+  if (proof.assessment.version !== 3) return;
+  for (const role of ['reader', 'novelty'] as const) {
+    const { rows, weakest } = validateChallenge(role, proof, raw);
+    const objection = [...rows, weakest].find(row => row.verdict === 'revise');
+    if (objection) throw new Error(`Unresolved ${role} objection at ${objection.index}: ${objection.notes}`);
   }
 }
 
@@ -161,7 +217,7 @@ export function renderIndependentProof(proof: IndependentProof, raw: WeeklyBuffe
     'quick-hits': '✨ Quick Hits',
   };
   const copy = proof.wrapperCopy;
-  const articleHtml = getNewsletterSectionOrder(firstSection).map(category => {
+  const articleHtml = getNewsletterSectionOrder(firstSection ?? openingSection(proof)).map(category => {
     const label = sectionLabels[category];
     const articles = sourced.filter((article) => article.category === category);
     if (!articles.length) return '';

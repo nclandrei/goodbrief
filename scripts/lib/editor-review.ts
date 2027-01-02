@@ -11,6 +11,7 @@ import type { NewsletterDraft, WeeklyBuffer } from '../types.js';
 
 interface EditorialReview {
   selectionReasoning: string;
+  reviewHash?: string;
   alternativesAndCuts: string[];
   sourceLimitations: string;
   spotChecks: Array<{ index: number; notes: string }>;
@@ -60,6 +61,12 @@ export function validateEditorialReview(directory: string, run: AssessmentRun): 
       throw new Error(`Address independent reviewer suggestion in editorial spot checks: ${row.index}`);
     }
   }
+  if (run.version === 3) {
+    if (review.reviewHash !== hash(run.review)) throw new Error('Consolidate the latest independent reviews before finalizing');
+    for (const critic of [run.review?.reader, run.review?.novelty]) {
+      if (!critic || !indices.has(critic.weakest.index)) throw new Error('Address each critic’s weakest story in editorial spot checks');
+    }
+  }
   return review;
 }
 
@@ -89,7 +96,7 @@ export async function stageEditorReview(root: string, directory: string, proof: 
   if (existsSync(draftPath)) {
     const stored = readJson<NewsletterDraft>(draftPath);
     if (stored.firstSection !== undefined || stored.theme !== undefined) {
-      if (hash(reviewedDraftContent(stored)) !== hash(draft)) throw new Error(`Refusing to replace different reviewed content at ${draftPath}`);
+      if (hash(reviewedDraftContent(stored)) !== hash(reviewedDraftContent(draft))) throw new Error(`Refusing to replace different reviewed content at ${draftPath}`);
       if (stored.firstSection !== undefined) draft.firstSection = stored.firstSection;
       if (stored.theme !== undefined) draft.theme = stored.theme;
     }
@@ -128,7 +135,7 @@ export function editorReviewReady(root: string, directory: string, proof: Indepe
   const content = reviewedDraftContent(draft);
   if (receipt.proofHash !== hash(proof) || receipt.reviewHash !== hash(review) || receipt.draftHash !== hash(content) ||
       hash(readJson(join(root, 'data', 'orb-proofs', `${proof.weekId}.json`))) !== hash(proof) ||
-      hash(content) !== hash(expectedDraft) || draft.validation?.status !== 'failed' || draft.deliveryLock ||
+      hash(content) !== hash(reviewedDraftContent(expectedDraft)) || draft.validation?.status !== 'failed' || draft.deliveryLock ||
       email.version !== 1 || email.kind !== 'proof' || email.status !== 'accepted' || !email.emailId ||
       email.recipientCount !== 1 || email.proofHash !== hash(proof) ||
       email.htmlHash !== hash(renderIndependentProof(proof, raw)) || receipt.emailId !== email.emailId) {
@@ -148,7 +155,7 @@ export function finishEditorReview(root: string, directory: string, proof: Indep
   const path = join(directory, 'review-ready.json');
   if (email.version !== 1 || email.kind !== 'proof' || email.status !== 'accepted' || !email.emailId || email.recipientCount !== 1 ||
       email.proofHash !== hash(proof) || email.htmlHash !== hash(renderIndependentProof(proof, raw)) ||
-      hash(content) !== hash(materializeIndependentDraft(proof, raw))) {
+      hash(content) !== hash(reviewedDraftContent(materializeIndependentDraft(proof, raw)))) {
     throw new Error('The matching editor proof must be accepted and its draft must remain unapproved');
   }
   if (!existsSync(path)) saveAssessmentJson(path, receipt);

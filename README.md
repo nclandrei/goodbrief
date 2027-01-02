@@ -31,10 +31,11 @@ verify finalists, select a varied edition and send the editor one scored proof.
 The goal is review by Saturday lunch. No separate `[TEST]` email is automatic.
 
 The curator authors every eligible article's three scores, decision and Romanian
-judgment. A separate Astra 6.3 High orb reviews a blind sample of rejects and
-checks the proposed reader copy against the publisher texts. Code retrieves
-evidence and checks coverage and consistency. It never assigns grades. Thread IDs
-and matching quotes are audit records, not proof of authorship or factual truth.
+judgment. One Astra 6.3 High orb reviews a blind sample of rejects. Three others
+then challenge the final copy in parallel: factual support, subscriber appeal
+and novelty. Only the curator sees all four reviews and resolves objections.
+Code checks coverage and consistency. It never assigns grades. Thread IDs and
+matching quotes are audit records, not proof of authorship or factual truth.
 
 Each edition lives in `data/assessments/YYYY-WXX/`. The same orb resumes that
 checkpoint after an interruption, rather than starting over or consulting a
@@ -49,7 +50,9 @@ npm run assess-news -- page data/assessments/2026-W43
 npm run assess-news -- import data/assessments/2026-W43 /tmp/amp-batch.json
 npm run assess-news -- check data/assessments/2026-W43
 npm run assess-news -- audit data/assessments/2026-W43
-# After full-source checks, proposal.json and editorial-review.json:
+# After the blind review, source checks, proposal and three final reviews:
+npm run assess-news -- consolidate data/assessments/2026-W43
+# Resolve objections and record the final reviewHash in editorial-review.json:
 npm run review:weekly -- stage data/assessments/2026-W43
 # Inspect the staged editor-proof.html and newsletter.html, then:
 npm run assess-news -- finish data/assessments/2026-W43 data/assessments/2026-W43/proposal.json
@@ -102,10 +105,18 @@ source checking and selection without rewriting the original decision.
 `sources/<index>.json`. Read it before importing `sourceChecks` with that index,
 URL, `sourceText`, `sourceHash`, UTC `checkedAt`, claims, caveats and a
 `verified`/`unverified` verdict. The latest check controls eligibility.
-`claims <run>` exports `claims.json` from `proposal.json` and the checked
-sources. Import each response with `rejects|claims <run> <file> <reviewer-thread-id>`.
-Missing, stale or unsupported reviews block staging and completion. Approval
-checks the draft's copy and URLs against the reviewed proof, allowing reordering
+`claims <run>` exports the proposal and checked sources. For new runs (v3),
+`reader <run>` exports reader copy and a separate `comparison.json` with W46/W48
+headlines and verified alternatives. `novelty <run>` pairs each story with its
+original headline, URL and date. Import responses one at a time with
+`<role> <run> <file> <reviewer-thread-id>`. Frozen v2 runs still use the same
+reviewer for `rejects` and `claims` only.
+
+For v3, `consolidate <run>` combines all verdicts, including objections. Revise
+the proposal and return changed packets to their respective reviewers. Record
+the final `reviewHash` and address both critics' weakest picks in `spotChecks`.
+Missing, stale or unresolved reviews block staging and completion. Approval
+checks copy, categories and URLs against the reviewed proof, allowing reordering
 and theme changes. Keep the original run and receipts intact on revisions.
 
 `check` exits nonzero with exact missing indices for incomplete coverage.

@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { promisify } from 'node:util';
 import type { RawArticle, WeeklyBuffer } from '../scripts/types.js';
 import {
+  challengePacket,
   claimPacket,
   materializeIndependentDraft,
   renderIndependentProof,
@@ -16,7 +17,7 @@ import {
 } from '../scripts/send-independent-proof.js';
 import { WORKSPACE_ROOT } from './helpers.js';
 import { fingerprint, hash, rejectPacket, startAssessment } from '../scripts/lib/amp-assessment.js';
-import { armAssessment, continueAssessment, inspectAssessment, wakeAssessment } from '../scripts/lib/assessment-worker.js';
+import { armAssessment, continueAssessment, finishAssessment, inspectAssessment, wakeAssessment } from '../scripts/lib/assessment-worker.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -77,7 +78,7 @@ test('editor proof only accepts unique sourced stories from the specified raw we
   assert.throws(() => validateIndependentProof(draft, raw), /Duplicate story/);
 });
 
-test('independent review binds the publisher capture, second look and final copy through approval', async () => {
+function reviewedProof() {
   const p = proof();
   const run = p.assessment;
   run.version = 2;
@@ -99,6 +100,11 @@ test('independent review binds the publisher capture, second look and final copy
     rows: packet.articles.map(({ index }) => ({ index, verdict: 'supported', notes: `Independent fixture check for story ${index}.`,
       quotes: [`Synthetic full source fixture ${index}.`] })),
     wrapper: { verdict: 'supported', notes: 'The introduction contains no unsupported claims.' } };
+  return p;
+}
+
+test('independent review binds the publisher capture, second look and final copy through approval', async () => {
+  const p = reviewedProof();
   for (const mutate of [
     (b: IndependentProof) => { b.assessment.sourceChecks[1].url = rawArticles[0].url; },
     (b: IndependentProof) => { const c = b.assessment.sourceChecks[1]; c.sourceText = b.assessment.sourceChecks[0].sourceText; c.sourceHash = hash(c.sourceText); },
@@ -132,6 +138,69 @@ test('independent review binds the publisher capture, second look and final copy
     await assert.rejects(approve(), /differs from independent claim review/);
     assert.equal(JSON.parse(readFileSync(path, 'utf8')).deliveryLock, undefined);
   } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+test('v3 isolates reviewers and blocks stale, contested or unconsolidated editions', async () => {
+  const p = reviewedProof();
+  const run = p.assessment;
+  const review = run.review!;
+  run.version = 3;
+  p.selected[0].category = 'wins';
+  assert.throws(() => validateIndependentProof(p, raw), /separate Amp thread/);
+  review.facts!.reviewerThread = 'T-00000000-0000-0000-0000-000000000003';
+  for (const role of ['reader', 'novelty'] as const) {
+    assert.throws(() => validateIndependentProof(p, raw), new RegExp(`Independent ${role} review required`));
+    const packet = challengePacket(role, p, raw);
+    assert.doesNotMatch(JSON.stringify(packet), /positivity|judgment|sourceText|reviewerThread|verdict/);
+    assert.equal('originalTitle' in packet.articles[0], role === 'novelty');
+    assert.equal('wrapperCopy' in packet, role === 'reader');
+    review[role] = {
+      reviewerThread: role === 'reader' ? 'T-00000000-0000-0000-0000-000000000004' : 'T-00000000-0000-0000-0000-000000000005',
+      packetHash: packet.packetHash,
+      rows: packet.articles.map(({ index }) => ({ index, verdict: 'keep', notes: `Synthetic ${role} critique of fixture number ${index}.` })),
+      weakest: { index: role === 'reader' ? 2 : 5, verdict: 'keep', notes: `Weakest story in the ${role} comparison with the rest of the edition.` },
+    };
+  }
+  const html = renderIndependentProof(p, raw);
+  assert.ok(html.indexOf('Veste source-0') < html.indexOf('Veste source-1'));
+  assert.equal(materializeIndependentDraft(p, raw).firstSection, 'wins');
+  for (const mutate of [
+    (b: IndependentProof) => { b.assessment.review!.reader!.reviewerThread = review.novelty!.reviewerThread; },
+    (b: IndependentProof) => { b.assessment.review!.novelty!.packetHash = review.reader!.packetHash; },
+    (b: IndependentProof) => { b.assessment.review!.reader!.weakest.index = 42; },
+    (b: IndependentProof) => { b.assessment.review!.novelty!.weakest.verdict = 'revise'; },
+    (b: IndependentProof) => { b.assessment.review!.facts!.wrapper.verdict = 'revise'; },
+    (b: IndependentProof) => { b.selected[0].category = 'green-stuff'; },
+  ]) {
+    const bad = structuredClone(p);
+    mutate(bad);
+    assert.throws(() => materializeIndependentDraft(bad, raw));
+  }
+  const dir = mkdtempSync(join(tmpdir(), 'review-consolidation-'));
+  const save = (name: string, value: unknown) => writeFileSync(join(dir, `${name}.json`), JSON.stringify(value));
+  const consolidate = async () => JSON.parse((await execFileAsync(process.execPath,
+    ['--import', 'tsx', join(WORKSPACE_ROOT, 'scripts/assess-news.ts'), 'consolidate', dir])).stdout);
+  try {
+    save('input', raw);
+    save('proposal', p);
+    review.reader!.rows[1].verdict = 'revise';
+    save('assessment', run);
+    const contested = await consolidate();
+    assert.equal(contested.articles[1].reader.verdict, 'revise');
+    assert.throws(() => finishAssessment(dir, p), /Unresolved reader objection/);
+    review.reader!.rows[1].verdict = 'keep';
+    save('assessment', run);
+    const editorial = { reviewHash: contested.reviewHash,
+      selectionReasoning: 'The synthetic selection compares the stories across the full set of test fixtures.',
+      sourceLimitations: 'Only synthetic publisher excerpts are available in this test.',
+      alternativesAndCuts: ['There are no additional stories in this synthetic source pool.'],
+      spotChecks: rawArticles.map((_, index) => ({ index, notes: `Manual fixture decision after comparing both critiques at ${index}.` })) };
+    save('editorial-review', editorial);
+    assert.throws(() => finishAssessment(dir, p), /Consolidate the latest/);
+    save('editorial-review', { ...editorial, reviewHash: (await consolidate()).reviewHash });
+    finishAssessment(dir, p);
+    assert.equal(inspectAssessment(dir).complete, true);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('proof renders scores and escapes untrusted news copy', () => {

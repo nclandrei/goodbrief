@@ -3,15 +3,15 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { auditJudgments, fingerprint, gradingArticle, hash, isCandidate, rejectPacket, startAssessment, validateAssessment, type AssessmentRun, type ClaimReview, type SecondLook } from './lib/amp-assessment.js';
+import { auditJudgments, fingerprint, gradingArticle, hash, isCandidate, rejectPacket, startAssessment, validateAssessment, type AssessmentRun, type ClaimReview, type EditorialChallenge, type SecondLook } from './lib/amp-assessment.js';
 import { fillExcerpts, publisherBody } from './lib/publisher.js';
 import { armAssessment, finishAssessment, inspectAssessment, readJson as load, saveAssessmentJson as save, wakeAssessment } from './lib/assessment-worker.js';
-import { claimPacket, validateIndependentProof, type IndependentProof } from './send-independent-proof.js';
-import type { WeeklyBuffer } from './types.js';
+import { challengePacket, claimPacket, validateChallenge, validateClaims, type IndependentProof } from './send-independent-proof.js';
+import type { NewsletterDraft, WeeklyBuffer } from './types.js';
 
 const [command, directory, argument] = process.argv.slice(2);
 try {
-  if (!directory) throw new Error('Use assess-news.ts init|page|import|check|audit|rejects|source|claims|finish|arm|wake|status <run-directory> [arguments]');
+  if (!directory) throw new Error('Use assess-news.ts init|page|import|check|audit|rejects|source|claims|reader|novelty|consolidate|finish|arm|wake|status <run-directory> [arguments]');
   const inputPath = join(directory, 'input.json');
   const runPath = join(directory, 'assessment.json');
   if (command === 'init') {
@@ -26,7 +26,7 @@ try {
     if (!curatorThread) throw new Error('Provide the curator thread ID after the raw file');
     save(inputPath, raw);
     const eligible = validateAssessment(run, raw).missingIndices;
-    run.version = 2;
+    run.version = 3;
     run.review = { curatorThread, supplements: await fillExcerpts(raw.articles, eligible), captures: {} };
     validateAssessment(run, raw);
     save(join(directory, 'input-manifest.json'), { version: run.version, curatorThread, acquiredAt: run.startedAt, weekId: raw.weekId, inputHash: run.inputHash,
@@ -43,7 +43,7 @@ try {
     if (!complete) process.exitCode = 1;
   } else {
     const { raw, run, coverage, proof } = inspectAssessment(directory);
-    if (proof && ['import', 'rejects', 'source', 'claims'].includes(command)) throw new Error('Cannot modify a finished assessment');
+    if (proof && ['import', 'rejects', 'source', 'claims', 'reader', 'novelty'].includes(command)) throw new Error('Cannot modify a finished assessment');
     if (command === 'page') {
       const offset = Number(argument ?? 0);
       if (!Number.isInteger(offset) || offset < 0) throw new Error('Offset must be a nonnegative integer');
@@ -65,23 +65,48 @@ try {
         }
         console.log(path);
       }
-    } else if (command === 'rejects' || command === 'claims') {
+    } else if (command === 'rejects' || command === 'claims' || command === 'reader' || command === 'novelty' || command === 'consolidate') {
       if (!run.review || coverage.missing) throw new Error('Complete grading before independent review');
-      const proposal = command === 'claims' ? { ...load<IndependentProof>(join(directory, 'proposal.json')), assessment: run } : undefined;
-      if (!argument) {
+      const proposal = command === 'rejects' ? undefined : { ...load<IndependentProof>(join(directory, 'proposal.json')), assessment: run };
+      if (command === 'consolidate') {
+        const facts = validateClaims(proposal!, raw);
+        const reader = validateChallenge('reader', proposal!, raw);
+        const novelty = validateChallenge('novelty', proposal!, raw);
+        console.log(JSON.stringify({ reviewHash: hash(run.review), reconsider: run.review.secondLook!.rows.filter(r => r.verdict === 'reconsider'),
+          wrapper: facts.wrapper, reader: reader.weakest, novelty: novelty.weakest,
+          articles: facts.rows.map(({ index, verdict, notes }) => ({ index, facts: { verdict, notes },
+            reader: reader.rows.find(row => row.index === index), novelty: novelty.rows.find(row => row.index === index) })),
+        }, null, 2));
+      } else if (!argument) {
         const path = join(directory, `${command}.json`);
-        save(path, proposal ? claimPacket(proposal, raw) : rejectPacket(run, raw));
+        const packet = command === 'rejects' ? rejectPacket(run, raw) : command === 'claims' ? claimPacket(proposal!, raw)
+          : challengePacket(command, proposal!, raw);
+        if (command === 'reader') {
+          const examples = ['2026-W46', '2026-W48'].map(weekId => {
+            const draft = load<NewsletterDraft>(fileURLToPath(new URL(`../data/drafts/${weekId}.json`, import.meta.url)));
+            return { weekId, titles: draft.selected.map(({ category, title }) => ({ category, title })) };
+          });
+          const selected = new Set(proposal!.selected.map(a => a.id));
+          const latest = new Map(run.sourceChecks.map(c => [c.index, c.verdict]));
+          const alternatives = [...latest].filter(([index, verdict]) => verdict === 'verified' && !selected.has(raw.articles[index].id))
+            .slice(-8).map(([index]) => ({ index, title: raw.articles[index].title }));
+          save(join(directory, 'comparison.json'), { examples, alternatives });
+        }
+        save(path, packet);
         console.log(path);
       } else {
-        const response = load<SecondLook | ClaimReview>(argument);
+        const response = load<SecondLook | ClaimReview | EditorialChallenge>(argument);
         if (!process.argv[5] || response.reviewerThread !== process.argv[5]) throw new Error('Reviewer must match the source thread ID');
-        if (proposal) {
+        if (command === 'claims') {
           run.review.facts = response as ClaimReview;
-          validateIndependentProof(proposal, raw);
-        } else {
+          validateClaims(proposal!, raw);
+        } else if (command === 'rejects') {
           if (run.review.secondLook) throw new Error('Second look already recorded');
           run.review.secondLook = response as SecondLook;
           validateAssessment(run, raw, true);
+        } else {
+          run.review[command] = response as EditorialChallenge;
+          validateChallenge(command, proposal!, raw);
         }
         save(runPath, run);
       }

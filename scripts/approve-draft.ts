@@ -51,11 +51,14 @@ function main(): void {
   const manifest = join(directory, 'input-manifest.json');
   const proofPath = join(rootDir, 'data', 'orb-proofs', `${weekId}.json`);
   const proof = existsSync(proofPath) ? readJson<IndependentProof>(proofPath) : undefined;
-  if (proof?.assessment?.version === 2 || (existsSync(manifest) && readJson<{ version?: number }>(manifest).version === 2)) {
-    if (proof?.assessment?.version !== 2) throw new Error('Missing independently reviewed proof');
+  const frozenVersion = existsSync(manifest) ? readJson<{ version?: number }>(manifest).version : undefined;
+  if ((proof?.assessment?.version ?? 1) >= 2 || (frozenVersion ?? 1) >= 2) {
+    if (!proof || !proof.assessment?.review || (frozenVersion !== undefined && proof.assessment.version !== frozenVersion)) {
+      throw new Error('Missing independently reviewed proof');
+    }
     const reviewed = materializeIndependentDraft(proof, readJson(join(directory, 'input.json')));
-    const stories = (edition: NewsletterDraft) => edition.selected.map(({ id, title, summary, url }) =>
-      ({ id, title, summary, url })).sort((a, b) => a.id.localeCompare(b.id));
+    const stories = (edition: NewsletterDraft) => edition.selected.map(({ id, title, summary, url, category }) =>
+      ({ id, title, summary, url, category })).sort((a, b) => a.id.localeCompare(b.id));
     if (reviewed.weekId !== weekId || !isDeepStrictEqual(stories(reviewed), stories(draft)) ||
         !isDeepStrictEqual(reviewed.wrapperCopy, draft.wrapperCopy)) {
       throw new Error('Draft differs from independent claim review; review the revised copy before approval');

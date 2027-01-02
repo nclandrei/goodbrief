@@ -43,8 +43,15 @@ export interface ClaimReview {
   wrapper: { verdict: 'supported' | 'revise'; notes: string };
 }
 
+export interface EditorialChallenge {
+  reviewerThread: string;
+  packetHash: string;
+  rows: Array<ReviewRow & { verdict: 'keep' | 'revise' }>;
+  weakest: ReviewRow & { verdict: 'keep' | 'revise' };
+}
+
 export interface AssessmentRun {
-  version: 1 | 2;
+  version: 1 | 2 | 3;
   // Only pre-existing v1 proofs lack the publisher and independent reviewer records.
   review?: {
     curatorThread: string;
@@ -52,6 +59,8 @@ export interface AssessmentRun {
     captures: Record<number, { url: string; fetchedAt: string; sourceHash: string }>;
     secondLook?: SecondLook;
     facts?: ClaimReview;
+    reader?: EditorialChallenge;
+    novelty?: EditorialChallenge;
   };
   author: 'Amp';
   weekId: string;
@@ -110,7 +119,7 @@ export function rejectPacket(run: AssessmentRun, raw: WeeklyBuffer) {
   return { weekId: run.weekId, articles, packetHash: hash([run.inputHash, articles]) };
 }
 
-export function validateReviewRows(packet: { packetHash: string; articles: { index: number }[] }, response: SecondLook | ClaimReview) {
+export function validateReviewRows(packet: { packetHash: string; articles: { index: number }[] }, response: SecondLook | ClaimReview | EditorialChallenge) {
   const indices = new Set(packet.articles.map(a => a.index));
   const notes = new Set<string>();
   if (response.packetHash !== packet.packetHash || !Array.isArray(response.rows)) throw new Error('Missing or stale independent review');
@@ -130,17 +139,21 @@ export function isCandidate(run: AssessmentRun, index: number) {
 
 export function validateAssessment(run: AssessmentRun, raw: WeeklyBuffer, complete = false) {
   const expected = startAssessment(raw, run.asOf, run.startedAt);
-  if ((run.version !== 1 && run.version !== 2) || (run.version === 2) !== !!run.review || run.author !== 'Amp' || run.weekId !== raw.weekId || run.inputHash !== expected.inputHash || run.inputCount !== raw.articles.length) throw new Error('Assessment input snapshot mismatch');
+  if (![1, 2, 3].includes(run.version) || (run.version >= 2) !== !!run.review || run.author !== 'Amp' || run.weekId !== raw.weekId || run.inputHash !== expected.inputHash || run.inputCount !== raw.articles.length) throw new Error('Assessment input snapshot mismatch');
   if (JSON.stringify(run.exclusions) !== JSON.stringify(expected.exclusions)) throw new Error('Invalid or missing explicit exclusions');
   if (!Array.isArray(run.assessments) || !Array.isArray(run.sourceChecks)) throw new Error('Invalid assessment ledger');
   const seen = new Set(run.exclusions.map(e => e.index));
   if (run.review) {
-    const { supplements, curatorThread, secondLook, facts } = run.review;
+    const { supplements, curatorThread, secondLook, facts, reader, novelty } = run.review;
     const thread = /^T-[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
-    if (!thread.test(curatorThread) || (secondLook && (!thread.test(secondLook.reviewerThread) ||
-        secondLook.reviewerThread.toLowerCase() === curatorThread.toLowerCase())) ||
-        (facts && (!secondLook || facts.reviewerThread !== secondLook.reviewerThread))) {
-      throw new Error('Independent reviewer must be a separate Amp thread');
+    const ids = [curatorThread];
+    for (const role of [secondLook, reader, novelty, run.version === 3 && facts]) {
+      if (role) ids.push(role.reviewerThread);
+    }
+    if (ids.some(id => typeof id !== 'string' || !thread.test(id)) || new Set(ids.map(id => id.toLowerCase())).size !== ids.length ||
+        (!secondLook && (facts || reader || novelty)) ||
+        (run.version === 2 && (reader || novelty || (facts && facts.reviewerThread !== secondLook?.reviewerThread)))) {
+      throw new Error('Each independent reviewer must use a separate Amp thread');
     }
     raw.articles.forEach((article, index) => {
       const entry = supplements[index];
